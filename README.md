@@ -1,0 +1,44 @@
+# ClashPoint Nexus Themes
+
+Community themes for **every** version of Nexus: PC, Android phone, Fire TV and Samsung TV.
+Each folder is one theme. Every Nexus reads `index.json` (rebuilt automatically) to show them in its theme store.
+
+## Use a theme
+- **PC:** Store › Community Themes
+- **Phone / Fire TV:** Customise › Community themes
+- **Samsung TV:** Settings › Theme
+
+## Share your own
+- **Easiest:** in Nexus on your phone, Customise › Community themes › **Share my look**. It opens GitHub with your theme filled in; press *Propose changes*.
+- **No Git?** Open an issue with the *Submit a theme* template, paste your `theme.json` and drop your images in.
+- **Git:** add a folder with a `theme.json` (and images) and open a pull request. A check tells you if anything's wrong.
+
+## theme.json
+Everything is optional; a folder with just a `hero.jpg` works.
+
+```json
+{
+  "name": "Night Scape",
+  "author": "Eoin",
+  "description": "Deep blue with violet highlights",
+  "colors": {
+    "bg": "#0A0A10", "surface": "#15151F", "panel": "#1E1E2C",
+    "accent": "#5B8CFF", "accent2": "#A06BFF",
+    "text": "#EEF2F8", "muted": "#8F8FA3"
+  },
+  "backdrop": "stars",
+  "font": "Inter",
+  "heroImage": "hero.jpg",
+  "tileImages": { "games": "games.jpg", "tv": "tv.jpg", "apps": "apps.jpg", "arcade": "arcade.jpg" },
+  "vars": { "--color-accent": "91 140 255" }
+}
+```
+
+| Field | Used by | Notes |
+|---|---|---|
+| `colors` | all | Hex colours. Missing ones come from `vars`, then defaults. |
+| `backdrop` | phone, TVs | `stars`, `nebula`, `grid`, `waves` or `plain` |
+| `font` | phone, Fire TV | e.g. `Inter`, `Manrope`, `Space Grotesk`, `Sora`, `Outfit` |
+| `heroImage` | all | Background picture (PC home hero; TVs' backdrop) |
+| `tileImages` | PC | Home tile pictures |
+| `vars` | PC | Raw CSS variables (space-separated RGB for colours) |

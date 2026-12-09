@@ -1,0 +1,26 @@
+name: Theme index
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      # Pull requests: just check the theme is valid.
+      - if: github.event_name == 'pull_request'
+        run: node scripts/build-index.js --check
+      # Main: rebuild index.json, which every Nexus reads.
+      - if: github.event_name != 'pull_request'
+        run: |
+          node scripts/build-index.js
+          git config user.name "nexus-themes-bot"
+          git config user.email "actions@github.com"
+          git add index.json
+          git diff --cached --quiet || (git commit -m "Update theme index [skip ci]" && git push)
