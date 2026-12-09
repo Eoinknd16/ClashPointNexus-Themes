@@ -1,0 +1,43 @@
+{
+  "name": "Noir",
+  "author": "Nexus",
+  "description": "Black and white film. No colour, all contrast.",
+  "category": "media",
+  "platforms": [
+    "pc",
+    "phone",
+    "firetv",
+    "samsung"
+  ],
+  "colors": {
+    "bg": "#0A0A0A",
+    "surface": "#161616",
+    "panel": "#202020",
+    "accent": "#F2F2F2",
+    "accent2": "#8C8C8C",
+    "text": "#F2F2F2",
+    "muted": "#8C8C8C"
+  },
+  "backdrop": "plain",
+  "font": "Space Grotesk",
+  "media": {
+    "posterSize": "medium",
+    "posterRadius": 6,
+    "focus": "ring",
+    "titles": true,
+    "ratings": true,
+    "rowTitle": "caps"
+  },
+  "heroImage": "hero.jpg",
+  "preview": "preview.jpg",
+  "vars": {
+    "--color-bg": "10 10 10",
+    "--color-surface": "22 22 22",
+    "--color-surface-hi": "32 32 32",
+    "--color-surface-hover": "32 32 32",
+    "--color-accent": "242 242 242",
+    "--color-accent-2": "140 140 140",
+    "--color-muted": "140 140 140",
+    "--gradient-accent": "linear-gradient(135deg, rgb(242,242,242) 0%, rgb(140,140,140) 100%)"
+  }
+}

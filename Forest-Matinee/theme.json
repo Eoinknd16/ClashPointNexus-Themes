@@ -1,0 +1,43 @@
+{
+  "name": "Forest Matinee",
+  "author": "Nexus",
+  "description": "Old-cinema green and gold with a serif touch.",
+  "category": "media",
+  "platforms": [
+    "pc",
+    "phone",
+    "firetv",
+    "samsung"
+  ],
+  "colors": {
+    "bg": "#07160F",
+    "surface": "#0E2419",
+    "panel": "#143023",
+    "accent": "#E3B341",
+    "accent2": "#7FB685",
+    "text": "#F3EEDC",
+    "muted": "#9DB3A4"
+  },
+  "backdrop": "nebula",
+  "font": "Playfair Display",
+  "media": {
+    "posterSize": "medium",
+    "posterRadius": 10,
+    "focus": "ring",
+    "titles": true,
+    "ratings": true,
+    "rowTitle": "light"
+  },
+  "heroImage": "hero.jpg",
+  "preview": "preview.jpg",
+  "vars": {
+    "--color-bg": "7 22 15",
+    "--color-surface": "14 36 25",
+    "--color-surface-hi": "20 48 35",
+    "--color-surface-hover": "20 48 35",
+    "--color-accent": "227 179 65",
+    "--color-accent-2": "127 182 133",
+    "--color-muted": "157 179 164",
+    "--gradient-accent": "linear-gradient(135deg, rgb(227,179,65) 0%, rgb(127,182,133) 100%)"
+  }
+}

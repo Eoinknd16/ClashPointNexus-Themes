@@ -1,0 +1,43 @@
+{
+  "name": "Velvet",
+  "author": "Nexus",
+  "description": "Soft graphite glass and big rounded art, calm and premium.",
+  "category": "media",
+  "platforms": [
+    "pc",
+    "phone",
+    "firetv",
+    "samsung"
+  ],
+  "colors": {
+    "bg": "#111114",
+    "surface": "#1C1C21",
+    "panel": "#26262D",
+    "accent": "#FFFFFF",
+    "accent2": "#A8A8B8",
+    "text": "#F5F5F7",
+    "muted": "#9A9AA6"
+  },
+  "backdrop": "nebula",
+  "font": "Inter",
+  "media": {
+    "posterSize": "large",
+    "posterRadius": 22,
+    "focus": "glow",
+    "titles": true,
+    "ratings": false,
+    "rowTitle": "light"
+  },
+  "heroImage": "hero.jpg",
+  "preview": "preview.jpg",
+  "vars": {
+    "--color-bg": "17 17 20",
+    "--color-surface": "28 28 33",
+    "--color-surface-hi": "38 38 45",
+    "--color-surface-hover": "38 38 45",
+    "--color-accent": "255 255 255",
+    "--color-accent-2": "168 168 184",
+    "--color-muted": "154 154 166",
+    "--gradient-accent": "linear-gradient(135deg, rgb(255,255,255) 0%, rgb(168,168,184) 100%)"
+  }
+}

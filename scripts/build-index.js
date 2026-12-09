@@ -49,6 +49,11 @@ for (const folder of fs.readdirSync(ROOT).sort()) {
     colors: c,
     backdrop: t.backdrop || 'stars',
     font: t.font || null,
+    // "media" = made for the TV / movies & shows section; "launcher" = home screens; "all" = both.
+    category: ['media', 'launcher', 'all'].includes(t.category) ? t.category : 'all',
+    platforms: Array.isArray(t.platforms) ? t.platforms : ['pc', 'phone', 'firetv', 'samsung'],
+    // How the movies & shows section looks: poster size and corners, focus effect, titles, ratings.
+    media: t.media || null,
     hero: url(hero),
     preview: url(preview),
     tiles: Object.fromEntries(Object.entries(t.tileImages || {}).filter(([, f]) => has(f)).map(([k, f]) => [k, url(f)])),

@@ -1,0 +1,43 @@
+{
+  "name": "Neon Arcade",
+  "author": "Nexus",
+  "description": "Synthwave sunset: hot pink, cyan and a glowing grid.",
+  "category": "media",
+  "platforms": [
+    "pc",
+    "phone",
+    "firetv",
+    "samsung"
+  ],
+  "colors": {
+    "bg": "#14041F",
+    "surface": "#220A33",
+    "panel": "#2E0F45",
+    "accent": "#FF2BD6",
+    "accent2": "#00E5FF",
+    "text": "#FDF2FF",
+    "muted": "#B58AC9"
+  },
+  "backdrop": "grid",
+  "font": "Unbounded",
+  "media": {
+    "posterSize": "medium",
+    "posterRadius": 14,
+    "focus": "glow",
+    "titles": true,
+    "ratings": true,
+    "rowTitle": "caps"
+  },
+  "heroImage": "hero.jpg",
+  "preview": "preview.jpg",
+  "vars": {
+    "--color-bg": "20 4 31",
+    "--color-surface": "34 10 51",
+    "--color-surface-hi": "46 15 69",
+    "--color-surface-hover": "46 15 69",
+    "--color-accent": "255 43 214",
+    "--color-accent-2": "0 229 255",
+    "--color-muted": "181 138 201",
+    "--gradient-accent": "linear-gradient(135deg, rgb(255,43,214) 0%, rgb(0,229,255) 100%)"
+  }
+}

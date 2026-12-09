@@ -1,0 +1,43 @@
+{
+  "name": "Midnight Gold",
+  "author": "Nexus",
+  "description": "Black tie: deep black, gold light and sharp edges.",
+  "category": "media",
+  "platforms": [
+    "pc",
+    "phone",
+    "firetv",
+    "samsung"
+  ],
+  "colors": {
+    "bg": "#050505",
+    "surface": "#111009",
+    "panel": "#1A1810",
+    "accent": "#D4AF37",
+    "accent2": "#F5E6A8",
+    "text": "#F7F1DE",
+    "muted": "#A39B7E"
+  },
+  "backdrop": "stars",
+  "font": "Playfair Display",
+  "media": {
+    "posterSize": "large",
+    "posterRadius": 2,
+    "focus": "glow",
+    "titles": false,
+    "ratings": true,
+    "rowTitle": "caps"
+  },
+  "heroImage": "hero.jpg",
+  "preview": "preview.jpg",
+  "vars": {
+    "--color-bg": "5 5 5",
+    "--color-surface": "17 16 9",
+    "--color-surface-hi": "26 24 16",
+    "--color-surface-hover": "26 24 16",
+    "--color-accent": "212 175 55",
+    "--color-accent-2": "245 230 168",
+    "--color-muted": "163 155 126",
+    "--gradient-accent": "linear-gradient(135deg, rgb(212,175,55) 0%, rgb(245,230,168) 100%)"
+  }
+}

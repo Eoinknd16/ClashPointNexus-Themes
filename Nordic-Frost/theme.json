@@ -1,0 +1,43 @@
+{
+  "name": "Nordic Frost",
+  "author": "Nexus",
+  "description": "A bright, airy light theme with cool blues.",
+  "category": "media",
+  "platforms": [
+    "pc",
+    "phone",
+    "firetv",
+    "samsung"
+  ],
+  "colors": {
+    "bg": "#EEF2F6",
+    "surface": "#FFFFFF",
+    "panel": "#FFFFFF",
+    "accent": "#2E6BD6",
+    "accent2": "#6C8FC7",
+    "text": "#141A24",
+    "muted": "#5E6B7D"
+  },
+  "backdrop": "plain",
+  "font": "Sora",
+  "media": {
+    "posterSize": "medium",
+    "posterRadius": 16,
+    "focus": "lift",
+    "titles": true,
+    "ratings": false,
+    "rowTitle": "bold"
+  },
+  "heroImage": "hero.jpg",
+  "preview": "preview.jpg",
+  "vars": {
+    "--color-bg": "238 242 246",
+    "--color-surface": "255 255 255",
+    "--color-surface-hi": "255 255 255",
+    "--color-surface-hover": "255 255 255",
+    "--color-accent": "46 107 214",
+    "--color-accent-2": "108 143 199",
+    "--color-muted": "94 107 125",
+    "--gradient-accent": "linear-gradient(135deg, rgb(46,107,214) 0%, rgb(108,143,199) 100%)"
+  }
+}
