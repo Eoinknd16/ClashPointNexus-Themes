@@ -24,7 +24,7 @@
     "posterSize": "large",
     "posterRadius": 2,
     "focus": "glow",
-    "titles": false,
+    "titles": true,
     "ratings": true,
     "rowTitle": "caps",
     "layout": "hero",
@@ -96,7 +96,7 @@
       "rowTitle": "Caps",
       "posterWidthDp": 140,
       "posterRadius": 2,
-      "showTitles": false,
+      "showTitles": true,
       "showRatings": true
     }
   }
