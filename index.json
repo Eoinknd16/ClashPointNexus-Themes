@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-09T22:40:42.895Z",
+  "updated": "2026-12-09T22:56:11.513Z",
   "themes": [
     {
       "folder": "LowPoly",
@@ -77,6 +77,37 @@
         "--gradient-accent": "linear-gradient(135deg, rgb(91,140,255) 0%, rgb(160,107,255) 100%)",
         "--shadow-focus": "0 0 0 3px rgba(91,140,255,0.6), 0 0 18px rgba(91,140,255,0.22), 0 8px 20px rgba(0,0,0,0.45)",
         "--shadow-panel": "-24px 0 60px rgba(0,0,0,0.5)"
+      }
+    },
+    {
+      "folder": "main",
+      "name": "main",
+      "author": "main",
+      "description": null,
+      "colors": {
+        "bg": "#111214",
+        "surface": "#0A0A0B",
+        "panel": "#1B1C20",
+        "accent": "#FB6AFF",
+        "accent2": "#D2C1D2",
+        "muted": "#CCCCCE",
+        "text": "#E4E4E7",
+        "good": "#3DDC97",
+        "warn": "#C1C6D6",
+        "danger": "#FF4D6D"
+      },
+      "backdrop": "stars",
+      "font": "Space Grotesk",
+      "hero": null,
+      "preview": null,
+      "tiles": {},
+      "vars": {
+        "--color-bg": "17 18 20",
+        "--color-surface": "10 10 11",
+        "--color-surface-hi": "27 28 32",
+        "--color-accent": "251 106 255",
+        "--color-accent-2": "210 193 210",
+        "--color-muted": "204 204 206"
       }
     }
   ]
