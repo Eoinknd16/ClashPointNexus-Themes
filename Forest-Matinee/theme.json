@@ -26,7 +26,11 @@
     "focus": "ring",
     "titles": true,
     "ratings": true,
-    "rowTitle": "light"
+    "rowTitle": "light",
+    "layout": "rows",
+    "cards": "landscape",
+    "transition": "fade",
+    "header": "underline"
   },
   "heroImage": "hero.jpg",
   "preview": "preview.jpg",
@@ -39,5 +43,61 @@
     "--color-accent-2": "127 182 133",
     "--color-muted": "157 179 164",
     "--gradient-accent": "linear-gradient(135deg, rgb(227,179,65) 0%, rgb(127,182,133) 100%)"
+  },
+  "android": {
+    "name": "Forest Matinee",
+    "palette": {
+      "accent": "#E3B341",
+      "accent2": "#7FB685",
+      "background": "#07160F",
+      "deep": "#0E2419",
+      "panel": "#143023",
+      "text": "#F3EEDC",
+      "muted": "#9DB3A4",
+      "panelOpacity": 0.82,
+      "followWallpaper": false
+    },
+    "fonts": {
+      "heading": "Playfair",
+      "body": "Manrope",
+      "label": "Manrope",
+      "uppercaseLabels": false
+    },
+    "shape": {
+      "corners": "Round",
+      "cornerSize": 10,
+      "borderStyle": "Double",
+      "glow": 0.15,
+      "borderWidth": 1.0,
+      "brackets": false,
+      "borderColor": "accent",
+      "glowRadius": 0.0
+    },
+    "backdrop": {
+      "style": "Nebula",
+      "intensity": 0.6,
+      "speed": 0.3,
+      "scanlines": false,
+      "vignette": true,
+      "animated": true
+    },
+    "motion": {
+      "screenTransition": "Fade",
+      "tileEntrance": "Cascade",
+      "pressScale": 0.96,
+      "bounce": 0.3,
+      "pulse": false,
+      "sheen": false,
+      "speed": 1.0
+    },
+    "tv": {
+      "layout": "Rows",
+      "cards": "Landscape",
+      "rowTitle": "Light",
+      "posterWidthDp": 112,
+      "posterRadius": 10,
+      "showTitles": true,
+      "showRatings": true
+    }
   }
 }

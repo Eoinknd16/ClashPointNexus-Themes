@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-09T23:01:27.557Z",
+  "updated": "2026-12-09T23:29:18.473Z",
   "themes": [
     {
       "folder": "Cinema-Red",
@@ -31,7 +31,67 @@
         "focus": "lift",
         "titles": false,
         "ratings": false,
-        "rowTitle": "bold"
+        "rowTitle": "bold",
+        "layout": "hero",
+        "cards": "landscape",
+        "transition": "fade",
+        "header": "minimal"
+      },
+      "android": {
+        "name": "Cinema Red",
+        "palette": {
+          "accent": "#E50914",
+          "accent2": "#B20710",
+          "background": "#000000",
+          "deep": "#141414",
+          "panel": "#1F1F1F",
+          "text": "#FFFFFF",
+          "muted": "#B3B3B3",
+          "panelOpacity": 0.82,
+          "followWallpaper": false
+        },
+        "fonts": {
+          "heading": "Outfit",
+          "body": "Inter",
+          "label": "Inter",
+          "uppercaseLabels": false
+        },
+        "shape": {
+          "corners": "Round",
+          "cornerSize": 4,
+          "borderStyle": "None",
+          "glow": 0,
+          "borderWidth": 1,
+          "brackets": false,
+          "borderColor": "accent",
+          "glowRadius": 0
+        },
+        "backdrop": {
+          "style": "Plain",
+          "intensity": 1,
+          "speed": 1,
+          "scanlines": false,
+          "vignette": true,
+          "animated": false
+        },
+        "motion": {
+          "screenTransition": "Fade",
+          "tileEntrance": "Fade",
+          "pressScale": 0.97,
+          "bounce": 0.15,
+          "pulse": false,
+          "sheen": false,
+          "speed": 1
+        },
+        "tv": {
+          "layout": "Hero",
+          "cards": "Landscape",
+          "rowTitle": "Bold",
+          "posterWidthDp": 112,
+          "posterRadius": 4,
+          "showTitles": false,
+          "showRatings": false
+        }
       },
       "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Cinema-Red/hero.jpg",
       "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Cinema-Red/preview.jpg",
@@ -76,7 +136,67 @@
         "focus": "ring",
         "titles": true,
         "ratings": true,
-        "rowTitle": "light"
+        "rowTitle": "light",
+        "layout": "rows",
+        "cards": "landscape",
+        "transition": "fade",
+        "header": "underline"
+      },
+      "android": {
+        "name": "Forest Matinee",
+        "palette": {
+          "accent": "#E3B341",
+          "accent2": "#7FB685",
+          "background": "#07160F",
+          "deep": "#0E2419",
+          "panel": "#143023",
+          "text": "#F3EEDC",
+          "muted": "#9DB3A4",
+          "panelOpacity": 0.82,
+          "followWallpaper": false
+        },
+        "fonts": {
+          "heading": "Playfair",
+          "body": "Manrope",
+          "label": "Manrope",
+          "uppercaseLabels": false
+        },
+        "shape": {
+          "corners": "Round",
+          "cornerSize": 10,
+          "borderStyle": "Double",
+          "glow": 0.15,
+          "borderWidth": 1,
+          "brackets": false,
+          "borderColor": "accent",
+          "glowRadius": 0
+        },
+        "backdrop": {
+          "style": "Nebula",
+          "intensity": 0.6,
+          "speed": 0.3,
+          "scanlines": false,
+          "vignette": true,
+          "animated": true
+        },
+        "motion": {
+          "screenTransition": "Fade",
+          "tileEntrance": "Cascade",
+          "pressScale": 0.96,
+          "bounce": 0.3,
+          "pulse": false,
+          "sheen": false,
+          "speed": 1
+        },
+        "tv": {
+          "layout": "Rows",
+          "cards": "Landscape",
+          "rowTitle": "Light",
+          "posterWidthDp": 112,
+          "posterRadius": 10,
+          "showTitles": true,
+          "showRatings": true
+        }
       },
       "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Forest-Matinee/hero.jpg",
       "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Forest-Matinee/preview.jpg",
@@ -116,6 +236,7 @@
         "samsung"
       ],
       "media": null,
+      "android": null,
       "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/LowPoly/hero.png",
       "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/LowPoly/hero.png",
       "tiles": {
@@ -168,7 +289,67 @@
         "focus": "glow",
         "titles": false,
         "ratings": true,
-        "rowTitle": "caps"
+        "rowTitle": "caps",
+        "layout": "hero",
+        "cards": "poster",
+        "transition": "zoom",
+        "header": "minimal"
+      },
+      "android": {
+        "name": "Midnight Gold",
+        "palette": {
+          "accent": "#D4AF37",
+          "accent2": "#F5E6A8",
+          "background": "#050505",
+          "deep": "#111009",
+          "panel": "#1A1810",
+          "text": "#F7F1DE",
+          "muted": "#A39B7E",
+          "panelOpacity": 0.82,
+          "followWallpaper": false
+        },
+        "fonts": {
+          "heading": "Playfair",
+          "body": "Inter",
+          "label": "SmallCaps",
+          "uppercaseLabels": false
+        },
+        "shape": {
+          "corners": "Cut",
+          "cornerSize": 6,
+          "borderStyle": "Solid",
+          "glow": 0.3,
+          "borderWidth": 1,
+          "brackets": true,
+          "borderColor": "accent",
+          "glowRadius": 0
+        },
+        "backdrop": {
+          "style": "Stars",
+          "intensity": 0.8,
+          "speed": 0.3,
+          "scanlines": false,
+          "vignette": true,
+          "animated": true
+        },
+        "motion": {
+          "screenTransition": "Scale",
+          "tileEntrance": "Fade",
+          "pressScale": 0.97,
+          "bounce": 0.2,
+          "pulse": false,
+          "sheen": true,
+          "speed": 1
+        },
+        "tv": {
+          "layout": "Hero",
+          "cards": "Poster",
+          "rowTitle": "Caps",
+          "posterWidthDp": 140,
+          "posterRadius": 2,
+          "showTitles": false,
+          "showRatings": true
+        }
       },
       "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Midnight-Gold/hero.jpg",
       "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Midnight-Gold/preview.jpg",
@@ -213,7 +394,67 @@
         "focus": "glow",
         "titles": true,
         "ratings": true,
-        "rowTitle": "caps"
+        "rowTitle": "caps",
+        "layout": "rows",
+        "cards": "poster",
+        "transition": "zoom",
+        "header": "pills"
+      },
+      "android": {
+        "name": "Neon Arcade",
+        "palette": {
+          "accent": "#FF2BD6",
+          "accent2": "#00E5FF",
+          "background": "#14041F",
+          "deep": "#220A33",
+          "panel": "#2E0F45",
+          "text": "#FDF2FF",
+          "muted": "#B58AC9",
+          "panelOpacity": 0.82,
+          "followWallpaper": false
+        },
+        "fonts": {
+          "heading": "Unbounded",
+          "body": "Sora",
+          "label": "JetBrainsMono",
+          "uppercaseLabels": true
+        },
+        "shape": {
+          "corners": "Cut",
+          "cornerSize": 14,
+          "borderStyle": "Neon",
+          "glow": 0.8,
+          "borderWidth": 1.5,
+          "brackets": true,
+          "borderColor": "accent",
+          "glowRadius": 8
+        },
+        "backdrop": {
+          "style": "Grid",
+          "intensity": 1,
+          "speed": 1.2,
+          "scanlines": true,
+          "vignette": true,
+          "animated": true
+        },
+        "motion": {
+          "screenTransition": "Warp",
+          "tileEntrance": "Pop",
+          "pressScale": 0.9,
+          "bounce": 0.8,
+          "pulse": true,
+          "sheen": true,
+          "speed": 1
+        },
+        "tv": {
+          "layout": "Rows",
+          "cards": "Poster",
+          "rowTitle": "Caps",
+          "posterWidthDp": 112,
+          "posterRadius": 14,
+          "showTitles": true,
+          "showRatings": true
+        }
       },
       "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Neon-Arcade/hero.jpg",
       "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Neon-Arcade/preview.jpg",
@@ -253,6 +494,7 @@
         "samsung"
       ],
       "media": null,
+      "android": null,
       "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/NightScape/hero.jpg",
       "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/NightScape/hero.jpg",
       "tiles": {
@@ -304,7 +546,67 @@
         "focus": "ring",
         "titles": true,
         "ratings": true,
-        "rowTitle": "caps"
+        "rowTitle": "caps",
+        "layout": "hero",
+        "cards": "landscape",
+        "transition": "fade",
+        "header": "underline"
+      },
+      "android": {
+        "name": "Noir",
+        "palette": {
+          "accent": "#F2F2F2",
+          "accent2": "#8C8C8C",
+          "background": "#0A0A0A",
+          "deep": "#161616",
+          "panel": "#202020",
+          "text": "#F2F2F2",
+          "muted": "#8C8C8C",
+          "panelOpacity": 0.82,
+          "followWallpaper": false
+        },
+        "fonts": {
+          "heading": "SpaceGrotesk",
+          "body": "Inter",
+          "label": "JetBrainsMono",
+          "uppercaseLabels": true
+        },
+        "shape": {
+          "corners": "Square",
+          "cornerSize": 2,
+          "borderStyle": "Solid",
+          "glow": 0,
+          "borderWidth": 1,
+          "brackets": false,
+          "borderColor": "text",
+          "glowRadius": 0
+        },
+        "backdrop": {
+          "style": "Plain",
+          "intensity": 1,
+          "speed": 1,
+          "scanlines": false,
+          "vignette": true,
+          "animated": false
+        },
+        "motion": {
+          "screenTransition": "Fade",
+          "tileEntrance": "None",
+          "pressScale": 0.98,
+          "bounce": 0,
+          "pulse": false,
+          "sheen": false,
+          "speed": 1
+        },
+        "tv": {
+          "layout": "Hero",
+          "cards": "Landscape",
+          "rowTitle": "Caps",
+          "posterWidthDp": 112,
+          "posterRadius": 6,
+          "showTitles": true,
+          "showRatings": true
+        }
       },
       "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Noir/hero.jpg",
       "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Noir/preview.jpg",
@@ -349,7 +651,67 @@
         "focus": "lift",
         "titles": true,
         "ratings": false,
-        "rowTitle": "bold"
+        "rowTitle": "bold",
+        "layout": "hero",
+        "cards": "poster",
+        "transition": "rise",
+        "header": "minimal"
+      },
+      "android": {
+        "name": "Nordic Frost",
+        "palette": {
+          "accent": "#2E6BD6",
+          "accent2": "#6C8FC7",
+          "background": "#EEF2F6",
+          "deep": "#FFFFFF",
+          "panel": "#FFFFFF",
+          "text": "#141A24",
+          "muted": "#5E6B7D",
+          "panelOpacity": 0.92,
+          "followWallpaper": false
+        },
+        "fonts": {
+          "heading": "Sora",
+          "body": "Sora",
+          "label": "Sora",
+          "uppercaseLabels": false
+        },
+        "shape": {
+          "corners": "Round",
+          "cornerSize": 16,
+          "borderStyle": "Solid",
+          "glow": 0,
+          "borderWidth": 1,
+          "brackets": false,
+          "borderColor": "muted",
+          "glowRadius": 0
+        },
+        "backdrop": {
+          "style": "Plain",
+          "intensity": 1,
+          "speed": 1,
+          "scanlines": false,
+          "vignette": false,
+          "animated": false
+        },
+        "motion": {
+          "screenTransition": "Fade",
+          "tileEntrance": "Rise",
+          "pressScale": 0.96,
+          "bounce": 0.4,
+          "pulse": false,
+          "sheen": false,
+          "speed": 1
+        },
+        "tv": {
+          "layout": "Hero",
+          "cards": "Poster",
+          "rowTitle": "Bold",
+          "posterWidthDp": 112,
+          "posterRadius": 16,
+          "showTitles": true,
+          "showRatings": false
+        }
       },
       "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Nordic-Frost/hero.jpg",
       "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Nordic-Frost/preview.jpg",
@@ -394,7 +756,67 @@
         "focus": "ring",
         "titles": true,
         "ratings": true,
-        "rowTitle": "bold"
+        "rowTitle": "bold",
+        "layout": "rows",
+        "cards": "landscape",
+        "transition": "slide",
+        "header": "underline"
+      },
+      "android": {
+        "name": "Ocean Stream",
+        "palette": {
+          "accent": "#00A8E1",
+          "accent2": "#1399FF",
+          "background": "#0F171E",
+          "deep": "#1A242F",
+          "panel": "#232F3E",
+          "text": "#F2F8FA",
+          "muted": "#8197A4",
+          "panelOpacity": 0.82,
+          "followWallpaper": false
+        },
+        "fonts": {
+          "heading": "Manrope",
+          "body": "Manrope",
+          "label": "Manrope",
+          "uppercaseLabels": false
+        },
+        "shape": {
+          "corners": "Round",
+          "cornerSize": 8,
+          "borderStyle": "Solid",
+          "glow": 0.1,
+          "borderWidth": 1,
+          "brackets": false,
+          "borderColor": "accent",
+          "glowRadius": 0
+        },
+        "backdrop": {
+          "style": "Waves",
+          "intensity": 0.6,
+          "speed": 0.6,
+          "scanlines": false,
+          "vignette": true,
+          "animated": true
+        },
+        "motion": {
+          "screenTransition": "Slide",
+          "tileEntrance": "Cascade",
+          "pressScale": 0.96,
+          "bounce": 0.35,
+          "pulse": false,
+          "sheen": false,
+          "speed": 1
+        },
+        "tv": {
+          "layout": "Rows",
+          "cards": "Landscape",
+          "rowTitle": "Bold",
+          "posterWidthDp": 112,
+          "posterRadius": 8,
+          "showTitles": true,
+          "showRatings": true
+        }
       },
       "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Ocean-Stream/hero.jpg",
       "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Ocean-Stream/preview.jpg",
@@ -439,7 +861,67 @@
         "focus": "underline",
         "titles": true,
         "ratings": true,
-        "rowTitle": "caps"
+        "rowTitle": "caps",
+        "layout": "rows",
+        "cards": "compact",
+        "transition": "slide",
+        "header": "underline"
+      },
+      "android": {
+        "name": "Retro VHS",
+        "palette": {
+          "accent": "#FF9F1C",
+          "accent2": "#E4572E",
+          "background": "#160B05",
+          "deep": "#24140A",
+          "panel": "#2F1B0E",
+          "text": "#FFEFD8",
+          "muted": "#BF9A78",
+          "panelOpacity": 0.82,
+          "followWallpaper": false
+        },
+        "fonts": {
+          "heading": "JetBrainsMono",
+          "body": "JetBrainsMono",
+          "label": "JetBrainsMono",
+          "uppercaseLabels": true
+        },
+        "shape": {
+          "corners": "Square",
+          "cornerSize": 0,
+          "borderStyle": "Double",
+          "glow": 0,
+          "borderWidth": 1,
+          "brackets": true,
+          "borderColor": "accent",
+          "glowRadius": 0
+        },
+        "backdrop": {
+          "style": "Waves",
+          "intensity": 0.8,
+          "speed": 0.5,
+          "scanlines": true,
+          "vignette": true,
+          "animated": true
+        },
+        "motion": {
+          "screenTransition": "Slide",
+          "tileEntrance": "Flip",
+          "pressScale": 0.96,
+          "bounce": 0.1,
+          "pulse": false,
+          "sheen": false,
+          "speed": 1
+        },
+        "tv": {
+          "layout": "Rows",
+          "cards": "Compact",
+          "rowTitle": "Caps",
+          "posterWidthDp": 96,
+          "posterRadius": 0,
+          "showTitles": true,
+          "showRatings": true
+        }
       },
       "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Retro-VHS/hero.jpg",
       "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Retro-VHS/preview.jpg",
@@ -484,7 +966,67 @@
         "focus": "lift",
         "titles": true,
         "ratings": false,
-        "rowTitle": "light"
+        "rowTitle": "light",
+        "layout": "rows",
+        "cards": "poster",
+        "transition": "rise",
+        "header": "pills"
+      },
+      "android": {
+        "name": "Sakura",
+        "palette": {
+          "accent": "#FF8AC5",
+          "accent2": "#C77DFF",
+          "background": "#1A0A18",
+          "deep": "#2A1027",
+          "panel": "#371633",
+          "text": "#FFF0F7",
+          "muted": "#C59BB6",
+          "panelOpacity": 0.82,
+          "followWallpaper": false
+        },
+        "fonts": {
+          "heading": "Sora",
+          "body": "Sora",
+          "label": "Sora",
+          "uppercaseLabels": false
+        },
+        "shape": {
+          "corners": "Pill",
+          "cornerSize": 24,
+          "borderStyle": "Glow",
+          "glow": 0.3,
+          "borderWidth": 1,
+          "brackets": false,
+          "borderColor": "accent",
+          "glowRadius": 0
+        },
+        "backdrop": {
+          "style": "Nebula",
+          "intensity": 0.7,
+          "speed": 0.5,
+          "scanlines": false,
+          "vignette": true,
+          "animated": true
+        },
+        "motion": {
+          "screenTransition": "Rise",
+          "tileEntrance": "Pop",
+          "pressScale": 0.92,
+          "bounce": 0.7,
+          "pulse": true,
+          "sheen": false,
+          "speed": 1
+        },
+        "tv": {
+          "layout": "Rows",
+          "cards": "Poster",
+          "rowTitle": "Light",
+          "posterWidthDp": 112,
+          "posterRadius": 24,
+          "showTitles": true,
+          "showRatings": false
+        }
       },
       "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Sakura/hero.jpg",
       "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Sakura/preview.jpg",
@@ -529,7 +1071,67 @@
         "focus": "glow",
         "titles": true,
         "ratings": false,
-        "rowTitle": "light"
+        "rowTitle": "light",
+        "layout": "hero",
+        "cards": "poster",
+        "transition": "zoom",
+        "header": "pills"
+      },
+      "android": {
+        "name": "Velvet",
+        "palette": {
+          "accent": "#FFFFFF",
+          "accent2": "#A8A8B8",
+          "background": "#111114",
+          "deep": "#1C1C21",
+          "panel": "#26262D",
+          "text": "#F5F5F7",
+          "muted": "#9A9AA6",
+          "panelOpacity": 0.82,
+          "followWallpaper": false
+        },
+        "fonts": {
+          "heading": "Inter",
+          "body": "Inter",
+          "label": "Inter",
+          "uppercaseLabels": false
+        },
+        "shape": {
+          "corners": "Round",
+          "cornerSize": 22,
+          "borderStyle": "Glow",
+          "glow": 0.2,
+          "borderWidth": 1,
+          "brackets": false,
+          "borderColor": "accent",
+          "glowRadius": 0
+        },
+        "backdrop": {
+          "style": "Nebula",
+          "intensity": 0.5,
+          "speed": 0.4,
+          "scanlines": false,
+          "vignette": true,
+          "animated": true
+        },
+        "motion": {
+          "screenTransition": "Scale",
+          "tileEntrance": "Rise",
+          "pressScale": 0.95,
+          "bounce": 0.55,
+          "pulse": false,
+          "sheen": true,
+          "speed": 1
+        },
+        "tv": {
+          "layout": "Hero",
+          "cards": "Poster",
+          "rowTitle": "Light",
+          "posterWidthDp": 140,
+          "posterRadius": 22,
+          "showTitles": true,
+          "showRatings": false
+        }
       },
       "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Velvet/hero.jpg",
       "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Velvet/preview.jpg",
@@ -572,6 +1174,7 @@
         "samsung"
       ],
       "media": null,
+      "android": null,
       "hero": null,
       "preview": null,
       "tiles": {},

@@ -26,7 +26,11 @@
     "focus": "lift",
     "titles": true,
     "ratings": false,
-    "rowTitle": "light"
+    "rowTitle": "light",
+    "layout": "rows",
+    "cards": "poster",
+    "transition": "rise",
+    "header": "pills"
   },
   "heroImage": "hero.jpg",
   "preview": "preview.jpg",
@@ -39,5 +43,61 @@
     "--color-accent-2": "199 125 255",
     "--color-muted": "197 155 182",
     "--gradient-accent": "linear-gradient(135deg, rgb(255,138,197) 0%, rgb(199,125,255) 100%)"
+  },
+  "android": {
+    "name": "Sakura",
+    "palette": {
+      "accent": "#FF8AC5",
+      "accent2": "#C77DFF",
+      "background": "#1A0A18",
+      "deep": "#2A1027",
+      "panel": "#371633",
+      "text": "#FFF0F7",
+      "muted": "#C59BB6",
+      "panelOpacity": 0.82,
+      "followWallpaper": false
+    },
+    "fonts": {
+      "heading": "Sora",
+      "body": "Sora",
+      "label": "Sora",
+      "uppercaseLabels": false
+    },
+    "shape": {
+      "corners": "Pill",
+      "cornerSize": 24,
+      "borderStyle": "Glow",
+      "glow": 0.3,
+      "borderWidth": 1.0,
+      "brackets": false,
+      "borderColor": "accent",
+      "glowRadius": 0.0
+    },
+    "backdrop": {
+      "style": "Nebula",
+      "intensity": 0.7,
+      "speed": 0.5,
+      "scanlines": false,
+      "vignette": true,
+      "animated": true
+    },
+    "motion": {
+      "screenTransition": "Rise",
+      "tileEntrance": "Pop",
+      "pressScale": 0.92,
+      "bounce": 0.7,
+      "pulse": true,
+      "sheen": false,
+      "speed": 1.0
+    },
+    "tv": {
+      "layout": "Rows",
+      "cards": "Poster",
+      "rowTitle": "Light",
+      "posterWidthDp": 112,
+      "posterRadius": 24,
+      "showTitles": true,
+      "showRatings": false
+    }
   }
 }

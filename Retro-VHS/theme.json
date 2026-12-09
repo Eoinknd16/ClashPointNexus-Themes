@@ -26,7 +26,11 @@
     "focus": "underline",
     "titles": true,
     "ratings": true,
-    "rowTitle": "caps"
+    "rowTitle": "caps",
+    "layout": "rows",
+    "cards": "compact",
+    "transition": "slide",
+    "header": "underline"
   },
   "heroImage": "hero.jpg",
   "preview": "preview.jpg",
@@ -39,5 +43,61 @@
     "--color-accent-2": "228 87 46",
     "--color-muted": "191 154 120",
     "--gradient-accent": "linear-gradient(135deg, rgb(255,159,28) 0%, rgb(228,87,46) 100%)"
+  },
+  "android": {
+    "name": "Retro VHS",
+    "palette": {
+      "accent": "#FF9F1C",
+      "accent2": "#E4572E",
+      "background": "#160B05",
+      "deep": "#24140A",
+      "panel": "#2F1B0E",
+      "text": "#FFEFD8",
+      "muted": "#BF9A78",
+      "panelOpacity": 0.82,
+      "followWallpaper": false
+    },
+    "fonts": {
+      "heading": "JetBrainsMono",
+      "body": "JetBrainsMono",
+      "label": "JetBrainsMono",
+      "uppercaseLabels": true
+    },
+    "shape": {
+      "corners": "Square",
+      "cornerSize": 0,
+      "borderStyle": "Double",
+      "glow": 0.0,
+      "borderWidth": 1.0,
+      "brackets": true,
+      "borderColor": "accent",
+      "glowRadius": 0.0
+    },
+    "backdrop": {
+      "style": "Waves",
+      "intensity": 0.8,
+      "speed": 0.5,
+      "scanlines": true,
+      "vignette": true,
+      "animated": true
+    },
+    "motion": {
+      "screenTransition": "Slide",
+      "tileEntrance": "Flip",
+      "pressScale": 0.96,
+      "bounce": 0.1,
+      "pulse": false,
+      "sheen": false,
+      "speed": 1.0
+    },
+    "tv": {
+      "layout": "Rows",
+      "cards": "Compact",
+      "rowTitle": "Caps",
+      "posterWidthDp": 96,
+      "posterRadius": 0,
+      "showTitles": true,
+      "showRatings": true
+    }
   }
 }

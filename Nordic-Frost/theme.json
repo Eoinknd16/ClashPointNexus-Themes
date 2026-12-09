@@ -26,7 +26,11 @@
     "focus": "lift",
     "titles": true,
     "ratings": false,
-    "rowTitle": "bold"
+    "rowTitle": "bold",
+    "layout": "hero",
+    "cards": "poster",
+    "transition": "rise",
+    "header": "minimal"
   },
   "heroImage": "hero.jpg",
   "preview": "preview.jpg",
@@ -39,5 +43,61 @@
     "--color-accent-2": "108 143 199",
     "--color-muted": "94 107 125",
     "--gradient-accent": "linear-gradient(135deg, rgb(46,107,214) 0%, rgb(108,143,199) 100%)"
+  },
+  "android": {
+    "name": "Nordic Frost",
+    "palette": {
+      "accent": "#2E6BD6",
+      "accent2": "#6C8FC7",
+      "background": "#EEF2F6",
+      "deep": "#FFFFFF",
+      "panel": "#FFFFFF",
+      "text": "#141A24",
+      "muted": "#5E6B7D",
+      "panelOpacity": 0.92,
+      "followWallpaper": false
+    },
+    "fonts": {
+      "heading": "Sora",
+      "body": "Sora",
+      "label": "Sora",
+      "uppercaseLabels": false
+    },
+    "shape": {
+      "corners": "Round",
+      "cornerSize": 16,
+      "borderStyle": "Solid",
+      "glow": 0.0,
+      "borderWidth": 1.0,
+      "brackets": false,
+      "borderColor": "muted",
+      "glowRadius": 0.0
+    },
+    "backdrop": {
+      "style": "Plain",
+      "intensity": 1.0,
+      "speed": 1.0,
+      "scanlines": false,
+      "vignette": false,
+      "animated": false
+    },
+    "motion": {
+      "screenTransition": "Fade",
+      "tileEntrance": "Rise",
+      "pressScale": 0.96,
+      "bounce": 0.4,
+      "pulse": false,
+      "sheen": false,
+      "speed": 1.0
+    },
+    "tv": {
+      "layout": "Hero",
+      "cards": "Poster",
+      "rowTitle": "Bold",
+      "posterWidthDp": 112,
+      "posterRadius": 16,
+      "showTitles": true,
+      "showRatings": false
+    }
   }
 }

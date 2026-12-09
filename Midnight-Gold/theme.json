@@ -26,7 +26,11 @@
     "focus": "glow",
     "titles": false,
     "ratings": true,
-    "rowTitle": "caps"
+    "rowTitle": "caps",
+    "layout": "hero",
+    "cards": "poster",
+    "transition": "zoom",
+    "header": "minimal"
   },
   "heroImage": "hero.jpg",
   "preview": "preview.jpg",
@@ -39,5 +43,61 @@
     "--color-accent-2": "245 230 168",
     "--color-muted": "163 155 126",
     "--gradient-accent": "linear-gradient(135deg, rgb(212,175,55) 0%, rgb(245,230,168) 100%)"
+  },
+  "android": {
+    "name": "Midnight Gold",
+    "palette": {
+      "accent": "#D4AF37",
+      "accent2": "#F5E6A8",
+      "background": "#050505",
+      "deep": "#111009",
+      "panel": "#1A1810",
+      "text": "#F7F1DE",
+      "muted": "#A39B7E",
+      "panelOpacity": 0.82,
+      "followWallpaper": false
+    },
+    "fonts": {
+      "heading": "Playfair",
+      "body": "Inter",
+      "label": "SmallCaps",
+      "uppercaseLabels": false
+    },
+    "shape": {
+      "corners": "Cut",
+      "cornerSize": 6,
+      "borderStyle": "Solid",
+      "glow": 0.3,
+      "borderWidth": 1.0,
+      "brackets": true,
+      "borderColor": "accent",
+      "glowRadius": 0.0
+    },
+    "backdrop": {
+      "style": "Stars",
+      "intensity": 0.8,
+      "speed": 0.3,
+      "scanlines": false,
+      "vignette": true,
+      "animated": true
+    },
+    "motion": {
+      "screenTransition": "Scale",
+      "tileEntrance": "Fade",
+      "pressScale": 0.97,
+      "bounce": 0.2,
+      "pulse": false,
+      "sheen": true,
+      "speed": 1.0
+    },
+    "tv": {
+      "layout": "Hero",
+      "cards": "Poster",
+      "rowTitle": "Caps",
+      "posterWidthDp": 140,
+      "posterRadius": 2,
+      "showTitles": false,
+      "showRatings": true
+    }
   }
 }
