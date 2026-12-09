@@ -54,6 +54,8 @@ for (const folder of fs.readdirSync(ROOT).sort()) {
     platforms: Array.isArray(t.platforms) ? t.platforms : ['pc', 'phone', 'firetv', 'samsung'],
     // How the movies & shows section looks: poster size and corners, focus effect, titles, ratings.
     media: t.media || null,
+    // Full Android / Fire TV theme: palette, fonts, shape, backdrop, motion and movies & TV layout.
+    android: t.android || null,
     hero: url(hero),
     preview: url(preview),
     tiles: Object.fromEntries(Object.entries(t.tileImages || {}).filter(([, f]) => has(f)).map(([k, f]) => [k, url(f)])),

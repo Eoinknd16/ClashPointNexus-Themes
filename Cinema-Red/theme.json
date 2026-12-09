@@ -26,7 +26,11 @@
     "focus": "lift",
     "titles": false,
     "ratings": false,
-    "rowTitle": "bold"
+    "rowTitle": "bold",
+    "layout": "hero",
+    "cards": "landscape",
+    "transition": "fade",
+    "header": "minimal"
   },
   "heroImage": "hero.jpg",
   "preview": "preview.jpg",
@@ -39,5 +43,61 @@
     "--color-accent-2": "178 7 16",
     "--color-muted": "179 179 179",
     "--gradient-accent": "linear-gradient(135deg, rgb(229,9,20) 0%, rgb(178,7,16) 100%)"
+  },
+  "android": {
+    "name": "Cinema Red",
+    "palette": {
+      "accent": "#E50914",
+      "accent2": "#B20710",
+      "background": "#000000",
+      "deep": "#141414",
+      "panel": "#1F1F1F",
+      "text": "#FFFFFF",
+      "muted": "#B3B3B3",
+      "panelOpacity": 0.82,
+      "followWallpaper": false
+    },
+    "fonts": {
+      "heading": "Outfit",
+      "body": "Inter",
+      "label": "Inter",
+      "uppercaseLabels": false
+    },
+    "shape": {
+      "corners": "Round",
+      "cornerSize": 4,
+      "borderStyle": "None",
+      "glow": 0.0,
+      "borderWidth": 1.0,
+      "brackets": false,
+      "borderColor": "accent",
+      "glowRadius": 0.0
+    },
+    "backdrop": {
+      "style": "Plain",
+      "intensity": 1.0,
+      "speed": 1.0,
+      "scanlines": false,
+      "vignette": true,
+      "animated": false
+    },
+    "motion": {
+      "screenTransition": "Fade",
+      "tileEntrance": "Fade",
+      "pressScale": 0.97,
+      "bounce": 0.15,
+      "pulse": false,
+      "sheen": false,
+      "speed": 1.0
+    },
+    "tv": {
+      "layout": "Hero",
+      "cards": "Landscape",
+      "rowTitle": "Bold",
+      "posterWidthDp": 112,
+      "posterRadius": 4,
+      "showTitles": false,
+      "showRatings": false
+    }
   }
 }

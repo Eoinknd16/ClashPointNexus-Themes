@@ -26,7 +26,11 @@
     "focus": "ring",
     "titles": true,
     "ratings": true,
-    "rowTitle": "caps"
+    "rowTitle": "caps",
+    "layout": "hero",
+    "cards": "landscape",
+    "transition": "fade",
+    "header": "underline"
   },
   "heroImage": "hero.jpg",
   "preview": "preview.jpg",
@@ -39,5 +43,61 @@
     "--color-accent-2": "140 140 140",
     "--color-muted": "140 140 140",
     "--gradient-accent": "linear-gradient(135deg, rgb(242,242,242) 0%, rgb(140,140,140) 100%)"
+  },
+  "android": {
+    "name": "Noir",
+    "palette": {
+      "accent": "#F2F2F2",
+      "accent2": "#8C8C8C",
+      "background": "#0A0A0A",
+      "deep": "#161616",
+      "panel": "#202020",
+      "text": "#F2F2F2",
+      "muted": "#8C8C8C",
+      "panelOpacity": 0.82,
+      "followWallpaper": false
+    },
+    "fonts": {
+      "heading": "SpaceGrotesk",
+      "body": "Inter",
+      "label": "JetBrainsMono",
+      "uppercaseLabels": true
+    },
+    "shape": {
+      "corners": "Square",
+      "cornerSize": 2,
+      "borderStyle": "Solid",
+      "glow": 0.0,
+      "borderWidth": 1.0,
+      "brackets": false,
+      "borderColor": "text",
+      "glowRadius": 0.0
+    },
+    "backdrop": {
+      "style": "Plain",
+      "intensity": 1.0,
+      "speed": 1.0,
+      "scanlines": false,
+      "vignette": true,
+      "animated": false
+    },
+    "motion": {
+      "screenTransition": "Fade",
+      "tileEntrance": "None",
+      "pressScale": 0.98,
+      "bounce": 0.0,
+      "pulse": false,
+      "sheen": false,
+      "speed": 1.0
+    },
+    "tv": {
+      "layout": "Hero",
+      "cards": "Landscape",
+      "rowTitle": "Caps",
+      "posterWidthDp": 112,
+      "posterRadius": 6,
+      "showTitles": true,
+      "showRatings": true
+    }
   }
 }
