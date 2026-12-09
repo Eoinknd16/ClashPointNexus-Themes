@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-09T23:29:32.832Z",
+  "updated": "2026-12-09T23:49:04.069Z",
   "themes": [
     {
       "folder": "Cinema-Red",
@@ -29,7 +29,7 @@
         "posterSize": "large",
         "posterRadius": 4,
         "focus": "lift",
-        "titles": false,
+        "titles": true,
         "ratings": false,
         "rowTitle": "bold",
         "layout": "hero",
@@ -89,7 +89,7 @@
           "rowTitle": "Bold",
           "posterWidthDp": 112,
           "posterRadius": 4,
-          "showTitles": false,
+          "showTitles": true,
           "showRatings": false
         }
       },
@@ -287,7 +287,7 @@
         "posterSize": "large",
         "posterRadius": 2,
         "focus": "glow",
-        "titles": false,
+        "titles": true,
         "ratings": true,
         "rowTitle": "caps",
         "layout": "hero",
@@ -347,7 +347,7 @@
           "rowTitle": "Caps",
           "posterWidthDp": 140,
           "posterRadius": 2,
-          "showTitles": false,
+          "showTitles": true,
           "showRatings": true
         }
       },
