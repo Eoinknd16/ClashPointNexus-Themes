@@ -1,0 +1,26 @@
+{
+    "name": "main",
+    "author": "main",
+    "colors": {
+        "bg": "#111214",
+        "surface": "#0A0A0B",
+        "panel": "#1B1C20",
+        "accent": "#FB6AFF",
+        "accent2": "#D2C1D2",
+        "text": "#E4E4E7",
+        "muted": "#CCCCCE",
+        "good": "#3DDC97",
+        "warn": "#C1C6D6",
+        "danger": "#FF4D6D"
+    },
+    "backdrop": "stars",
+    "font": "Space Grotesk",
+    "vars": {
+        "--color-bg": "17 18 20",
+        "--color-surface": "10 10 11",
+        "--color-surface-hi": "27 28 32",
+        "--color-accent": "251 106 255",
+        "--color-accent-2": "210 193 210",
+        "--color-muted": "204 204 206"
+    }
+}
