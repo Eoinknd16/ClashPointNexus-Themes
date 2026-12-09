@@ -1,7 +1,97 @@
 {
   "version": 2,
-  "updated": "2026-12-09T22:56:11.513Z",
+  "updated": "2026-12-09T23:01:12.631Z",
   "themes": [
+    {
+      "folder": "Cinema-Red",
+      "name": "Cinema Red",
+      "author": "Nexus",
+      "description": "Pitch black, big posters and that red. Built for movie night.",
+      "colors": {
+        "bg": "#000000",
+        "surface": "#141414",
+        "panel": "#1F1F1F",
+        "accent": "#E50914",
+        "accent2": "#B20710",
+        "muted": "#B3B3B3",
+        "text": "#FFFFFF"
+      },
+      "backdrop": "plain",
+      "font": "Outfit",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "posterSize": "large",
+        "posterRadius": 4,
+        "focus": "lift",
+        "titles": false,
+        "ratings": false,
+        "rowTitle": "bold"
+      },
+      "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Cinema-Red/hero.jpg",
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Cinema-Red/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "0 0 0",
+        "--color-surface": "20 20 20",
+        "--color-surface-hi": "31 31 31",
+        "--color-surface-hover": "31 31 31",
+        "--color-accent": "229 9 20",
+        "--color-accent-2": "178 7 16",
+        "--color-muted": "179 179 179",
+        "--gradient-accent": "linear-gradient(135deg, rgb(229,9,20) 0%, rgb(178,7,16) 100%)"
+      }
+    },
+    {
+      "folder": "Forest-Matinee",
+      "name": "Forest Matinee",
+      "author": "Nexus",
+      "description": "Old-cinema green and gold with a serif touch.",
+      "colors": {
+        "bg": "#07160F",
+        "surface": "#0E2419",
+        "panel": "#143023",
+        "accent": "#E3B341",
+        "accent2": "#7FB685",
+        "muted": "#9DB3A4",
+        "text": "#F3EEDC"
+      },
+      "backdrop": "nebula",
+      "font": "Playfair Display",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "posterSize": "medium",
+        "posterRadius": 10,
+        "focus": "ring",
+        "titles": true,
+        "ratings": true,
+        "rowTitle": "light"
+      },
+      "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Forest-Matinee/hero.jpg",
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Forest-Matinee/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "7 22 15",
+        "--color-surface": "14 36 25",
+        "--color-surface-hi": "20 48 35",
+        "--color-surface-hover": "20 48 35",
+        "--color-accent": "227 179 65",
+        "--color-accent-2": "127 182 133",
+        "--color-muted": "157 179 164",
+        "--gradient-accent": "linear-gradient(135deg, rgb(227,179,65) 0%, rgb(127,182,133) 100%)"
+      }
+    },
     {
       "folder": "LowPoly",
       "name": "LowPoly",
@@ -18,6 +108,14 @@
       },
       "backdrop": "stars",
       "font": null,
+      "category": "all",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": null,
       "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/LowPoly/hero.png",
       "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/LowPoly/hero.png",
       "tiles": {
@@ -42,6 +140,96 @@
       }
     },
     {
+      "folder": "Midnight-Gold",
+      "name": "Midnight Gold",
+      "author": "Nexus",
+      "description": "Black tie: deep black, gold light and sharp edges.",
+      "colors": {
+        "bg": "#050505",
+        "surface": "#111009",
+        "panel": "#1A1810",
+        "accent": "#D4AF37",
+        "accent2": "#F5E6A8",
+        "muted": "#A39B7E",
+        "text": "#F7F1DE"
+      },
+      "backdrop": "stars",
+      "font": "Playfair Display",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "posterSize": "large",
+        "posterRadius": 2,
+        "focus": "glow",
+        "titles": false,
+        "ratings": true,
+        "rowTitle": "caps"
+      },
+      "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Midnight-Gold/hero.jpg",
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Midnight-Gold/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "5 5 5",
+        "--color-surface": "17 16 9",
+        "--color-surface-hi": "26 24 16",
+        "--color-surface-hover": "26 24 16",
+        "--color-accent": "212 175 55",
+        "--color-accent-2": "245 230 168",
+        "--color-muted": "163 155 126",
+        "--gradient-accent": "linear-gradient(135deg, rgb(212,175,55) 0%, rgb(245,230,168) 100%)"
+      }
+    },
+    {
+      "folder": "Neon-Arcade",
+      "name": "Neon Arcade",
+      "author": "Nexus",
+      "description": "Synthwave sunset: hot pink, cyan and a glowing grid.",
+      "colors": {
+        "bg": "#14041F",
+        "surface": "#220A33",
+        "panel": "#2E0F45",
+        "accent": "#FF2BD6",
+        "accent2": "#00E5FF",
+        "muted": "#B58AC9",
+        "text": "#FDF2FF"
+      },
+      "backdrop": "grid",
+      "font": "Unbounded",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "posterSize": "medium",
+        "posterRadius": 14,
+        "focus": "glow",
+        "titles": true,
+        "ratings": true,
+        "rowTitle": "caps"
+      },
+      "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Neon-Arcade/hero.jpg",
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Neon-Arcade/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "20 4 31",
+        "--color-surface": "34 10 51",
+        "--color-surface-hi": "46 15 69",
+        "--color-surface-hover": "46 15 69",
+        "--color-accent": "255 43 214",
+        "--color-accent-2": "0 229 255",
+        "--color-muted": "181 138 201",
+        "--gradient-accent": "linear-gradient(135deg, rgb(255,43,214) 0%, rgb(0,229,255) 100%)"
+      }
+    },
+    {
       "folder": "NightScape",
       "name": "NightScape",
       "author": null,
@@ -57,6 +245,14 @@
       },
       "backdrop": "stars",
       "font": null,
+      "category": "all",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": null,
       "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/NightScape/hero.jpg",
       "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/NightScape/hero.jpg",
       "tiles": {
@@ -80,6 +276,276 @@
       }
     },
     {
+      "folder": "Noir",
+      "name": "Noir",
+      "author": "Nexus",
+      "description": "Black and white film. No colour, all contrast.",
+      "colors": {
+        "bg": "#0A0A0A",
+        "surface": "#161616",
+        "panel": "#202020",
+        "accent": "#F2F2F2",
+        "accent2": "#8C8C8C",
+        "muted": "#8C8C8C",
+        "text": "#F2F2F2"
+      },
+      "backdrop": "plain",
+      "font": "Space Grotesk",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "posterSize": "medium",
+        "posterRadius": 6,
+        "focus": "ring",
+        "titles": true,
+        "ratings": true,
+        "rowTitle": "caps"
+      },
+      "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Noir/hero.jpg",
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Noir/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "10 10 10",
+        "--color-surface": "22 22 22",
+        "--color-surface-hi": "32 32 32",
+        "--color-surface-hover": "32 32 32",
+        "--color-accent": "242 242 242",
+        "--color-accent-2": "140 140 140",
+        "--color-muted": "140 140 140",
+        "--gradient-accent": "linear-gradient(135deg, rgb(242,242,242) 0%, rgb(140,140,140) 100%)"
+      }
+    },
+    {
+      "folder": "Nordic-Frost",
+      "name": "Nordic Frost",
+      "author": "Nexus",
+      "description": "A bright, airy light theme with cool blues.",
+      "colors": {
+        "bg": "#EEF2F6",
+        "surface": "#FFFFFF",
+        "panel": "#FFFFFF",
+        "accent": "#2E6BD6",
+        "accent2": "#6C8FC7",
+        "muted": "#5E6B7D",
+        "text": "#141A24"
+      },
+      "backdrop": "plain",
+      "font": "Sora",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "posterSize": "medium",
+        "posterRadius": 16,
+        "focus": "lift",
+        "titles": true,
+        "ratings": false,
+        "rowTitle": "bold"
+      },
+      "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Nordic-Frost/hero.jpg",
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Nordic-Frost/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "238 242 246",
+        "--color-surface": "255 255 255",
+        "--color-surface-hi": "255 255 255",
+        "--color-surface-hover": "255 255 255",
+        "--color-accent": "46 107 214",
+        "--color-accent-2": "108 143 199",
+        "--color-muted": "94 107 125",
+        "--gradient-accent": "linear-gradient(135deg, rgb(46,107,214) 0%, rgb(108,143,199) 100%)"
+      }
+    },
+    {
+      "folder": "Ocean-Stream",
+      "name": "Ocean Stream",
+      "author": "Nexus",
+      "description": "Deep navy with a bright streaming blue.",
+      "colors": {
+        "bg": "#0F171E",
+        "surface": "#1A242F",
+        "panel": "#232F3E",
+        "accent": "#00A8E1",
+        "accent2": "#1399FF",
+        "muted": "#8197A4",
+        "text": "#F2F8FA"
+      },
+      "backdrop": "waves",
+      "font": "Manrope",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "posterSize": "medium",
+        "posterRadius": 8,
+        "focus": "ring",
+        "titles": true,
+        "ratings": true,
+        "rowTitle": "bold"
+      },
+      "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Ocean-Stream/hero.jpg",
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Ocean-Stream/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "15 23 30",
+        "--color-surface": "26 36 47",
+        "--color-surface-hi": "35 47 62",
+        "--color-surface-hover": "35 47 62",
+        "--color-accent": "0 168 225",
+        "--color-accent-2": "19 153 255",
+        "--color-muted": "129 151 164",
+        "--gradient-accent": "linear-gradient(135deg, rgb(0,168,225) 0%, rgb(19,153,255) 100%)"
+      }
+    },
+    {
+      "folder": "Retro-VHS",
+      "name": "Retro VHS",
+      "author": "Nexus",
+      "description": "Warm tape glow, scanlines and a typewriter feel.",
+      "colors": {
+        "bg": "#160B05",
+        "surface": "#24140A",
+        "panel": "#2F1B0E",
+        "accent": "#FF9F1C",
+        "accent2": "#E4572E",
+        "muted": "#BF9A78",
+        "text": "#FFEFD8"
+      },
+      "backdrop": "waves",
+      "font": "JetBrains Mono",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "posterSize": "small",
+        "posterRadius": 0,
+        "focus": "underline",
+        "titles": true,
+        "ratings": true,
+        "rowTitle": "caps"
+      },
+      "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Retro-VHS/hero.jpg",
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Retro-VHS/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "22 11 5",
+        "--color-surface": "36 20 10",
+        "--color-surface-hi": "47 27 14",
+        "--color-surface-hover": "47 27 14",
+        "--color-accent": "255 159 28",
+        "--color-accent-2": "228 87 46",
+        "--color-muted": "191 154 120",
+        "--gradient-accent": "linear-gradient(135deg, rgb(255,159,28) 0%, rgb(228,87,46) 100%)"
+      }
+    },
+    {
+      "folder": "Sakura",
+      "name": "Sakura",
+      "author": "Nexus",
+      "description": "Plum night with cherry-blossom pink.",
+      "colors": {
+        "bg": "#1A0A18",
+        "surface": "#2A1027",
+        "panel": "#371633",
+        "accent": "#FF8AC5",
+        "accent2": "#C77DFF",
+        "muted": "#C59BB6",
+        "text": "#FFF0F7"
+      },
+      "backdrop": "nebula",
+      "font": "Sora",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "posterSize": "medium",
+        "posterRadius": 24,
+        "focus": "lift",
+        "titles": true,
+        "ratings": false,
+        "rowTitle": "light"
+      },
+      "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Sakura/hero.jpg",
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Sakura/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "26 10 24",
+        "--color-surface": "42 16 39",
+        "--color-surface-hi": "55 22 51",
+        "--color-surface-hover": "55 22 51",
+        "--color-accent": "255 138 197",
+        "--color-accent-2": "199 125 255",
+        "--color-muted": "197 155 182",
+        "--gradient-accent": "linear-gradient(135deg, rgb(255,138,197) 0%, rgb(199,125,255) 100%)"
+      }
+    },
+    {
+      "folder": "Velvet",
+      "name": "Velvet",
+      "author": "Nexus",
+      "description": "Soft graphite glass and big rounded art, calm and premium.",
+      "colors": {
+        "bg": "#111114",
+        "surface": "#1C1C21",
+        "panel": "#26262D",
+        "accent": "#FFFFFF",
+        "accent2": "#A8A8B8",
+        "muted": "#9A9AA6",
+        "text": "#F5F5F7"
+      },
+      "backdrop": "nebula",
+      "font": "Inter",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "posterSize": "large",
+        "posterRadius": 22,
+        "focus": "glow",
+        "titles": true,
+        "ratings": false,
+        "rowTitle": "light"
+      },
+      "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Velvet/hero.jpg",
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Velvet/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "17 17 20",
+        "--color-surface": "28 28 33",
+        "--color-surface-hi": "38 38 45",
+        "--color-surface-hover": "38 38 45",
+        "--color-accent": "255 255 255",
+        "--color-accent-2": "168 168 184",
+        "--color-muted": "154 154 166",
+        "--gradient-accent": "linear-gradient(135deg, rgb(255,255,255) 0%, rgb(168,168,184) 100%)"
+      }
+    },
+    {
       "folder": "main",
       "name": "main",
       "author": "main",
@@ -98,6 +564,14 @@
       },
       "backdrop": "stars",
       "font": "Space Grotesk",
+      "category": "all",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": null,
       "hero": null,
       "preview": null,
       "tiles": {},

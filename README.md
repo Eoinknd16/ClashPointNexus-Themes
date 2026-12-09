@@ -41,4 +41,8 @@ Everything is optional; a folder with just a `hero.jpg` works.
 | `font` | phone, Fire TV | e.g. `Inter`, `Manrope`, `Space Grotesk`, `Sora`, `Outfit` |
 | `heroImage` | all | Background picture (PC home hero; TVs' backdrop) |
 | `tileImages` | PC | Home tile pictures |
+| `category` | all | `media` (movies & shows section), `launcher` (home screens) or `all` |
+| `platforms` | all | Any of `pc`, `phone`, `firetv`, `samsung` (default: all) |
+| `media` | phone, TVs | `posterSize` small/medium/large, `posterRadius` px, `focus` lift/glow/ring/underline, `titles`, `ratings`, `rowTitle` bold/light/caps |
+| `preview` | all | Small picture for the theme store card |
 | `vars` | PC | Raw CSS variables (space-separated RGB for colours) |
