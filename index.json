@@ -1,0 +1,83 @@
+{
+  "version": 2,
+  "updated": "2026-12-09T22:40:08.192Z",
+  "themes": [
+    {
+      "folder": "LowPoly",
+      "name": "LowPoly",
+      "author": null,
+      "description": null,
+      "colors": {
+        "bg": "#0A0A10",
+        "surface": "#15151F",
+        "panel": "#1E1E2C",
+        "accent": "#5B8CFF",
+        "accent2": "#A06BFF",
+        "muted": "#8F8FA3",
+        "text": "#EEF2F8"
+      },
+      "backdrop": "stars",
+      "font": null,
+      "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/LowPoly/hero.png",
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/LowPoly/hero.png",
+      "tiles": {
+        "games": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/LowPoly/games.jpg",
+        "tv": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/LowPoly/tv.jpg",
+        "browse": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/LowPoly/browser.jpg",
+        "apps": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/LowPoly/apps.jpg",
+        "arcade": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/LowPoly/arcade.jpg"
+      },
+      "vars": {
+        "--color-bg": "10 10 16",
+        "--color-surface": "21 21 31",
+        "--color-surface-hi": "30 30 44",
+        "--color-surface-hover": "38 38 58",
+        "--color-accent": "91 140 255",
+        "--color-accent-2": "160 107 255",
+        "--color-muted": "143 143 163",
+        "--gradient-app-glow": "radial-gradient(ellipse 80% 60% at 15% -10%, rgba(91,140,255,0.16), transparent 60%), radial-gradient(ellipse 70% 50% at 100% 10%, rgba(160,107,255,0.12), transparent 60%)",
+        "--gradient-accent": "linear-gradient(135deg, rgb(91,140,255) 0%, rgb(160,107,255) 100%)",
+        "--shadow-focus": "0 0 0 3px rgba(91,140,255,0.6), 0 0 18px rgba(91,140,255,0.22), 0 8px 20px rgba(0,0,0,0.45)",
+        "--shadow-panel": "-24px 0 60px rgba(0,0,0,0.5)"
+      }
+    },
+    {
+      "folder": "NightScape",
+      "name": "NightScape",
+      "author": null,
+      "description": null,
+      "colors": {
+        "bg": "#0A0A10",
+        "surface": "#15151F",
+        "panel": "#1E1E2C",
+        "accent": "#5B8CFF",
+        "accent2": "#A06BFF",
+        "muted": "#8F8FA3",
+        "text": "#EEF2F8"
+      },
+      "backdrop": "stars",
+      "font": null,
+      "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/NightScape/hero.jpg",
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/NightScape/hero.jpg",
+      "tiles": {
+        "games": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/NightScape/games.jpg",
+        "tv": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/NightScape/tv.jpg",
+        "apps": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/NightScape/apps.jpg",
+        "arcade": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/NightScape/arcade.jpg"
+      },
+      "vars": {
+        "--color-bg": "10 10 16",
+        "--color-surface": "21 21 31",
+        "--color-surface-hi": "30 30 44",
+        "--color-surface-hover": "38 38 58",
+        "--color-accent": "91 140 255",
+        "--color-accent-2": "160 107 255",
+        "--color-muted": "143 143 163",
+        "--gradient-app-glow": "radial-gradient(ellipse 80% 60% at 15% -10%, rgba(91,140,255,0.16), transparent 60%), radial-gradient(ellipse 70% 50% at 100% 10%, rgba(160,107,255,0.12), transparent 60%)",
+        "--gradient-accent": "linear-gradient(135deg, rgb(91,140,255) 0%, rgb(160,107,255) 100%)",
+        "--shadow-focus": "0 0 0 3px rgba(91,140,255,0.6), 0 0 18px rgba(91,140,255,0.22), 0 8px 20px rgba(0,0,0,0.45)",
+        "--shadow-panel": "-24px 0 60px rgba(0,0,0,0.5)"
+      }
+    }
+  ]
+}
