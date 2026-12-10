@@ -1,0 +1,87 @@
+{
+  "name": "The Weekly",
+  "author": "Nexus",
+  "description": "A weekend paper: a cover story, a Top 10 with giant numbers, features and listings. Light, serif, red ink.",
+  "category": "media",
+  "platforms": [
+    "pc",
+    "phone",
+    "firetv",
+    "samsung"
+  ],
+  "colors": {
+    "bg": "#F4EEE2",
+    "surface": "#FFFFFF",
+    "panel": "#FFFFFF",
+    "accent": "#C8102E",
+    "accent2": "#1A1A1A",
+    "text": "#141414",
+    "muted": "#5E5648"
+  },
+  "backdrop": "plain",
+  "font": "Playfair",
+  "media": {
+    "shell": "magazine",
+    "layout": "rows",
+    "posterSize": "medium",
+    "posterRadius": 0,
+    "focus": "underline",
+    "titles": true,
+    "ratings": true,
+    "rowTitle": "bold",
+    "transition": "rise",
+    "header": "underline"
+  },
+  "heroImage": "hero.jpg",
+  "preview": "preview.jpg",
+  "vars": {
+    "--color-bg": "244 238 226",
+    "--color-surface": "255 255 255",
+    "--color-surface-hi": "255 255 255",
+    "--color-surface-hover": "255 255 255",
+    "--color-accent": "200 16 46",
+    "--color-accent-2": "26 26 26",
+    "--color-muted": "94 86 72"
+  },
+  "android": {
+    "name": "The Weekly",
+    "palette": {
+      "accent": "#C8102E",
+      "accent2": "#1A1A1A",
+      "background": "#F4EEE2",
+      "deep": "#FFFFFF",
+      "panel": "#FFFFFF",
+      "text": "#141414",
+      "muted": "#5E5648",
+      "panelOpacity": 0.9
+    },
+    "fonts": {
+      "heading": "Playfair",
+      "body": "Inter",
+      "label": "Playfair",
+      "uppercaseLabels": false
+    },
+    "shape": {
+      "corners": "Square",
+      "cornerSize": 0,
+      "borderStyle": "Solid",
+      "glow": 0.2,
+      "brackets": false
+    },
+    "backdrop": {
+      "style": "Plain",
+      "animated": false
+    },
+    "motion": {
+      "screenTransition": "Rise"
+    },
+    "tv": {
+      "layout": "Hero",
+      "cards": "Landscape",
+      "rowTitle": "Bold",
+      "posterWidthDp": 112,
+      "posterRadius": 0,
+      "showTitles": true
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "name": "Lounge",
+  "author": "Nexus",
+  "description": "A late-night jazz bar: one shelf at a time in a 3D cover-flow, the film filling the room.",
+  "category": "media",
+  "platforms": [
+    "pc",
+    "phone",
+    "firetv",
+    "samsung"
+  ],
+  "colors": {
+    "bg": "#03181A",
+    "surface": "#082629",
+    "panel": "#0D3236",
+    "accent": "#E0B25A",
+    "accent2": "#5FB3A7",
+    "text": "#F7EFE0",
+    "muted": "#9DB7B1"
+  },
+  "backdrop": "plain",
+  "font": "Playfair",
+  "media": {
+    "shell": "coverflow",
+    "layout": "rows",
+    "posterSize": "large",
+    "posterRadius": 12,
+    "focus": "glow",
+    "titles": true,
+    "ratings": true,
+    "rowTitle": "light",
+    "transition": "zoom",
+    "header": "minimal"
+  },
+  "heroImage": "hero.jpg",
+  "preview": "preview.jpg",
+  "vars": {
+    "--color-bg": "3 24 26",
+    "--color-surface": "8 38 41",
+    "--color-surface-hi": "13 50 54",
+    "--color-surface-hover": "13 50 54",
+    "--color-accent": "224 178 90",
+    "--color-accent-2": "95 179 167",
+    "--color-muted": "157 183 177"
+  },
+  "android": {
+    "name": "Lounge",
+    "palette": {
+      "accent": "#E0B25A",
+      "accent2": "#5FB3A7",
+      "background": "#03181A",
+      "deep": "#082629",
+      "panel": "#0D3236",
+      "text": "#F7EFE0",
+      "muted": "#9DB7B1",
+      "panelOpacity": 0.82
+    },
+    "fonts": {
+      "heading": "Playfair",
+      "body": "Inter",
+      "label": "Playfair",
+      "uppercaseLabels": false
+    },
+    "shape": {
+      "corners": "Round",
+      "cornerSize": 12,
+      "borderStyle": "Solid",
+      "glow": 0.2,
+      "brackets": false
+    },
+    "backdrop": {
+      "style": "Plain",
+      "animated": false
+    },
+    "motion": {
+      "screenTransition": "Scale"
+    },
+    "tv": {
+      "layout": "Hero",
+      "cards": "Poster",
+      "rowTitle": "Light",
+      "posterWidthDp": 140,
+      "posterRadius": 12,
+      "showTitles": true
+    }
+  }
+}

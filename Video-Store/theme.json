@@ -1,0 +1,87 @@
+{
+  "name": "Video Store",
+  "author": "Nexus",
+  "description": "Friday night at the video shop: every row is an aisle down the side, the shelf is a wall of tapes.",
+  "category": "media",
+  "platforms": [
+    "pc",
+    "phone",
+    "firetv",
+    "samsung"
+  ],
+  "colors": {
+    "bg": "#06123A",
+    "surface": "#0B1C52",
+    "panel": "#112463",
+    "accent": "#FFCC00",
+    "accent2": "#E23B3B",
+    "text": "#FFFFFF",
+    "muted": "#9FB0DA"
+  },
+  "backdrop": "plain",
+  "font": "Outfit",
+  "media": {
+    "shell": "rail",
+    "layout": "rows",
+    "posterSize": "medium",
+    "posterRadius": 4,
+    "focus": "glow",
+    "titles": true,
+    "ratings": true,
+    "rowTitle": "bold",
+    "transition": "slide",
+    "header": "minimal"
+  },
+  "heroImage": "hero.jpg",
+  "preview": "preview.jpg",
+  "vars": {
+    "--color-bg": "6 18 58",
+    "--color-surface": "11 28 82",
+    "--color-surface-hi": "17 36 99",
+    "--color-surface-hover": "17 36 99",
+    "--color-accent": "255 204 0",
+    "--color-accent-2": "226 59 59",
+    "--color-muted": "159 176 218"
+  },
+  "android": {
+    "name": "Video Store",
+    "palette": {
+      "accent": "#FFCC00",
+      "accent2": "#E23B3B",
+      "background": "#06123A",
+      "deep": "#0B1C52",
+      "panel": "#112463",
+      "text": "#FFFFFF",
+      "muted": "#9FB0DA",
+      "panelOpacity": 0.82
+    },
+    "fonts": {
+      "heading": "Outfit",
+      "body": "Inter",
+      "label": "Outfit",
+      "uppercaseLabels": false
+    },
+    "shape": {
+      "corners": "Square",
+      "cornerSize": 4,
+      "borderStyle": "Solid",
+      "glow": 0.2,
+      "brackets": false
+    },
+    "backdrop": {
+      "style": "Plain",
+      "animated": false
+    },
+    "motion": {
+      "screenTransition": "Slide"
+    },
+    "tv": {
+      "layout": "Rows",
+      "cards": "Compact",
+      "rowTitle": "Bold",
+      "posterWidthDp": 96,
+      "posterRadius": 4,
+      "showTitles": true
+    }
+  }
+}

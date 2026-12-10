@@ -45,6 +45,7 @@ Everything is optional; a folder with just a `hero.jpg` works.
 | `platforms` | all | Any of `pc`, `phone`, `firetv`, `samsung` (default: all) |
 | `media` | phone, TVs | `posterSize` small/medium/large, `posterRadius` px, `focus` lift/glow/ring/underline, `titles`, `ratings`, `rowTitle` bold/light/caps |
 | `android` | phone, Fire TV | A full theme: `palette`, `fonts`, `shape`, `backdrop`, `motion` and `tv` (layout `Rows`/`Hero`, cards `Poster`/`Landscape`/`Compact`, `rowTitle`). Phones can put it on the whole app, only movies & TV, or only home. Share my look writes this for you. |
+| `media.shell` | Samsung TV (phone soon) | How you browse: `rail` (menu of rows down the side + poster wall), `coverflow` (one row at a time in 3D), `guide` (rows are TV channels on a timeline), `magazine` (each row a different page: Top 10, features, wide) or leave out for classic rows |
 | `media.layout`, `cards`, `transition`, `header` | Samsung TV | `hero`/`rows`; `poster`/`landscape`/`compact`; `fade`/`slide`/`zoom`/`rise`; `pills`/`underline`/`minimal` |
 | `options` | phone, TVs | Your theme's own variants: `[{ "id", "label", "choices": [{ "label", "swatch"?, "patch": { …any fields above… } }] }]`. Everyone can also tune colour, layout, cards, font and more on top. |
 | `preview` | all | Small picture for the theme store card |
