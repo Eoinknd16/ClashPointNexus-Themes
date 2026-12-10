@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-10T00:04:24.154Z",
+  "updated": "2026-12-10T00:28:07.276Z",
   "themes": [
     {
       "folder": "Cinema-Red",
@@ -296,6 +296,276 @@
         "--color-accent-2": "127 182 133",
         "--color-muted": "157 179 164",
         "--gradient-accent": "linear-gradient(135deg, rgb(227,179,65) 0%, rgb(127,182,133) 100%)"
+      }
+    },
+    {
+      "folder": "Holo-Deck",
+      "name": "Holo Deck",
+      "author": "Nexus",
+      "description": "A starship console: holographic cover-flow, cyan light, everything floating.",
+      "colors": {
+        "bg": "#00060C",
+        "surface": "#03141C",
+        "panel": "#06202B",
+        "accent": "#00E5FF",
+        "accent2": "#7C4DFF",
+        "muted": "#7FA9B5",
+        "text": "#E6FBFF"
+      },
+      "backdrop": "grid",
+      "font": "Unbounded",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "shell": "coverflow",
+        "layout": "rows",
+        "posterSize": "large",
+        "posterRadius": 18,
+        "focus": "glow",
+        "titles": true,
+        "ratings": true,
+        "rowTitle": "caps",
+        "transition": "zoom",
+        "header": "pills"
+      },
+      "android": {
+        "name": "Holo Deck",
+        "palette": {
+          "accent": "#00E5FF",
+          "accent2": "#7C4DFF",
+          "background": "#00060C",
+          "deep": "#03141C",
+          "panel": "#06202B",
+          "text": "#E6FBFF",
+          "muted": "#7FA9B5",
+          "panelOpacity": 0.82
+        },
+        "fonts": {
+          "heading": "Unbounded",
+          "body": "Inter",
+          "label": "Unbounded",
+          "uppercaseLabels": true
+        },
+        "shape": {
+          "corners": "Round",
+          "cornerSize": 18,
+          "borderStyle": "Solid",
+          "glow": 0.2,
+          "brackets": false
+        },
+        "backdrop": {
+          "style": "Grid",
+          "animated": true
+        },
+        "motion": {
+          "screenTransition": "Scale"
+        },
+        "tv": {
+          "layout": "Hero",
+          "cards": "Poster",
+          "rowTitle": "Caps",
+          "posterWidthDp": 140,
+          "posterRadius": 18,
+          "showTitles": true
+        }
+      },
+      "options": [],
+      "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Holo-Deck/hero.jpg",
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Holo-Deck/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "0 6 12",
+        "--color-surface": "3 20 28",
+        "--color-surface-hi": "6 32 43",
+        "--color-surface-hover": "6 32 43",
+        "--color-accent": "0 229 255",
+        "--color-accent-2": "124 77 255",
+        "--color-muted": "127 169 181"
+      }
+    },
+    {
+      "folder": "Late-Night-Guide",
+      "name": "Late Night Guide",
+      "author": "Nexus",
+      "description": "Old cable TV: rows are channels, films are programmes on tonight's timeline.",
+      "colors": {
+        "bg": "#081B5C",
+        "surface": "#0E2A7A",
+        "panel": "#14348F",
+        "accent": "#FFD43B",
+        "accent2": "#7FD1FF",
+        "muted": "#A9B9E8",
+        "text": "#FFFFFF"
+      },
+      "backdrop": "plain",
+      "font": "JetBrainsMono",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "shell": "guide",
+        "layout": "rows",
+        "posterSize": "medium",
+        "posterRadius": 6,
+        "focus": "ring",
+        "titles": true,
+        "ratings": true,
+        "rowTitle": "caps",
+        "transition": "fade",
+        "header": "underline"
+      },
+      "android": {
+        "name": "Late Night Guide",
+        "palette": {
+          "accent": "#FFD43B",
+          "accent2": "#7FD1FF",
+          "background": "#081B5C",
+          "deep": "#0E2A7A",
+          "panel": "#14348F",
+          "text": "#FFFFFF",
+          "muted": "#A9B9E8",
+          "panelOpacity": 0.82
+        },
+        "fonts": {
+          "heading": "JetBrainsMono",
+          "body": "JetBrainsMono",
+          "label": "JetBrainsMono",
+          "uppercaseLabels": true
+        },
+        "shape": {
+          "corners": "Square",
+          "cornerSize": 6,
+          "borderStyle": "Solid",
+          "glow": 0.2,
+          "brackets": false
+        },
+        "backdrop": {
+          "style": "Plain",
+          "animated": false
+        },
+        "motion": {
+          "screenTransition": "Fade"
+        },
+        "tv": {
+          "layout": "Rows",
+          "cards": "Landscape",
+          "rowTitle": "Caps",
+          "posterWidthDp": 112,
+          "posterRadius": 6,
+          "showTitles": true
+        }
+      },
+      "options": [],
+      "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Late-Night-Guide/hero.jpg",
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Late-Night-Guide/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "8 27 92",
+        "--color-surface": "14 42 122",
+        "--color-surface-hi": "20 52 143",
+        "--color-surface-hover": "20 52 143",
+        "--color-accent": "255 212 59",
+        "--color-accent-2": "127 209 255",
+        "--color-muted": "169 185 232"
+      }
+    },
+    {
+      "folder": "Lounge",
+      "name": "Lounge",
+      "author": "Nexus",
+      "description": "A late-night jazz bar: one shelf at a time in a 3D cover-flow, the film filling the room.",
+      "colors": {
+        "bg": "#03181A",
+        "surface": "#082629",
+        "panel": "#0D3236",
+        "accent": "#E0B25A",
+        "accent2": "#5FB3A7",
+        "muted": "#9DB7B1",
+        "text": "#F7EFE0"
+      },
+      "backdrop": "plain",
+      "font": "Playfair",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "shell": "coverflow",
+        "layout": "rows",
+        "posterSize": "large",
+        "posterRadius": 12,
+        "focus": "glow",
+        "titles": true,
+        "ratings": true,
+        "rowTitle": "light",
+        "transition": "zoom",
+        "header": "minimal"
+      },
+      "android": {
+        "name": "Lounge",
+        "palette": {
+          "accent": "#E0B25A",
+          "accent2": "#5FB3A7",
+          "background": "#03181A",
+          "deep": "#082629",
+          "panel": "#0D3236",
+          "text": "#F7EFE0",
+          "muted": "#9DB7B1",
+          "panelOpacity": 0.82
+        },
+        "fonts": {
+          "heading": "Playfair",
+          "body": "Inter",
+          "label": "Playfair",
+          "uppercaseLabels": false
+        },
+        "shape": {
+          "corners": "Round",
+          "cornerSize": 12,
+          "borderStyle": "Solid",
+          "glow": 0.2,
+          "brackets": false
+        },
+        "backdrop": {
+          "style": "Plain",
+          "animated": false
+        },
+        "motion": {
+          "screenTransition": "Scale"
+        },
+        "tv": {
+          "layout": "Hero",
+          "cards": "Poster",
+          "rowTitle": "Light",
+          "posterWidthDp": 140,
+          "posterRadius": 12,
+          "showTitles": true
+        }
+      },
+      "options": [],
+      "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Lounge/hero.jpg",
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Lounge/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "3 24 26",
+        "--color-surface": "8 38 41",
+        "--color-surface-hi": "13 50 54",
+        "--color-surface-hover": "13 50 54",
+        "--color-accent": "224 178 90",
+        "--color-accent-2": "95 179 167",
+        "--color-muted": "157 183 177"
       }
     },
     {
@@ -1282,6 +1552,96 @@
       }
     },
     {
+      "folder": "The-Weekly",
+      "name": "The Weekly",
+      "author": "Nexus",
+      "description": "A weekend paper: a cover story, a Top 10 with giant numbers, features and listings. Light, serif, red ink.",
+      "colors": {
+        "bg": "#F4EEE2",
+        "surface": "#FFFFFF",
+        "panel": "#FFFFFF",
+        "accent": "#C8102E",
+        "accent2": "#1A1A1A",
+        "muted": "#5E5648",
+        "text": "#141414"
+      },
+      "backdrop": "plain",
+      "font": "Playfair",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "shell": "magazine",
+        "layout": "rows",
+        "posterSize": "medium",
+        "posterRadius": 0,
+        "focus": "underline",
+        "titles": true,
+        "ratings": true,
+        "rowTitle": "bold",
+        "transition": "rise",
+        "header": "underline"
+      },
+      "android": {
+        "name": "The Weekly",
+        "palette": {
+          "accent": "#C8102E",
+          "accent2": "#1A1A1A",
+          "background": "#F4EEE2",
+          "deep": "#FFFFFF",
+          "panel": "#FFFFFF",
+          "text": "#141414",
+          "muted": "#5E5648",
+          "panelOpacity": 0.9
+        },
+        "fonts": {
+          "heading": "Playfair",
+          "body": "Inter",
+          "label": "Playfair",
+          "uppercaseLabels": false
+        },
+        "shape": {
+          "corners": "Square",
+          "cornerSize": 0,
+          "borderStyle": "Solid",
+          "glow": 0.2,
+          "brackets": false
+        },
+        "backdrop": {
+          "style": "Plain",
+          "animated": false
+        },
+        "motion": {
+          "screenTransition": "Rise"
+        },
+        "tv": {
+          "layout": "Hero",
+          "cards": "Landscape",
+          "rowTitle": "Bold",
+          "posterWidthDp": 112,
+          "posterRadius": 0,
+          "showTitles": true
+        }
+      },
+      "options": [],
+      "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/The-Weekly/hero.jpg",
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/The-Weekly/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "244 238 226",
+        "--color-surface": "255 255 255",
+        "--color-surface-hi": "255 255 255",
+        "--color-surface-hover": "255 255 255",
+        "--color-accent": "200 16 46",
+        "--color-accent-2": "26 26 26",
+        "--color-muted": "94 86 72"
+      }
+    },
+    {
       "folder": "Velvet",
       "name": "Velvet",
       "author": "Nexus",
@@ -1443,6 +1803,96 @@
         "--color-accent-2": "168 168 184",
         "--color-muted": "154 154 166",
         "--gradient-accent": "linear-gradient(135deg, rgb(255,255,255) 0%, rgb(168,168,184) 100%)"
+      }
+    },
+    {
+      "folder": "Video-Store",
+      "name": "Video Store",
+      "author": "Nexus",
+      "description": "Friday night at the video shop: every row is an aisle down the side, the shelf is a wall of tapes.",
+      "colors": {
+        "bg": "#06123A",
+        "surface": "#0B1C52",
+        "panel": "#112463",
+        "accent": "#FFCC00",
+        "accent2": "#E23B3B",
+        "muted": "#9FB0DA",
+        "text": "#FFFFFF"
+      },
+      "backdrop": "plain",
+      "font": "Outfit",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "shell": "rail",
+        "layout": "rows",
+        "posterSize": "medium",
+        "posterRadius": 4,
+        "focus": "glow",
+        "titles": true,
+        "ratings": true,
+        "rowTitle": "bold",
+        "transition": "slide",
+        "header": "minimal"
+      },
+      "android": {
+        "name": "Video Store",
+        "palette": {
+          "accent": "#FFCC00",
+          "accent2": "#E23B3B",
+          "background": "#06123A",
+          "deep": "#0B1C52",
+          "panel": "#112463",
+          "text": "#FFFFFF",
+          "muted": "#9FB0DA",
+          "panelOpacity": 0.82
+        },
+        "fonts": {
+          "heading": "Outfit",
+          "body": "Inter",
+          "label": "Outfit",
+          "uppercaseLabels": false
+        },
+        "shape": {
+          "corners": "Square",
+          "cornerSize": 4,
+          "borderStyle": "Solid",
+          "glow": 0.2,
+          "brackets": false
+        },
+        "backdrop": {
+          "style": "Plain",
+          "animated": false
+        },
+        "motion": {
+          "screenTransition": "Slide"
+        },
+        "tv": {
+          "layout": "Rows",
+          "cards": "Compact",
+          "rowTitle": "Bold",
+          "posterWidthDp": 96,
+          "posterRadius": 4,
+          "showTitles": true
+        }
+      },
+      "options": [],
+      "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Video-Store/hero.jpg",
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Video-Store/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "6 18 58",
+        "--color-surface": "11 28 82",
+        "--color-surface-hi": "17 36 99",
+        "--color-surface-hover": "17 36 99",
+        "--color-accent": "255 204 0",
+        "--color-accent-2": "226 59 59",
+        "--color-muted": "159 176 218"
       }
     },
     {

@@ -1,0 +1,87 @@
+{
+  "name": "Late Night Guide",
+  "author": "Nexus",
+  "description": "Old cable TV: rows are channels, films are programmes on tonight's timeline.",
+  "category": "media",
+  "platforms": [
+    "pc",
+    "phone",
+    "firetv",
+    "samsung"
+  ],
+  "colors": {
+    "bg": "#081B5C",
+    "surface": "#0E2A7A",
+    "panel": "#14348F",
+    "accent": "#FFD43B",
+    "accent2": "#7FD1FF",
+    "text": "#FFFFFF",
+    "muted": "#A9B9E8"
+  },
+  "backdrop": "plain",
+  "font": "JetBrainsMono",
+  "media": {
+    "shell": "guide",
+    "layout": "rows",
+    "posterSize": "medium",
+    "posterRadius": 6,
+    "focus": "ring",
+    "titles": true,
+    "ratings": true,
+    "rowTitle": "caps",
+    "transition": "fade",
+    "header": "underline"
+  },
+  "heroImage": "hero.jpg",
+  "preview": "preview.jpg",
+  "vars": {
+    "--color-bg": "8 27 92",
+    "--color-surface": "14 42 122",
+    "--color-surface-hi": "20 52 143",
+    "--color-surface-hover": "20 52 143",
+    "--color-accent": "255 212 59",
+    "--color-accent-2": "127 209 255",
+    "--color-muted": "169 185 232"
+  },
+  "android": {
+    "name": "Late Night Guide",
+    "palette": {
+      "accent": "#FFD43B",
+      "accent2": "#7FD1FF",
+      "background": "#081B5C",
+      "deep": "#0E2A7A",
+      "panel": "#14348F",
+      "text": "#FFFFFF",
+      "muted": "#A9B9E8",
+      "panelOpacity": 0.82
+    },
+    "fonts": {
+      "heading": "JetBrainsMono",
+      "body": "JetBrainsMono",
+      "label": "JetBrainsMono",
+      "uppercaseLabels": true
+    },
+    "shape": {
+      "corners": "Square",
+      "cornerSize": 6,
+      "borderStyle": "Solid",
+      "glow": 0.2,
+      "brackets": false
+    },
+    "backdrop": {
+      "style": "Plain",
+      "animated": false
+    },
+    "motion": {
+      "screenTransition": "Fade"
+    },
+    "tv": {
+      "layout": "Rows",
+      "cards": "Landscape",
+      "rowTitle": "Caps",
+      "posterWidthDp": 112,
+      "posterRadius": 6,
+      "showTitles": true
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "name": "Holo Deck",
+  "author": "Nexus",
+  "description": "A starship console: holographic cover-flow, cyan light, everything floating.",
+  "category": "media",
+  "platforms": [
+    "pc",
+    "phone",
+    "firetv",
+    "samsung"
+  ],
+  "colors": {
+    "bg": "#00060C",
+    "surface": "#03141C",
+    "panel": "#06202B",
+    "accent": "#00E5FF",
+    "accent2": "#7C4DFF",
+    "text": "#E6FBFF",
+    "muted": "#7FA9B5"
+  },
+  "backdrop": "grid",
+  "font": "Unbounded",
+  "media": {
+    "shell": "coverflow",
+    "layout": "rows",
+    "posterSize": "large",
+    "posterRadius": 18,
+    "focus": "glow",
+    "titles": true,
+    "ratings": true,
+    "rowTitle": "caps",
+    "transition": "zoom",
+    "header": "pills"
+  },
+  "heroImage": "hero.jpg",
+  "preview": "preview.jpg",
+  "vars": {
+    "--color-bg": "0 6 12",
+    "--color-surface": "3 20 28",
+    "--color-surface-hi": "6 32 43",
+    "--color-surface-hover": "6 32 43",
+    "--color-accent": "0 229 255",
+    "--color-accent-2": "124 77 255",
+    "--color-muted": "127 169 181"
+  },
+  "android": {
+    "name": "Holo Deck",
+    "palette": {
+      "accent": "#00E5FF",
+      "accent2": "#7C4DFF",
+      "background": "#00060C",
+      "deep": "#03141C",
+      "panel": "#06202B",
+      "text": "#E6FBFF",
+      "muted": "#7FA9B5",
+      "panelOpacity": 0.82
+    },
+    "fonts": {
+      "heading": "Unbounded",
+      "body": "Inter",
+      "label": "Unbounded",
+      "uppercaseLabels": true
+    },
+    "shape": {
+      "corners": "Round",
+      "cornerSize": 18,
+      "borderStyle": "Solid",
+      "glow": 0.2,
+      "brackets": false
+    },
+    "backdrop": {
+      "style": "Grid",
+      "animated": true
+    },
+    "motion": {
+      "screenTransition": "Scale"
+    },
+    "tv": {
+      "layout": "Hero",
+      "cards": "Poster",
+      "rowTitle": "Caps",
+      "posterWidthDp": 140,
+      "posterRadius": 18,
+      "showTitles": true
+    }
+  }
+}
