@@ -56,6 +56,8 @@ for (const folder of fs.readdirSync(ROOT).sort()) {
     media: t.media || null,
     // Full Android / Fire TV theme: palette, fonts, shape, backdrop, motion and movies & TV layout.
     android: t.android || null,
+    // Variants people can pick when customising this theme (each choice patches the fields above).
+    options: Array.isArray(t.options) ? t.options : [],
     hero: url(hero),
     preview: url(preview),
     tiles: Object.fromEntries(Object.entries(t.tileImages || {}).filter(([, f]) => has(f)).map(([k, f]) => [k, url(f)])),

@@ -99,5 +99,64 @@
       "showTitles": true,
       "showRatings": false
     }
-  }
+  },
+  "options": [
+    {
+      "id": "style",
+      "label": "Style",
+      "choices": [
+        {
+          "label": "Graphite",
+          "patch": {
+            "colors": {
+              "bg": "#111114",
+              "surface": "#1C1C21",
+              "panel": "#26262D",
+              "accent": "#FFFFFF",
+              "accent2": "#A8A8B8",
+              "text": "#F5F5F7",
+              "muted": "#9A9AA6"
+            },
+            "android": {
+              "palette": {
+                "background": "#111114",
+                "deep": "#1C1C21",
+                "panel": "#26262D",
+                "accent": "#FFFFFF",
+                "accent2": "#A8A8B8",
+                "text": "#F5F5F7",
+                "muted": "#9A9AA6"
+              }
+            }
+          }
+        },
+        {
+          "label": "Warm sand",
+          "swatch": "#E8C9A0",
+          "patch": {
+            "colors": {
+              "bg": "#16120E",
+              "surface": "#221C16",
+              "panel": "#2D251D",
+              "accent": "#E8C9A0",
+              "accent2": "#B89B7A",
+              "text": "#FAF3EA",
+              "muted": "#A9998A"
+            },
+            "android": {
+              "palette": {
+                "background": "#16120E",
+                "deep": "#221C16",
+                "panel": "#2D251D",
+                "accent": "#E8C9A0",
+                "accent2": "#B89B7A",
+                "text": "#FAF3EA",
+                "muted": "#A9998A"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
 }

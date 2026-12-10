@@ -99,5 +99,90 @@
       "showTitles": true,
       "showRatings": true
     }
-  }
+  },
+  "options": [
+    {
+      "id": "style",
+      "label": "Style",
+      "choices": [
+        {
+          "label": "Synthwave",
+          "patch": {
+            "colors": {
+              "bg": "#14041F",
+              "surface": "#220A33",
+              "panel": "#2E0F45",
+              "accent": "#FF2BD6",
+              "accent2": "#00E5FF",
+              "text": "#FDF2FF",
+              "muted": "#B58AC9"
+            },
+            "android": {
+              "palette": {
+                "background": "#14041F",
+                "deep": "#220A33",
+                "panel": "#2E0F45",
+                "accent": "#FF2BD6",
+                "accent2": "#00E5FF",
+                "text": "#FDF2FF",
+                "muted": "#B58AC9"
+              }
+            }
+          }
+        },
+        {
+          "label": "Vaporwave",
+          "swatch": "#7DF9FF",
+          "patch": {
+            "colors": {
+              "bg": "#1B1035",
+              "surface": "#2A1A4F",
+              "panel": "#36225F",
+              "accent": "#7DF9FF",
+              "accent2": "#FF71CE",
+              "text": "#FFF4FD",
+              "muted": "#B9A6D9"
+            },
+            "android": {
+              "palette": {
+                "background": "#1B1035",
+                "deep": "#2A1A4F",
+                "panel": "#36225F",
+                "accent": "#7DF9FF",
+                "accent2": "#FF71CE",
+                "text": "#FFF4FD",
+                "muted": "#B9A6D9"
+              }
+            }
+          }
+        },
+        {
+          "label": "Terminal green",
+          "swatch": "#39FF14",
+          "patch": {
+            "colors": {
+              "bg": "#020A02",
+              "surface": "#071A07",
+              "panel": "#0C260C",
+              "accent": "#39FF14",
+              "accent2": "#00B140",
+              "text": "#D8FFD0",
+              "muted": "#6FA36A"
+            },
+            "android": {
+              "palette": {
+                "background": "#020A02",
+                "deep": "#071A07",
+                "panel": "#0C260C",
+                "accent": "#39FF14",
+                "accent2": "#00B140",
+                "text": "#D8FFD0",
+                "muted": "#6FA36A"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
 }

@@ -99,5 +99,66 @@
       "showTitles": true,
       "showRatings": false
     }
-  }
+  },
+  "options": [
+    {
+      "id": "style",
+      "label": "Style",
+      "choices": [
+        {
+          "label": "Night",
+          "patch": {
+            "colors": {
+              "bg": "#1A0A18",
+              "surface": "#2A1027",
+              "panel": "#371633",
+              "accent": "#FF8AC5",
+              "accent2": "#C77DFF",
+              "text": "#FFF0F7",
+              "muted": "#C59BB6"
+            },
+            "android": {
+              "palette": {
+                "background": "#1A0A18",
+                "deep": "#2A1027",
+                "panel": "#371633",
+                "accent": "#FF8AC5",
+                "accent2": "#C77DFF",
+                "text": "#FFF0F7",
+                "muted": "#C59BB6"
+              }
+            }
+          }
+        },
+        {
+          "label": "Spring day",
+          "swatch": "#FFD1E8",
+          "patch": {
+            "colors": {
+              "bg": "#FFF4F8",
+              "surface": "#FFFFFF",
+              "panel": "#FFFFFF",
+              "accent": "#E0569B",
+              "accent2": "#9B5DE5",
+              "text": "#2A1424",
+              "muted": "#8A6A7E"
+            },
+            "android": {
+              "palette": {
+                "background": "#FFF4F8",
+                "deep": "#FFFFFF",
+                "panel": "#FFFFFF",
+                "accent": "#E0569B",
+                "accent2": "#9B5DE5",
+                "text": "#2A1424",
+                "muted": "#8A6A7E"
+              }
+            },
+            "hero": null,
+            "backdrop": "plain"
+          }
+        }
+      ]
+    }
+  ]
 }
