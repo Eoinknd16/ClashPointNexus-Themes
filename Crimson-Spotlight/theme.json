@@ -1,0 +1,187 @@
+{
+  "name": "Crimson Spotlight",
+  "author": "Nexus",
+  "description": "Full-screen art with the title centred over a row of posters, the selected one in the middle.",
+  "category": "media",
+  "platforms": [
+    "pc",
+    "phone",
+    "firetv",
+    "samsung"
+  ],
+  "colors": {
+    "bg": "#000000",
+    "surface": "#141414",
+    "panel": "#1F1F1F",
+    "accent": "#E50914",
+    "accent2": "#B20710",
+    "text": "#FFFFFF",
+    "muted": "#B3B3B3"
+  },
+  "backdrop": "plain",
+  "font": "Outfit",
+  "media": {
+    "posterSize": "large",
+    "posterRadius": 4,
+    "focus": "lift",
+    "titles": true,
+    "ratings": false,
+    "rowTitle": "bold",
+    "layout": "rows",
+    "cards": "poster",
+    "transition": "fade",
+    "header": "minimal",
+    "shell": "cinema",
+    "cinema": "center"
+  },
+  "preview": "preview.jpg",
+  "vars": {
+    "--color-bg": "0 0 0",
+    "--color-surface": "20 20 20",
+    "--color-surface-hi": "31 31 31",
+    "--color-surface-hover": "31 31 31",
+    "--color-accent": "229 9 20",
+    "--color-accent-2": "178 7 16",
+    "--color-muted": "179 179 179",
+    "--gradient-accent": "linear-gradient(135deg, rgb(229,9,20) 0%, rgb(178,7,16) 100%)"
+  },
+  "android": {
+    "name": "Crimson Spotlight",
+    "palette": {
+      "accent": "#E50914",
+      "accent2": "#B20710",
+      "background": "#000000",
+      "deep": "#141414",
+      "panel": "#1F1F1F",
+      "text": "#FFFFFF",
+      "muted": "#B3B3B3",
+      "panelOpacity": 0.82,
+      "followWallpaper": false
+    },
+    "fonts": {
+      "heading": "Outfit",
+      "body": "Inter",
+      "label": "Inter",
+      "uppercaseLabels": false
+    },
+    "shape": {
+      "corners": "Round",
+      "cornerSize": 4,
+      "borderStyle": "None",
+      "glow": 0.0,
+      "borderWidth": 1.0,
+      "brackets": false,
+      "borderColor": "accent",
+      "glowRadius": 0.0
+    },
+    "backdrop": {
+      "style": "Plain",
+      "animated": false
+    },
+    "motion": {
+      "screenTransition": "Fade",
+      "tileEntrance": "Fade",
+      "pressScale": 0.97,
+      "bounce": 0.15,
+      "pulse": false,
+      "sheen": false,
+      "speed": 1.0
+    },
+    "tv": {
+      "layout": "Cinema",
+      "cards": "Poster",
+      "rowTitle": "Bold",
+      "posterWidthDp": 112,
+      "posterRadius": 4,
+      "showTitles": true,
+      "showRatings": false,
+      "cinemaCentered": true,
+      "cinemaRowList": false
+    }
+  },
+  "options": [
+    {
+      "id": "style",
+      "label": "Style",
+      "choices": [
+        {
+          "label": "Classic red",
+          "patch": {
+            "colors": {
+              "bg": "#000000",
+              "surface": "#141414",
+              "panel": "#1F1F1F",
+              "accent": "#E50914",
+              "accent2": "#B20710",
+              "text": "#FFFFFF",
+              "muted": "#B3B3B3"
+            },
+            "android": {
+              "palette": {
+                "background": "#000000",
+                "deep": "#141414",
+                "panel": "#1F1F1F",
+                "accent": "#E50914",
+                "accent2": "#B20710",
+                "text": "#FFFFFF",
+                "muted": "#B3B3B3"
+              }
+            }
+          }
+        },
+        {
+          "label": "Midnight blue",
+          "swatch": "#2F7BFF",
+          "patch": {
+            "colors": {
+              "bg": "#03060E",
+              "surface": "#0C1424",
+              "panel": "#152036",
+              "accent": "#2F7BFF",
+              "accent2": "#1B4FB8",
+              "text": "#F2F6FF",
+              "muted": "#9AA8C2"
+            },
+            "android": {
+              "palette": {
+                "background": "#03060E",
+                "deep": "#0C1424",
+                "panel": "#152036",
+                "accent": "#2F7BFF",
+                "accent2": "#1B4FB8",
+                "text": "#F2F6FF",
+                "muted": "#9AA8C2"
+              }
+            }
+          }
+        },
+        {
+          "label": "Emerald",
+          "swatch": "#1DB954",
+          "patch": {
+            "colors": {
+              "bg": "#020805",
+              "surface": "#0C1A12",
+              "panel": "#13261B",
+              "accent": "#1DB954",
+              "accent2": "#128A3E",
+              "text": "#F1FFF6",
+              "muted": "#9DB8A8"
+            },
+            "android": {
+              "palette": {
+                "background": "#020805",
+                "deep": "#0C1A12",
+                "panel": "#13261B",
+                "accent": "#1DB954",
+                "accent2": "#128A3E",
+                "text": "#F1FFF6",
+                "muted": "#9DB8A8"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

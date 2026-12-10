@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-10T00:28:20.954Z",
+  "updated": "2026-12-10T10:46:09.391Z",
   "themes": [
     {
       "folder": "Cinema-Red",
@@ -180,6 +180,575 @@
       ],
       "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Cinema-Red/hero.jpg",
       "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Cinema-Red/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "0 0 0",
+        "--color-surface": "20 20 20",
+        "--color-surface-hi": "31 31 31",
+        "--color-surface-hover": "31 31 31",
+        "--color-accent": "229 9 20",
+        "--color-accent-2": "178 7 16",
+        "--color-muted": "179 179 179",
+        "--gradient-accent": "linear-gradient(135deg, rgb(229,9,20) 0%, rgb(178,7,16) 100%)"
+      }
+    },
+    {
+      "folder": "Crimson-Channels",
+      "name": "Crimson Channels",
+      "author": "Nexus",
+      "description": "Full-screen art, one row at a time, with every row listed down the right so you always know where you are.",
+      "colors": {
+        "bg": "#000000",
+        "surface": "#141414",
+        "panel": "#1F1F1F",
+        "accent": "#E50914",
+        "accent2": "#B20710",
+        "muted": "#B3B3B3",
+        "text": "#FFFFFF"
+      },
+      "backdrop": "plain",
+      "font": "Outfit",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "posterSize": "large",
+        "posterRadius": 4,
+        "focus": "lift",
+        "titles": true,
+        "ratings": false,
+        "rowTitle": "bold",
+        "layout": "rows",
+        "cards": "landscape",
+        "transition": "fade",
+        "header": "minimal",
+        "shell": "cinema",
+        "rowList": true
+      },
+      "android": {
+        "name": "Crimson Channels",
+        "palette": {
+          "accent": "#E50914",
+          "accent2": "#B20710",
+          "background": "#000000",
+          "deep": "#141414",
+          "panel": "#1F1F1F",
+          "text": "#FFFFFF",
+          "muted": "#B3B3B3",
+          "panelOpacity": 0.82,
+          "followWallpaper": false
+        },
+        "fonts": {
+          "heading": "Outfit",
+          "body": "Inter",
+          "label": "Inter",
+          "uppercaseLabels": false
+        },
+        "shape": {
+          "corners": "Round",
+          "cornerSize": 4,
+          "borderStyle": "None",
+          "glow": 0,
+          "borderWidth": 1,
+          "brackets": false,
+          "borderColor": "accent",
+          "glowRadius": 0
+        },
+        "backdrop": {
+          "style": "Plain",
+          "animated": false
+        },
+        "motion": {
+          "screenTransition": "Fade",
+          "tileEntrance": "Fade",
+          "pressScale": 0.97,
+          "bounce": 0.15,
+          "pulse": false,
+          "sheen": false,
+          "speed": 1
+        },
+        "tv": {
+          "layout": "Cinema",
+          "cards": "Landscape",
+          "rowTitle": "Bold",
+          "posterWidthDp": 112,
+          "posterRadius": 4,
+          "showTitles": true,
+          "showRatings": false,
+          "cinemaCentered": false,
+          "cinemaRowList": true
+        }
+      },
+      "options": [
+        {
+          "id": "style",
+          "label": "Style",
+          "choices": [
+            {
+              "label": "Classic red",
+              "patch": {
+                "colors": {
+                  "bg": "#000000",
+                  "surface": "#141414",
+                  "panel": "#1F1F1F",
+                  "accent": "#E50914",
+                  "accent2": "#B20710",
+                  "text": "#FFFFFF",
+                  "muted": "#B3B3B3"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#000000",
+                    "deep": "#141414",
+                    "panel": "#1F1F1F",
+                    "accent": "#E50914",
+                    "accent2": "#B20710",
+                    "text": "#FFFFFF",
+                    "muted": "#B3B3B3"
+                  }
+                }
+              }
+            },
+            {
+              "label": "Midnight blue",
+              "swatch": "#2F7BFF",
+              "patch": {
+                "colors": {
+                  "bg": "#03060E",
+                  "surface": "#0C1424",
+                  "panel": "#152036",
+                  "accent": "#2F7BFF",
+                  "accent2": "#1B4FB8",
+                  "text": "#F2F6FF",
+                  "muted": "#9AA8C2"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#03060E",
+                    "deep": "#0C1424",
+                    "panel": "#152036",
+                    "accent": "#2F7BFF",
+                    "accent2": "#1B4FB8",
+                    "text": "#F2F6FF",
+                    "muted": "#9AA8C2"
+                  }
+                }
+              }
+            },
+            {
+              "label": "Emerald",
+              "swatch": "#1DB954",
+              "patch": {
+                "colors": {
+                  "bg": "#020805",
+                  "surface": "#0C1A12",
+                  "panel": "#13261B",
+                  "accent": "#1DB954",
+                  "accent2": "#128A3E",
+                  "text": "#F1FFF6",
+                  "muted": "#9DB8A8"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#020805",
+                    "deep": "#0C1A12",
+                    "panel": "#13261B",
+                    "accent": "#1DB954",
+                    "accent2": "#128A3E",
+                    "text": "#F1FFF6",
+                    "muted": "#9DB8A8"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "hero": null,
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Crimson-Channels/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "0 0 0",
+        "--color-surface": "20 20 20",
+        "--color-surface-hi": "31 31 31",
+        "--color-surface-hover": "31 31 31",
+        "--color-accent": "229 9 20",
+        "--color-accent-2": "178 7 16",
+        "--color-muted": "179 179 179",
+        "--gradient-accent": "linear-gradient(135deg, rgb(229,9,20) 0%, rgb(178,7,16) 100%)"
+      }
+    },
+    {
+      "folder": "Crimson-Cinema",
+      "name": "Crimson Cinema",
+      "author": "Nexus",
+      "description": "Each title fills the screen; its name and story sit just above the one row you're on. Wide artwork, details on the left.",
+      "colors": {
+        "bg": "#000000",
+        "surface": "#141414",
+        "panel": "#1F1F1F",
+        "accent": "#E50914",
+        "accent2": "#B20710",
+        "muted": "#B3B3B3",
+        "text": "#FFFFFF"
+      },
+      "backdrop": "plain",
+      "font": "Outfit",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "posterSize": "large",
+        "posterRadius": 4,
+        "focus": "lift",
+        "titles": true,
+        "ratings": false,
+        "rowTitle": "bold",
+        "layout": "rows",
+        "cards": "landscape",
+        "transition": "fade",
+        "header": "minimal",
+        "shell": "cinema"
+      },
+      "android": {
+        "name": "Crimson Cinema",
+        "palette": {
+          "accent": "#E50914",
+          "accent2": "#B20710",
+          "background": "#000000",
+          "deep": "#141414",
+          "panel": "#1F1F1F",
+          "text": "#FFFFFF",
+          "muted": "#B3B3B3",
+          "panelOpacity": 0.82,
+          "followWallpaper": false
+        },
+        "fonts": {
+          "heading": "Outfit",
+          "body": "Inter",
+          "label": "Inter",
+          "uppercaseLabels": false
+        },
+        "shape": {
+          "corners": "Round",
+          "cornerSize": 4,
+          "borderStyle": "None",
+          "glow": 0,
+          "borderWidth": 1,
+          "brackets": false,
+          "borderColor": "accent",
+          "glowRadius": 0
+        },
+        "backdrop": {
+          "style": "Plain",
+          "animated": false
+        },
+        "motion": {
+          "screenTransition": "Fade",
+          "tileEntrance": "Fade",
+          "pressScale": 0.97,
+          "bounce": 0.15,
+          "pulse": false,
+          "sheen": false,
+          "speed": 1
+        },
+        "tv": {
+          "layout": "Cinema",
+          "cards": "Landscape",
+          "rowTitle": "Bold",
+          "posterWidthDp": 112,
+          "posterRadius": 4,
+          "showTitles": true,
+          "showRatings": false,
+          "cinemaCentered": false,
+          "cinemaRowList": false
+        }
+      },
+      "options": [
+        {
+          "id": "style",
+          "label": "Style",
+          "choices": [
+            {
+              "label": "Classic red",
+              "patch": {
+                "colors": {
+                  "bg": "#000000",
+                  "surface": "#141414",
+                  "panel": "#1F1F1F",
+                  "accent": "#E50914",
+                  "accent2": "#B20710",
+                  "text": "#FFFFFF",
+                  "muted": "#B3B3B3"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#000000",
+                    "deep": "#141414",
+                    "panel": "#1F1F1F",
+                    "accent": "#E50914",
+                    "accent2": "#B20710",
+                    "text": "#FFFFFF",
+                    "muted": "#B3B3B3"
+                  }
+                }
+              }
+            },
+            {
+              "label": "Midnight blue",
+              "swatch": "#2F7BFF",
+              "patch": {
+                "colors": {
+                  "bg": "#03060E",
+                  "surface": "#0C1424",
+                  "panel": "#152036",
+                  "accent": "#2F7BFF",
+                  "accent2": "#1B4FB8",
+                  "text": "#F2F6FF",
+                  "muted": "#9AA8C2"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#03060E",
+                    "deep": "#0C1424",
+                    "panel": "#152036",
+                    "accent": "#2F7BFF",
+                    "accent2": "#1B4FB8",
+                    "text": "#F2F6FF",
+                    "muted": "#9AA8C2"
+                  }
+                }
+              }
+            },
+            {
+              "label": "Emerald",
+              "swatch": "#1DB954",
+              "patch": {
+                "colors": {
+                  "bg": "#020805",
+                  "surface": "#0C1A12",
+                  "panel": "#13261B",
+                  "accent": "#1DB954",
+                  "accent2": "#128A3E",
+                  "text": "#F1FFF6",
+                  "muted": "#9DB8A8"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#020805",
+                    "deep": "#0C1A12",
+                    "panel": "#13261B",
+                    "accent": "#1DB954",
+                    "accent2": "#128A3E",
+                    "text": "#F1FFF6",
+                    "muted": "#9DB8A8"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "hero": null,
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Crimson-Cinema/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "0 0 0",
+        "--color-surface": "20 20 20",
+        "--color-surface-hi": "31 31 31",
+        "--color-surface-hover": "31 31 31",
+        "--color-accent": "229 9 20",
+        "--color-accent-2": "178 7 16",
+        "--color-muted": "179 179 179",
+        "--gradient-accent": "linear-gradient(135deg, rgb(229,9,20) 0%, rgb(178,7,16) 100%)"
+      }
+    },
+    {
+      "folder": "Crimson-Spotlight",
+      "name": "Crimson Spotlight",
+      "author": "Nexus",
+      "description": "Full-screen art with the title centred over a row of posters, the selected one in the middle.",
+      "colors": {
+        "bg": "#000000",
+        "surface": "#141414",
+        "panel": "#1F1F1F",
+        "accent": "#E50914",
+        "accent2": "#B20710",
+        "muted": "#B3B3B3",
+        "text": "#FFFFFF"
+      },
+      "backdrop": "plain",
+      "font": "Outfit",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "posterSize": "large",
+        "posterRadius": 4,
+        "focus": "lift",
+        "titles": true,
+        "ratings": false,
+        "rowTitle": "bold",
+        "layout": "rows",
+        "cards": "poster",
+        "transition": "fade",
+        "header": "minimal",
+        "shell": "cinema",
+        "cinema": "center"
+      },
+      "android": {
+        "name": "Crimson Spotlight",
+        "palette": {
+          "accent": "#E50914",
+          "accent2": "#B20710",
+          "background": "#000000",
+          "deep": "#141414",
+          "panel": "#1F1F1F",
+          "text": "#FFFFFF",
+          "muted": "#B3B3B3",
+          "panelOpacity": 0.82,
+          "followWallpaper": false
+        },
+        "fonts": {
+          "heading": "Outfit",
+          "body": "Inter",
+          "label": "Inter",
+          "uppercaseLabels": false
+        },
+        "shape": {
+          "corners": "Round",
+          "cornerSize": 4,
+          "borderStyle": "None",
+          "glow": 0,
+          "borderWidth": 1,
+          "brackets": false,
+          "borderColor": "accent",
+          "glowRadius": 0
+        },
+        "backdrop": {
+          "style": "Plain",
+          "animated": false
+        },
+        "motion": {
+          "screenTransition": "Fade",
+          "tileEntrance": "Fade",
+          "pressScale": 0.97,
+          "bounce": 0.15,
+          "pulse": false,
+          "sheen": false,
+          "speed": 1
+        },
+        "tv": {
+          "layout": "Cinema",
+          "cards": "Poster",
+          "rowTitle": "Bold",
+          "posterWidthDp": 112,
+          "posterRadius": 4,
+          "showTitles": true,
+          "showRatings": false,
+          "cinemaCentered": true,
+          "cinemaRowList": false
+        }
+      },
+      "options": [
+        {
+          "id": "style",
+          "label": "Style",
+          "choices": [
+            {
+              "label": "Classic red",
+              "patch": {
+                "colors": {
+                  "bg": "#000000",
+                  "surface": "#141414",
+                  "panel": "#1F1F1F",
+                  "accent": "#E50914",
+                  "accent2": "#B20710",
+                  "text": "#FFFFFF",
+                  "muted": "#B3B3B3"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#000000",
+                    "deep": "#141414",
+                    "panel": "#1F1F1F",
+                    "accent": "#E50914",
+                    "accent2": "#B20710",
+                    "text": "#FFFFFF",
+                    "muted": "#B3B3B3"
+                  }
+                }
+              }
+            },
+            {
+              "label": "Midnight blue",
+              "swatch": "#2F7BFF",
+              "patch": {
+                "colors": {
+                  "bg": "#03060E",
+                  "surface": "#0C1424",
+                  "panel": "#152036",
+                  "accent": "#2F7BFF",
+                  "accent2": "#1B4FB8",
+                  "text": "#F2F6FF",
+                  "muted": "#9AA8C2"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#03060E",
+                    "deep": "#0C1424",
+                    "panel": "#152036",
+                    "accent": "#2F7BFF",
+                    "accent2": "#1B4FB8",
+                    "text": "#F2F6FF",
+                    "muted": "#9AA8C2"
+                  }
+                }
+              }
+            },
+            {
+              "label": "Emerald",
+              "swatch": "#1DB954",
+              "patch": {
+                "colors": {
+                  "bg": "#020805",
+                  "surface": "#0C1A12",
+                  "panel": "#13261B",
+                  "accent": "#1DB954",
+                  "accent2": "#128A3E",
+                  "text": "#F1FFF6",
+                  "muted": "#9DB8A8"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#020805",
+                    "deep": "#0C1A12",
+                    "panel": "#13261B",
+                    "accent": "#1DB954",
+                    "accent2": "#128A3E",
+                    "text": "#F1FFF6",
+                    "muted": "#9DB8A8"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "hero": null,
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Crimson-Spotlight/preview.jpg",
       "tiles": {},
       "vars": {
         "--color-bg": "0 0 0",
