@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-09T23:49:23.949Z",
+  "updated": "2026-12-10T00:04:10.746Z",
   "themes": [
     {
       "folder": "Cinema-Red",
@@ -93,6 +93,91 @@
           "showRatings": false
         }
       },
+      "options": [
+        {
+          "id": "style",
+          "label": "Style",
+          "choices": [
+            {
+              "label": "Classic red",
+              "patch": {
+                "colors": {
+                  "bg": "#000000",
+                  "surface": "#141414",
+                  "panel": "#1F1F1F",
+                  "accent": "#E50914",
+                  "accent2": "#B20710",
+                  "text": "#FFFFFF",
+                  "muted": "#B3B3B3"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#000000",
+                    "deep": "#141414",
+                    "panel": "#1F1F1F",
+                    "accent": "#E50914",
+                    "accent2": "#B20710",
+                    "text": "#FFFFFF",
+                    "muted": "#B3B3B3"
+                  }
+                }
+              }
+            },
+            {
+              "label": "Midnight blue",
+              "swatch": "#2F7BFF",
+              "patch": {
+                "colors": {
+                  "bg": "#03060E",
+                  "surface": "#0C1424",
+                  "panel": "#152036",
+                  "accent": "#2F7BFF",
+                  "accent2": "#1B4FB8",
+                  "text": "#F2F6FF",
+                  "muted": "#9AA8C2"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#03060E",
+                    "deep": "#0C1424",
+                    "panel": "#152036",
+                    "accent": "#2F7BFF",
+                    "accent2": "#1B4FB8",
+                    "text": "#F2F6FF",
+                    "muted": "#9AA8C2"
+                  }
+                }
+              }
+            },
+            {
+              "label": "Emerald",
+              "swatch": "#1DB954",
+              "patch": {
+                "colors": {
+                  "bg": "#020805",
+                  "surface": "#0C1A12",
+                  "panel": "#13261B",
+                  "accent": "#1DB954",
+                  "accent2": "#128A3E",
+                  "text": "#F1FFF6",
+                  "muted": "#9DB8A8"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#020805",
+                    "deep": "#0C1A12",
+                    "panel": "#13261B",
+                    "accent": "#1DB954",
+                    "accent2": "#128A3E",
+                    "text": "#F1FFF6",
+                    "muted": "#9DB8A8"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ],
       "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Cinema-Red/hero.jpg",
       "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Cinema-Red/preview.jpg",
       "tiles": {},
@@ -198,6 +283,7 @@
           "showRatings": true
         }
       },
+      "options": [],
       "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Forest-Matinee/hero.jpg",
       "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Forest-Matinee/preview.jpg",
       "tiles": {},
@@ -237,6 +323,7 @@
       ],
       "media": null,
       "android": null,
+      "options": [],
       "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/LowPoly/hero.png",
       "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/LowPoly/hero.png",
       "tiles": {
@@ -351,6 +438,7 @@
           "showRatings": true
         }
       },
+      "options": [],
       "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Midnight-Gold/hero.jpg",
       "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Midnight-Gold/preview.jpg",
       "tiles": {},
@@ -456,6 +544,91 @@
           "showRatings": true
         }
       },
+      "options": [
+        {
+          "id": "style",
+          "label": "Style",
+          "choices": [
+            {
+              "label": "Synthwave",
+              "patch": {
+                "colors": {
+                  "bg": "#14041F",
+                  "surface": "#220A33",
+                  "panel": "#2E0F45",
+                  "accent": "#FF2BD6",
+                  "accent2": "#00E5FF",
+                  "text": "#FDF2FF",
+                  "muted": "#B58AC9"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#14041F",
+                    "deep": "#220A33",
+                    "panel": "#2E0F45",
+                    "accent": "#FF2BD6",
+                    "accent2": "#00E5FF",
+                    "text": "#FDF2FF",
+                    "muted": "#B58AC9"
+                  }
+                }
+              }
+            },
+            {
+              "label": "Vaporwave",
+              "swatch": "#7DF9FF",
+              "patch": {
+                "colors": {
+                  "bg": "#1B1035",
+                  "surface": "#2A1A4F",
+                  "panel": "#36225F",
+                  "accent": "#7DF9FF",
+                  "accent2": "#FF71CE",
+                  "text": "#FFF4FD",
+                  "muted": "#B9A6D9"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#1B1035",
+                    "deep": "#2A1A4F",
+                    "panel": "#36225F",
+                    "accent": "#7DF9FF",
+                    "accent2": "#FF71CE",
+                    "text": "#FFF4FD",
+                    "muted": "#B9A6D9"
+                  }
+                }
+              }
+            },
+            {
+              "label": "Terminal green",
+              "swatch": "#39FF14",
+              "patch": {
+                "colors": {
+                  "bg": "#020A02",
+                  "surface": "#071A07",
+                  "panel": "#0C260C",
+                  "accent": "#39FF14",
+                  "accent2": "#00B140",
+                  "text": "#D8FFD0",
+                  "muted": "#6FA36A"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#020A02",
+                    "deep": "#071A07",
+                    "panel": "#0C260C",
+                    "accent": "#39FF14",
+                    "accent2": "#00B140",
+                    "text": "#D8FFD0",
+                    "muted": "#6FA36A"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ],
       "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Neon-Arcade/hero.jpg",
       "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Neon-Arcade/preview.jpg",
       "tiles": {},
@@ -495,6 +668,7 @@
       ],
       "media": null,
       "android": null,
+      "options": [],
       "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/NightScape/hero.jpg",
       "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/NightScape/hero.jpg",
       "tiles": {
@@ -608,6 +782,7 @@
           "showRatings": true
         }
       },
+      "options": [],
       "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Noir/hero.jpg",
       "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Noir/preview.jpg",
       "tiles": {},
@@ -713,6 +888,7 @@
           "showRatings": false
         }
       },
+      "options": [],
       "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Nordic-Frost/hero.jpg",
       "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Nordic-Frost/preview.jpg",
       "tiles": {},
@@ -818,6 +994,7 @@
           "showRatings": true
         }
       },
+      "options": [],
       "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Ocean-Stream/hero.jpg",
       "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Ocean-Stream/preview.jpg",
       "tiles": {},
@@ -923,6 +1100,7 @@
           "showRatings": true
         }
       },
+      "options": [],
       "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Retro-VHS/hero.jpg",
       "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Retro-VHS/preview.jpg",
       "tiles": {},
@@ -1028,6 +1206,67 @@
           "showRatings": false
         }
       },
+      "options": [
+        {
+          "id": "style",
+          "label": "Style",
+          "choices": [
+            {
+              "label": "Night",
+              "patch": {
+                "colors": {
+                  "bg": "#1A0A18",
+                  "surface": "#2A1027",
+                  "panel": "#371633",
+                  "accent": "#FF8AC5",
+                  "accent2": "#C77DFF",
+                  "text": "#FFF0F7",
+                  "muted": "#C59BB6"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#1A0A18",
+                    "deep": "#2A1027",
+                    "panel": "#371633",
+                    "accent": "#FF8AC5",
+                    "accent2": "#C77DFF",
+                    "text": "#FFF0F7",
+                    "muted": "#C59BB6"
+                  }
+                }
+              }
+            },
+            {
+              "label": "Spring day",
+              "swatch": "#FFD1E8",
+              "patch": {
+                "colors": {
+                  "bg": "#FFF4F8",
+                  "surface": "#FFFFFF",
+                  "panel": "#FFFFFF",
+                  "accent": "#E0569B",
+                  "accent2": "#9B5DE5",
+                  "text": "#2A1424",
+                  "muted": "#8A6A7E"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#FFF4F8",
+                    "deep": "#FFFFFF",
+                    "panel": "#FFFFFF",
+                    "accent": "#E0569B",
+                    "accent2": "#9B5DE5",
+                    "text": "#2A1424",
+                    "muted": "#8A6A7E"
+                  }
+                },
+                "hero": null,
+                "backdrop": "plain"
+              }
+            }
+          ]
+        }
+      ],
       "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Sakura/hero.jpg",
       "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Sakura/preview.jpg",
       "tiles": {},
@@ -1133,6 +1372,65 @@
           "showRatings": false
         }
       },
+      "options": [
+        {
+          "id": "style",
+          "label": "Style",
+          "choices": [
+            {
+              "label": "Graphite",
+              "patch": {
+                "colors": {
+                  "bg": "#111114",
+                  "surface": "#1C1C21",
+                  "panel": "#26262D",
+                  "accent": "#FFFFFF",
+                  "accent2": "#A8A8B8",
+                  "text": "#F5F5F7",
+                  "muted": "#9A9AA6"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#111114",
+                    "deep": "#1C1C21",
+                    "panel": "#26262D",
+                    "accent": "#FFFFFF",
+                    "accent2": "#A8A8B8",
+                    "text": "#F5F5F7",
+                    "muted": "#9A9AA6"
+                  }
+                }
+              }
+            },
+            {
+              "label": "Warm sand",
+              "swatch": "#E8C9A0",
+              "patch": {
+                "colors": {
+                  "bg": "#16120E",
+                  "surface": "#221C16",
+                  "panel": "#2D251D",
+                  "accent": "#E8C9A0",
+                  "accent2": "#B89B7A",
+                  "text": "#FAF3EA",
+                  "muted": "#A9998A"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#16120E",
+                    "deep": "#221C16",
+                    "panel": "#2D251D",
+                    "accent": "#E8C9A0",
+                    "accent2": "#B89B7A",
+                    "text": "#FAF3EA",
+                    "muted": "#A9998A"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ],
       "hero": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Velvet/hero.jpg",
       "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Velvet/preview.jpg",
       "tiles": {},
@@ -1175,6 +1473,7 @@
       ],
       "media": null,
       "android": null,
+      "options": [],
       "hero": null,
       "preview": null,
       "tiles": {},
