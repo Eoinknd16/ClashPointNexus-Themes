@@ -1,7 +1,196 @@
 {
   "version": 2,
-  "updated": "2026-12-10T10:46:23.282Z",
+  "updated": "2026-12-12T12:23:36.107Z",
   "themes": [
+    {
+      "folder": "Case-Board",
+      "name": "Case Board",
+      "author": "Nexus",
+      "description": "A detective cork board: photos pinned up, red string between titles that share actors or directors.",
+      "colors": {
+        "bg": "#5E3F27",
+        "surface": "#8A5F3C",
+        "panel": "#F1E6CC",
+        "accent": "#C8261B",
+        "accent2": "#1C1610",
+        "muted": "#D8C0A0",
+        "text": "#F1E6CC"
+      },
+      "backdrop": "plain",
+      "font": "Outfit",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "posterSize": "medium",
+        "posterRadius": 6,
+        "focus": "ring",
+        "titles": true,
+        "ratings": false,
+        "rowTitle": "bold",
+        "layout": "rows",
+        "cards": "poster",
+        "transition": "fade",
+        "header": "minimal",
+        "shell": "caseboard"
+      },
+      "android": {
+        "name": "Case Board",
+        "palette": {
+          "accent": "#C8261B",
+          "accent2": "#1C1610",
+          "background": "#5E3F27",
+          "deep": "#8A5F3C",
+          "panel": "#F1E6CC",
+          "text": "#F1E6CC",
+          "muted": "#D8C0A0",
+          "panelOpacity": 0.82,
+          "followWallpaper": false
+        },
+        "fonts": {
+          "heading": "Outfit",
+          "body": "Inter",
+          "label": "Inter",
+          "uppercaseLabels": false
+        },
+        "shape": {
+          "corners": "Round",
+          "cornerSize": 4,
+          "borderStyle": "None",
+          "glow": 0,
+          "borderWidth": 1,
+          "brackets": false,
+          "borderColor": "accent",
+          "glowRadius": 0
+        },
+        "backdrop": {
+          "style": "Plain",
+          "animated": false
+        },
+        "motion": {
+          "screenTransition": "Fade",
+          "tileEntrance": "Fade",
+          "pressScale": 0.97,
+          "bounce": 0.15,
+          "pulse": false,
+          "sheen": false,
+          "speed": 1
+        },
+        "tv": {
+          "layout": "Rows",
+          "cards": "Poster",
+          "rowTitle": "Bold",
+          "posterWidthDp": 112,
+          "posterRadius": 6,
+          "showTitles": true,
+          "showRatings": false,
+          "cinemaCentered": false,
+          "cinemaRowList": false
+        }
+      },
+      "options": [
+        {
+          "id": "style",
+          "label": "Style",
+          "choices": [
+            {
+              "label": "Classic red",
+              "patch": {
+                "colors": {
+                  "bg": "#000000",
+                  "surface": "#141414",
+                  "panel": "#1F1F1F",
+                  "accent": "#E50914",
+                  "accent2": "#B20710",
+                  "text": "#FFFFFF",
+                  "muted": "#B3B3B3"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#000000",
+                    "deep": "#141414",
+                    "panel": "#1F1F1F",
+                    "accent": "#E50914",
+                    "accent2": "#B20710",
+                    "text": "#FFFFFF",
+                    "muted": "#B3B3B3"
+                  }
+                }
+              }
+            },
+            {
+              "label": "Midnight blue",
+              "swatch": "#2F7BFF",
+              "patch": {
+                "colors": {
+                  "bg": "#03060E",
+                  "surface": "#0C1424",
+                  "panel": "#152036",
+                  "accent": "#2F7BFF",
+                  "accent2": "#1B4FB8",
+                  "text": "#F2F6FF",
+                  "muted": "#9AA8C2"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#03060E",
+                    "deep": "#0C1424",
+                    "panel": "#152036",
+                    "accent": "#2F7BFF",
+                    "accent2": "#1B4FB8",
+                    "text": "#F2F6FF",
+                    "muted": "#9AA8C2"
+                  }
+                }
+              }
+            },
+            {
+              "label": "Emerald",
+              "swatch": "#1DB954",
+              "patch": {
+                "colors": {
+                  "bg": "#020805",
+                  "surface": "#0C1A12",
+                  "panel": "#13261B",
+                  "accent": "#1DB954",
+                  "accent2": "#128A3E",
+                  "text": "#F1FFF6",
+                  "muted": "#9DB8A8"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#020805",
+                    "deep": "#0C1A12",
+                    "panel": "#13261B",
+                    "accent": "#1DB954",
+                    "accent2": "#128A3E",
+                    "text": "#F1FFF6",
+                    "muted": "#9DB8A8"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "hero": null,
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Case-Board/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "94 63 39",
+        "--color-surface": "138 95 60",
+        "--color-surface-hi": "241 230 204",
+        "--color-surface-hover": "241 230 204",
+        "--color-accent": "200 38 27",
+        "--color-accent-2": "28 22 16",
+        "--color-muted": "216 192 160",
+        "--gradient-accent": "linear-gradient(135deg, #C8261B 0%, #1C1610 100%)"
+      }
+    },
     {
       "folder": "Cinema-Red",
       "name": "Cinema Red",
@@ -190,6 +379,384 @@
         "--color-accent-2": "178 7 16",
         "--color-muted": "179 179 179",
         "--gradient-accent": "linear-gradient(135deg, rgb(229,9,20) 0%, rgb(178,7,16) 100%)"
+      }
+    },
+    {
+      "folder": "Comic-Panels",
+      "name": "Comic Panels",
+      "author": "Nexus",
+      "description": "Each row is a comic issue; the title you are on is the big panel with a caption box and a speech bubble.",
+      "colors": {
+        "bg": "#F6EFDC",
+        "surface": "#FFFFFF",
+        "panel": "#EFE4C8",
+        "accent": "#FF5A3C",
+        "accent2": "#FFD23C",
+        "muted": "#4A4436",
+        "text": "#141414"
+      },
+      "backdrop": "plain",
+      "font": "Outfit",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "posterSize": "medium",
+        "posterRadius": 6,
+        "focus": "ring",
+        "titles": true,
+        "ratings": false,
+        "rowTitle": "bold",
+        "layout": "rows",
+        "cards": "poster",
+        "transition": "fade",
+        "header": "minimal",
+        "shell": "comic"
+      },
+      "android": {
+        "name": "Comic Panels",
+        "palette": {
+          "accent": "#FF5A3C",
+          "accent2": "#FFD23C",
+          "background": "#F6EFDC",
+          "deep": "#FFFFFF",
+          "panel": "#EFE4C8",
+          "text": "#141414",
+          "muted": "#4A4436",
+          "panelOpacity": 0.82,
+          "followWallpaper": false
+        },
+        "fonts": {
+          "heading": "Outfit",
+          "body": "Inter",
+          "label": "Inter",
+          "uppercaseLabels": false
+        },
+        "shape": {
+          "corners": "Round",
+          "cornerSize": 4,
+          "borderStyle": "None",
+          "glow": 0,
+          "borderWidth": 1,
+          "brackets": false,
+          "borderColor": "accent",
+          "glowRadius": 0
+        },
+        "backdrop": {
+          "style": "Plain",
+          "animated": false
+        },
+        "motion": {
+          "screenTransition": "Fade",
+          "tileEntrance": "Fade",
+          "pressScale": 0.97,
+          "bounce": 0.15,
+          "pulse": false,
+          "sheen": false,
+          "speed": 1
+        },
+        "tv": {
+          "layout": "Hero",
+          "cards": "Poster",
+          "rowTitle": "Bold",
+          "posterWidthDp": 112,
+          "posterRadius": 6,
+          "showTitles": true,
+          "showRatings": false,
+          "cinemaCentered": false,
+          "cinemaRowList": false
+        }
+      },
+      "options": [
+        {
+          "id": "style",
+          "label": "Style",
+          "choices": [
+            {
+              "label": "Classic red",
+              "patch": {
+                "colors": {
+                  "bg": "#000000",
+                  "surface": "#141414",
+                  "panel": "#1F1F1F",
+                  "accent": "#E50914",
+                  "accent2": "#B20710",
+                  "text": "#FFFFFF",
+                  "muted": "#B3B3B3"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#000000",
+                    "deep": "#141414",
+                    "panel": "#1F1F1F",
+                    "accent": "#E50914",
+                    "accent2": "#B20710",
+                    "text": "#FFFFFF",
+                    "muted": "#B3B3B3"
+                  }
+                }
+              }
+            },
+            {
+              "label": "Midnight blue",
+              "swatch": "#2F7BFF",
+              "patch": {
+                "colors": {
+                  "bg": "#03060E",
+                  "surface": "#0C1424",
+                  "panel": "#152036",
+                  "accent": "#2F7BFF",
+                  "accent2": "#1B4FB8",
+                  "text": "#F2F6FF",
+                  "muted": "#9AA8C2"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#03060E",
+                    "deep": "#0C1424",
+                    "panel": "#152036",
+                    "accent": "#2F7BFF",
+                    "accent2": "#1B4FB8",
+                    "text": "#F2F6FF",
+                    "muted": "#9AA8C2"
+                  }
+                }
+              }
+            },
+            {
+              "label": "Emerald",
+              "swatch": "#1DB954",
+              "patch": {
+                "colors": {
+                  "bg": "#020805",
+                  "surface": "#0C1A12",
+                  "panel": "#13261B",
+                  "accent": "#1DB954",
+                  "accent2": "#128A3E",
+                  "text": "#F1FFF6",
+                  "muted": "#9DB8A8"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#020805",
+                    "deep": "#0C1A12",
+                    "panel": "#13261B",
+                    "accent": "#1DB954",
+                    "accent2": "#128A3E",
+                    "text": "#F1FFF6",
+                    "muted": "#9DB8A8"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "hero": null,
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Comic-Panels/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "246 239 220",
+        "--color-surface": "255 255 255",
+        "--color-surface-hi": "239 228 200",
+        "--color-surface-hover": "239 228 200",
+        "--color-accent": "255 90 60",
+        "--color-accent-2": "255 210 60",
+        "--color-muted": "74 68 54",
+        "--gradient-accent": "linear-gradient(135deg, #FF5A3C 0%, #FFD23C 100%)"
+      }
+    },
+    {
+      "folder": "Constellation",
+      "name": "Constellation",
+      "author": "Nexus",
+      "description": "Titles as stars in a night sky; each row is a constellation and the one you are on blooms into a card.",
+      "colors": {
+        "bg": "#04050C",
+        "surface": "#0D1530",
+        "panel": "#161D3A",
+        "accent": "#B9B4FF",
+        "accent2": "#FFD479",
+        "muted": "#9894BF",
+        "text": "#E9E6FF"
+      },
+      "backdrop": "stars",
+      "font": "Space Grotesk",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "posterSize": "medium",
+        "posterRadius": 6,
+        "focus": "ring",
+        "titles": true,
+        "ratings": false,
+        "rowTitle": "bold",
+        "layout": "rows",
+        "cards": "poster",
+        "transition": "fade",
+        "header": "minimal",
+        "shell": "constellation"
+      },
+      "android": {
+        "name": "Constellation",
+        "palette": {
+          "accent": "#B9B4FF",
+          "accent2": "#FFD479",
+          "background": "#04050C",
+          "deep": "#0D1530",
+          "panel": "#161D3A",
+          "text": "#E9E6FF",
+          "muted": "#9894BF",
+          "panelOpacity": 0.82,
+          "followWallpaper": false
+        },
+        "fonts": {
+          "heading": "Space Grotesk",
+          "body": "Inter",
+          "label": "Inter",
+          "uppercaseLabels": false
+        },
+        "shape": {
+          "corners": "Round",
+          "cornerSize": 4,
+          "borderStyle": "None",
+          "glow": 0,
+          "borderWidth": 1,
+          "brackets": false,
+          "borderColor": "accent",
+          "glowRadius": 0
+        },
+        "backdrop": {
+          "style": "Stars",
+          "animated": false
+        },
+        "motion": {
+          "screenTransition": "Fade",
+          "tileEntrance": "Fade",
+          "pressScale": 0.97,
+          "bounce": 0.15,
+          "pulse": false,
+          "sheen": false,
+          "speed": 1
+        },
+        "tv": {
+          "layout": "Cinema",
+          "cards": "Poster",
+          "rowTitle": "Bold",
+          "posterWidthDp": 112,
+          "posterRadius": 6,
+          "showTitles": true,
+          "showRatings": false,
+          "cinemaCentered": false,
+          "cinemaRowList": false
+        }
+      },
+      "options": [
+        {
+          "id": "style",
+          "label": "Style",
+          "choices": [
+            {
+              "label": "Classic red",
+              "patch": {
+                "colors": {
+                  "bg": "#000000",
+                  "surface": "#141414",
+                  "panel": "#1F1F1F",
+                  "accent": "#E50914",
+                  "accent2": "#B20710",
+                  "text": "#FFFFFF",
+                  "muted": "#B3B3B3"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#000000",
+                    "deep": "#141414",
+                    "panel": "#1F1F1F",
+                    "accent": "#E50914",
+                    "accent2": "#B20710",
+                    "text": "#FFFFFF",
+                    "muted": "#B3B3B3"
+                  }
+                }
+              }
+            },
+            {
+              "label": "Midnight blue",
+              "swatch": "#2F7BFF",
+              "patch": {
+                "colors": {
+                  "bg": "#03060E",
+                  "surface": "#0C1424",
+                  "panel": "#152036",
+                  "accent": "#2F7BFF",
+                  "accent2": "#1B4FB8",
+                  "text": "#F2F6FF",
+                  "muted": "#9AA8C2"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#03060E",
+                    "deep": "#0C1424",
+                    "panel": "#152036",
+                    "accent": "#2F7BFF",
+                    "accent2": "#1B4FB8",
+                    "text": "#F2F6FF",
+                    "muted": "#9AA8C2"
+                  }
+                }
+              }
+            },
+            {
+              "label": "Emerald",
+              "swatch": "#1DB954",
+              "patch": {
+                "colors": {
+                  "bg": "#020805",
+                  "surface": "#0C1A12",
+                  "panel": "#13261B",
+                  "accent": "#1DB954",
+                  "accent2": "#128A3E",
+                  "text": "#F1FFF6",
+                  "muted": "#9DB8A8"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#020805",
+                    "deep": "#0C1A12",
+                    "panel": "#13261B",
+                    "accent": "#1DB954",
+                    "accent2": "#128A3E",
+                    "text": "#F1FFF6",
+                    "muted": "#9DB8A8"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "hero": null,
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Constellation/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "4 5 12",
+        "--color-surface": "13 21 48",
+        "--color-surface-hi": "22 29 58",
+        "--color-surface-hover": "22 29 58",
+        "--color-accent": "185 180 255",
+        "--color-accent-2": "255 212 121",
+        "--color-muted": "152 148 191",
+        "--gradient-accent": "linear-gradient(135deg, #B9B4FF 0%, #FFD479 100%)"
       }
     },
     {
@@ -1849,6 +2416,195 @@
       }
     },
     {
+      "folder": "Record-Crate",
+      "name": "Record Crate",
+      "author": "Nexus",
+      "description": "Flick through sleeves in a wooden crate; the one you pick is pulled out with its record and liner notes.",
+      "colors": {
+        "bg": "#1A100B",
+        "surface": "#2A1A12",
+        "panel": "#3A251A",
+        "accent": "#E8C24A",
+        "accent2": "#D9532E",
+        "muted": "#C8B496",
+        "text": "#F4E9D8"
+      },
+      "backdrop": "plain",
+      "font": "Outfit",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "posterSize": "medium",
+        "posterRadius": 6,
+        "focus": "ring",
+        "titles": true,
+        "ratings": false,
+        "rowTitle": "bold",
+        "layout": "rows",
+        "cards": "poster",
+        "transition": "fade",
+        "header": "minimal",
+        "shell": "crate"
+      },
+      "android": {
+        "name": "Record Crate",
+        "palette": {
+          "accent": "#E8C24A",
+          "accent2": "#D9532E",
+          "background": "#1A100B",
+          "deep": "#2A1A12",
+          "panel": "#3A251A",
+          "text": "#F4E9D8",
+          "muted": "#C8B496",
+          "panelOpacity": 0.82,
+          "followWallpaper": false
+        },
+        "fonts": {
+          "heading": "Outfit",
+          "body": "Inter",
+          "label": "Inter",
+          "uppercaseLabels": false
+        },
+        "shape": {
+          "corners": "Round",
+          "cornerSize": 4,
+          "borderStyle": "None",
+          "glow": 0,
+          "borderWidth": 1,
+          "brackets": false,
+          "borderColor": "accent",
+          "glowRadius": 0
+        },
+        "backdrop": {
+          "style": "Plain",
+          "animated": false
+        },
+        "motion": {
+          "screenTransition": "Fade",
+          "tileEntrance": "Fade",
+          "pressScale": 0.97,
+          "bounce": 0.15,
+          "pulse": false,
+          "sheen": false,
+          "speed": 1
+        },
+        "tv": {
+          "layout": "Rows",
+          "cards": "Poster",
+          "rowTitle": "Bold",
+          "posterWidthDp": 112,
+          "posterRadius": 6,
+          "showTitles": true,
+          "showRatings": false,
+          "cinemaCentered": false,
+          "cinemaRowList": false
+        }
+      },
+      "options": [
+        {
+          "id": "style",
+          "label": "Style",
+          "choices": [
+            {
+              "label": "Classic red",
+              "patch": {
+                "colors": {
+                  "bg": "#000000",
+                  "surface": "#141414",
+                  "panel": "#1F1F1F",
+                  "accent": "#E50914",
+                  "accent2": "#B20710",
+                  "text": "#FFFFFF",
+                  "muted": "#B3B3B3"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#000000",
+                    "deep": "#141414",
+                    "panel": "#1F1F1F",
+                    "accent": "#E50914",
+                    "accent2": "#B20710",
+                    "text": "#FFFFFF",
+                    "muted": "#B3B3B3"
+                  }
+                }
+              }
+            },
+            {
+              "label": "Midnight blue",
+              "swatch": "#2F7BFF",
+              "patch": {
+                "colors": {
+                  "bg": "#03060E",
+                  "surface": "#0C1424",
+                  "panel": "#152036",
+                  "accent": "#2F7BFF",
+                  "accent2": "#1B4FB8",
+                  "text": "#F2F6FF",
+                  "muted": "#9AA8C2"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#03060E",
+                    "deep": "#0C1424",
+                    "panel": "#152036",
+                    "accent": "#2F7BFF",
+                    "accent2": "#1B4FB8",
+                    "text": "#F2F6FF",
+                    "muted": "#9AA8C2"
+                  }
+                }
+              }
+            },
+            {
+              "label": "Emerald",
+              "swatch": "#1DB954",
+              "patch": {
+                "colors": {
+                  "bg": "#020805",
+                  "surface": "#0C1A12",
+                  "panel": "#13261B",
+                  "accent": "#1DB954",
+                  "accent2": "#128A3E",
+                  "text": "#F1FFF6",
+                  "muted": "#9DB8A8"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#020805",
+                    "deep": "#0C1A12",
+                    "panel": "#13261B",
+                    "accent": "#1DB954",
+                    "accent2": "#128A3E",
+                    "text": "#F1FFF6",
+                    "muted": "#9DB8A8"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "hero": null,
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Record-Crate/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "26 16 11",
+        "--color-surface": "42 26 18",
+        "--color-surface-hi": "58 37 26",
+        "--color-surface-hover": "58 37 26",
+        "--color-accent": "232 194 74",
+        "--color-accent-2": "217 83 46",
+        "--color-muted": "200 180 150",
+        "--gradient-accent": "linear-gradient(135deg, #E8C24A 0%, #D9532E 100%)"
+      }
+    },
+    {
       "folder": "Retro-VHS",
       "name": "Retro VHS",
       "author": "Nexus",
@@ -2118,6 +2874,195 @@
         "--color-accent-2": "199 125 255",
         "--color-muted": "197 155 182",
         "--gradient-accent": "linear-gradient(135deg, rgb(255,138,197) 0%, rgb(199,125,255) 100%)"
+      }
+    },
+    {
+      "folder": "Terminal",
+      "name": "Terminal",
+      "author": "Nexus",
+      "description": "A green-screen command line: rows are folders, titles a file listing, details print like a text file.",
+      "colors": {
+        "bg": "#010603",
+        "surface": "#04140A",
+        "panel": "#072011",
+        "accent": "#5DFF8A",
+        "accent2": "#2FBF5A",
+        "muted": "#2E9E50",
+        "text": "#5DFF8A"
+      },
+      "backdrop": "plain",
+      "font": "Space Grotesk",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "posterSize": "medium",
+        "posterRadius": 6,
+        "focus": "ring",
+        "titles": true,
+        "ratings": false,
+        "rowTitle": "bold",
+        "layout": "rows",
+        "cards": "poster",
+        "transition": "fade",
+        "header": "minimal",
+        "shell": "terminal"
+      },
+      "android": {
+        "name": "Terminal",
+        "palette": {
+          "accent": "#5DFF8A",
+          "accent2": "#2FBF5A",
+          "background": "#010603",
+          "deep": "#04140A",
+          "panel": "#072011",
+          "text": "#5DFF8A",
+          "muted": "#2E9E50",
+          "panelOpacity": 0.82,
+          "followWallpaper": false
+        },
+        "fonts": {
+          "heading": "Space Grotesk",
+          "body": "Inter",
+          "label": "Inter",
+          "uppercaseLabels": false
+        },
+        "shape": {
+          "corners": "Round",
+          "cornerSize": 4,
+          "borderStyle": "None",
+          "glow": 0,
+          "borderWidth": 1,
+          "brackets": false,
+          "borderColor": "accent",
+          "glowRadius": 0
+        },
+        "backdrop": {
+          "style": "Plain",
+          "animated": false
+        },
+        "motion": {
+          "screenTransition": "Fade",
+          "tileEntrance": "Fade",
+          "pressScale": 0.97,
+          "bounce": 0.15,
+          "pulse": false,
+          "sheen": false,
+          "speed": 1
+        },
+        "tv": {
+          "layout": "Rows",
+          "cards": "Compact",
+          "rowTitle": "Bold",
+          "posterWidthDp": 112,
+          "posterRadius": 6,
+          "showTitles": true,
+          "showRatings": false,
+          "cinemaCentered": false,
+          "cinemaRowList": false
+        }
+      },
+      "options": [
+        {
+          "id": "style",
+          "label": "Style",
+          "choices": [
+            {
+              "label": "Classic red",
+              "patch": {
+                "colors": {
+                  "bg": "#000000",
+                  "surface": "#141414",
+                  "panel": "#1F1F1F",
+                  "accent": "#E50914",
+                  "accent2": "#B20710",
+                  "text": "#FFFFFF",
+                  "muted": "#B3B3B3"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#000000",
+                    "deep": "#141414",
+                    "panel": "#1F1F1F",
+                    "accent": "#E50914",
+                    "accent2": "#B20710",
+                    "text": "#FFFFFF",
+                    "muted": "#B3B3B3"
+                  }
+                }
+              }
+            },
+            {
+              "label": "Midnight blue",
+              "swatch": "#2F7BFF",
+              "patch": {
+                "colors": {
+                  "bg": "#03060E",
+                  "surface": "#0C1424",
+                  "panel": "#152036",
+                  "accent": "#2F7BFF",
+                  "accent2": "#1B4FB8",
+                  "text": "#F2F6FF",
+                  "muted": "#9AA8C2"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#03060E",
+                    "deep": "#0C1424",
+                    "panel": "#152036",
+                    "accent": "#2F7BFF",
+                    "accent2": "#1B4FB8",
+                    "text": "#F2F6FF",
+                    "muted": "#9AA8C2"
+                  }
+                }
+              }
+            },
+            {
+              "label": "Emerald",
+              "swatch": "#1DB954",
+              "patch": {
+                "colors": {
+                  "bg": "#020805",
+                  "surface": "#0C1A12",
+                  "panel": "#13261B",
+                  "accent": "#1DB954",
+                  "accent2": "#128A3E",
+                  "text": "#F1FFF6",
+                  "muted": "#9DB8A8"
+                },
+                "android": {
+                  "palette": {
+                    "background": "#020805",
+                    "deep": "#0C1A12",
+                    "panel": "#13261B",
+                    "accent": "#1DB954",
+                    "accent2": "#128A3E",
+                    "text": "#F1FFF6",
+                    "muted": "#9DB8A8"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "hero": null,
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Terminal/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "1 6 3",
+        "--color-surface": "4 20 10",
+        "--color-surface-hi": "7 32 17",
+        "--color-surface-hover": "7 32 17",
+        "--color-accent": "93 255 138",
+        "--color-accent-2": "47 191 90",
+        "--color-muted": "46 158 80",
+        "--gradient-accent": "linear-gradient(135deg, #5DFF8A 0%, #2FBF5A 100%)"
       }
     },
     {

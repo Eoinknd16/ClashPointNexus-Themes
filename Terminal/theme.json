@@ -1,0 +1,186 @@
+{
+  "name": "Terminal",
+  "author": "Nexus",
+  "description": "A green-screen command line: rows are folders, titles a file listing, details print like a text file.",
+  "category": "media",
+  "platforms": [
+    "pc",
+    "phone",
+    "firetv",
+    "samsung"
+  ],
+  "colors": {
+    "bg": "#010603",
+    "surface": "#04140A",
+    "panel": "#072011",
+    "accent": "#5DFF8A",
+    "accent2": "#2FBF5A",
+    "text": "#5DFF8A",
+    "muted": "#2E9E50"
+  },
+  "backdrop": "plain",
+  "font": "Space Grotesk",
+  "media": {
+    "posterSize": "medium",
+    "posterRadius": 6,
+    "focus": "ring",
+    "titles": true,
+    "ratings": false,
+    "rowTitle": "bold",
+    "layout": "rows",
+    "cards": "poster",
+    "transition": "fade",
+    "header": "minimal",
+    "shell": "terminal"
+  },
+  "preview": "preview.jpg",
+  "vars": {
+    "--color-bg": "1 6 3",
+    "--color-surface": "4 20 10",
+    "--color-surface-hi": "7 32 17",
+    "--color-surface-hover": "7 32 17",
+    "--color-accent": "93 255 138",
+    "--color-accent-2": "47 191 90",
+    "--color-muted": "46 158 80",
+    "--gradient-accent": "linear-gradient(135deg, #5DFF8A 0%, #2FBF5A 100%)"
+  },
+  "android": {
+    "name": "Terminal",
+    "palette": {
+      "accent": "#5DFF8A",
+      "accent2": "#2FBF5A",
+      "background": "#010603",
+      "deep": "#04140A",
+      "panel": "#072011",
+      "text": "#5DFF8A",
+      "muted": "#2E9E50",
+      "panelOpacity": 0.82,
+      "followWallpaper": false
+    },
+    "fonts": {
+      "heading": "Space Grotesk",
+      "body": "Inter",
+      "label": "Inter",
+      "uppercaseLabels": false
+    },
+    "shape": {
+      "corners": "Round",
+      "cornerSize": 4,
+      "borderStyle": "None",
+      "glow": 0.0,
+      "borderWidth": 1.0,
+      "brackets": false,
+      "borderColor": "accent",
+      "glowRadius": 0.0
+    },
+    "backdrop": {
+      "style": "Plain",
+      "animated": false
+    },
+    "motion": {
+      "screenTransition": "Fade",
+      "tileEntrance": "Fade",
+      "pressScale": 0.97,
+      "bounce": 0.15,
+      "pulse": false,
+      "sheen": false,
+      "speed": 1.0
+    },
+    "tv": {
+      "layout": "Rows",
+      "cards": "Compact",
+      "rowTitle": "Bold",
+      "posterWidthDp": 112,
+      "posterRadius": 6,
+      "showTitles": true,
+      "showRatings": false,
+      "cinemaCentered": false,
+      "cinemaRowList": false
+    }
+  },
+  "options": [
+    {
+      "id": "style",
+      "label": "Style",
+      "choices": [
+        {
+          "label": "Classic red",
+          "patch": {
+            "colors": {
+              "bg": "#000000",
+              "surface": "#141414",
+              "panel": "#1F1F1F",
+              "accent": "#E50914",
+              "accent2": "#B20710",
+              "text": "#FFFFFF",
+              "muted": "#B3B3B3"
+            },
+            "android": {
+              "palette": {
+                "background": "#000000",
+                "deep": "#141414",
+                "panel": "#1F1F1F",
+                "accent": "#E50914",
+                "accent2": "#B20710",
+                "text": "#FFFFFF",
+                "muted": "#B3B3B3"
+              }
+            }
+          }
+        },
+        {
+          "label": "Midnight blue",
+          "swatch": "#2F7BFF",
+          "patch": {
+            "colors": {
+              "bg": "#03060E",
+              "surface": "#0C1424",
+              "panel": "#152036",
+              "accent": "#2F7BFF",
+              "accent2": "#1B4FB8",
+              "text": "#F2F6FF",
+              "muted": "#9AA8C2"
+            },
+            "android": {
+              "palette": {
+                "background": "#03060E",
+                "deep": "#0C1424",
+                "panel": "#152036",
+                "accent": "#2F7BFF",
+                "accent2": "#1B4FB8",
+                "text": "#F2F6FF",
+                "muted": "#9AA8C2"
+              }
+            }
+          }
+        },
+        {
+          "label": "Emerald",
+          "swatch": "#1DB954",
+          "patch": {
+            "colors": {
+              "bg": "#020805",
+              "surface": "#0C1A12",
+              "panel": "#13261B",
+              "accent": "#1DB954",
+              "accent2": "#128A3E",
+              "text": "#F1FFF6",
+              "muted": "#9DB8A8"
+            },
+            "android": {
+              "palette": {
+                "background": "#020805",
+                "deep": "#0C1A12",
+                "panel": "#13261B",
+                "accent": "#1DB954",
+                "accent2": "#128A3E",
+                "text": "#F1FFF6",
+                "muted": "#9DB8A8"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
