@@ -1,0 +1,186 @@
+{
+  "name": "Comic Panels",
+  "author": "Nexus",
+  "description": "Each row is a comic issue; the title you are on is the big panel with a caption box and a speech bubble.",
+  "category": "media",
+  "platforms": [
+    "pc",
+    "phone",
+    "firetv",
+    "samsung"
+  ],
+  "colors": {
+    "bg": "#F6EFDC",
+    "surface": "#FFFFFF",
+    "panel": "#EFE4C8",
+    "accent": "#FF5A3C",
+    "accent2": "#FFD23C",
+    "text": "#141414",
+    "muted": "#4A4436"
+  },
+  "backdrop": "plain",
+  "font": "Outfit",
+  "media": {
+    "posterSize": "medium",
+    "posterRadius": 6,
+    "focus": "ring",
+    "titles": true,
+    "ratings": false,
+    "rowTitle": "bold",
+    "layout": "rows",
+    "cards": "poster",
+    "transition": "fade",
+    "header": "minimal",
+    "shell": "comic"
+  },
+  "preview": "preview.jpg",
+  "vars": {
+    "--color-bg": "246 239 220",
+    "--color-surface": "255 255 255",
+    "--color-surface-hi": "239 228 200",
+    "--color-surface-hover": "239 228 200",
+    "--color-accent": "255 90 60",
+    "--color-accent-2": "255 210 60",
+    "--color-muted": "74 68 54",
+    "--gradient-accent": "linear-gradient(135deg, #FF5A3C 0%, #FFD23C 100%)"
+  },
+  "android": {
+    "name": "Comic Panels",
+    "palette": {
+      "accent": "#FF5A3C",
+      "accent2": "#FFD23C",
+      "background": "#F6EFDC",
+      "deep": "#FFFFFF",
+      "panel": "#EFE4C8",
+      "text": "#141414",
+      "muted": "#4A4436",
+      "panelOpacity": 0.82,
+      "followWallpaper": false
+    },
+    "fonts": {
+      "heading": "Outfit",
+      "body": "Inter",
+      "label": "Inter",
+      "uppercaseLabels": false
+    },
+    "shape": {
+      "corners": "Round",
+      "cornerSize": 4,
+      "borderStyle": "None",
+      "glow": 0.0,
+      "borderWidth": 1.0,
+      "brackets": false,
+      "borderColor": "accent",
+      "glowRadius": 0.0
+    },
+    "backdrop": {
+      "style": "Plain",
+      "animated": false
+    },
+    "motion": {
+      "screenTransition": "Fade",
+      "tileEntrance": "Fade",
+      "pressScale": 0.97,
+      "bounce": 0.15,
+      "pulse": false,
+      "sheen": false,
+      "speed": 1.0
+    },
+    "tv": {
+      "layout": "Hero",
+      "cards": "Poster",
+      "rowTitle": "Bold",
+      "posterWidthDp": 112,
+      "posterRadius": 6,
+      "showTitles": true,
+      "showRatings": false,
+      "cinemaCentered": false,
+      "cinemaRowList": false
+    }
+  },
+  "options": [
+    {
+      "id": "style",
+      "label": "Style",
+      "choices": [
+        {
+          "label": "Classic red",
+          "patch": {
+            "colors": {
+              "bg": "#000000",
+              "surface": "#141414",
+              "panel": "#1F1F1F",
+              "accent": "#E50914",
+              "accent2": "#B20710",
+              "text": "#FFFFFF",
+              "muted": "#B3B3B3"
+            },
+            "android": {
+              "palette": {
+                "background": "#000000",
+                "deep": "#141414",
+                "panel": "#1F1F1F",
+                "accent": "#E50914",
+                "accent2": "#B20710",
+                "text": "#FFFFFF",
+                "muted": "#B3B3B3"
+              }
+            }
+          }
+        },
+        {
+          "label": "Midnight blue",
+          "swatch": "#2F7BFF",
+          "patch": {
+            "colors": {
+              "bg": "#03060E",
+              "surface": "#0C1424",
+              "panel": "#152036",
+              "accent": "#2F7BFF",
+              "accent2": "#1B4FB8",
+              "text": "#F2F6FF",
+              "muted": "#9AA8C2"
+            },
+            "android": {
+              "palette": {
+                "background": "#03060E",
+                "deep": "#0C1424",
+                "panel": "#152036",
+                "accent": "#2F7BFF",
+                "accent2": "#1B4FB8",
+                "text": "#F2F6FF",
+                "muted": "#9AA8C2"
+              }
+            }
+          }
+        },
+        {
+          "label": "Emerald",
+          "swatch": "#1DB954",
+          "patch": {
+            "colors": {
+              "bg": "#020805",
+              "surface": "#0C1A12",
+              "panel": "#13261B",
+              "accent": "#1DB954",
+              "accent2": "#128A3E",
+              "text": "#F1FFF6",
+              "muted": "#9DB8A8"
+            },
+            "android": {
+              "palette": {
+                "background": "#020805",
+                "deep": "#0C1A12",
+                "panel": "#13261B",
+                "accent": "#1DB954",
+                "accent2": "#128A3E",
+                "text": "#F1FFF6",
+                "muted": "#9DB8A8"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

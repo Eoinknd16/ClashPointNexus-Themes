@@ -1,0 +1,186 @@
+{
+  "name": "Case Board",
+  "author": "Nexus",
+  "description": "A detective cork board: photos pinned up, red string between titles that share actors or directors.",
+  "category": "media",
+  "platforms": [
+    "pc",
+    "phone",
+    "firetv",
+    "samsung"
+  ],
+  "colors": {
+    "bg": "#5E3F27",
+    "surface": "#8A5F3C",
+    "panel": "#F1E6CC",
+    "accent": "#C8261B",
+    "accent2": "#1C1610",
+    "text": "#F1E6CC",
+    "muted": "#D8C0A0"
+  },
+  "backdrop": "plain",
+  "font": "Outfit",
+  "media": {
+    "posterSize": "medium",
+    "posterRadius": 6,
+    "focus": "ring",
+    "titles": true,
+    "ratings": false,
+    "rowTitle": "bold",
+    "layout": "rows",
+    "cards": "poster",
+    "transition": "fade",
+    "header": "minimal",
+    "shell": "caseboard"
+  },
+  "preview": "preview.jpg",
+  "vars": {
+    "--color-bg": "94 63 39",
+    "--color-surface": "138 95 60",
+    "--color-surface-hi": "241 230 204",
+    "--color-surface-hover": "241 230 204",
+    "--color-accent": "200 38 27",
+    "--color-accent-2": "28 22 16",
+    "--color-muted": "216 192 160",
+    "--gradient-accent": "linear-gradient(135deg, #C8261B 0%, #1C1610 100%)"
+  },
+  "android": {
+    "name": "Case Board",
+    "palette": {
+      "accent": "#C8261B",
+      "accent2": "#1C1610",
+      "background": "#5E3F27",
+      "deep": "#8A5F3C",
+      "panel": "#F1E6CC",
+      "text": "#F1E6CC",
+      "muted": "#D8C0A0",
+      "panelOpacity": 0.82,
+      "followWallpaper": false
+    },
+    "fonts": {
+      "heading": "Outfit",
+      "body": "Inter",
+      "label": "Inter",
+      "uppercaseLabels": false
+    },
+    "shape": {
+      "corners": "Round",
+      "cornerSize": 4,
+      "borderStyle": "None",
+      "glow": 0.0,
+      "borderWidth": 1.0,
+      "brackets": false,
+      "borderColor": "accent",
+      "glowRadius": 0.0
+    },
+    "backdrop": {
+      "style": "Plain",
+      "animated": false
+    },
+    "motion": {
+      "screenTransition": "Fade",
+      "tileEntrance": "Fade",
+      "pressScale": 0.97,
+      "bounce": 0.15,
+      "pulse": false,
+      "sheen": false,
+      "speed": 1.0
+    },
+    "tv": {
+      "layout": "Rows",
+      "cards": "Poster",
+      "rowTitle": "Bold",
+      "posterWidthDp": 112,
+      "posterRadius": 6,
+      "showTitles": true,
+      "showRatings": false,
+      "cinemaCentered": false,
+      "cinemaRowList": false
+    }
+  },
+  "options": [
+    {
+      "id": "style",
+      "label": "Style",
+      "choices": [
+        {
+          "label": "Classic red",
+          "patch": {
+            "colors": {
+              "bg": "#000000",
+              "surface": "#141414",
+              "panel": "#1F1F1F",
+              "accent": "#E50914",
+              "accent2": "#B20710",
+              "text": "#FFFFFF",
+              "muted": "#B3B3B3"
+            },
+            "android": {
+              "palette": {
+                "background": "#000000",
+                "deep": "#141414",
+                "panel": "#1F1F1F",
+                "accent": "#E50914",
+                "accent2": "#B20710",
+                "text": "#FFFFFF",
+                "muted": "#B3B3B3"
+              }
+            }
+          }
+        },
+        {
+          "label": "Midnight blue",
+          "swatch": "#2F7BFF",
+          "patch": {
+            "colors": {
+              "bg": "#03060E",
+              "surface": "#0C1424",
+              "panel": "#152036",
+              "accent": "#2F7BFF",
+              "accent2": "#1B4FB8",
+              "text": "#F2F6FF",
+              "muted": "#9AA8C2"
+            },
+            "android": {
+              "palette": {
+                "background": "#03060E",
+                "deep": "#0C1424",
+                "panel": "#152036",
+                "accent": "#2F7BFF",
+                "accent2": "#1B4FB8",
+                "text": "#F2F6FF",
+                "muted": "#9AA8C2"
+              }
+            }
+          }
+        },
+        {
+          "label": "Emerald",
+          "swatch": "#1DB954",
+          "patch": {
+            "colors": {
+              "bg": "#020805",
+              "surface": "#0C1A12",
+              "panel": "#13261B",
+              "accent": "#1DB954",
+              "accent2": "#128A3E",
+              "text": "#F1FFF6",
+              "muted": "#9DB8A8"
+            },
+            "android": {
+              "palette": {
+                "background": "#020805",
+                "deep": "#0C1A12",
+                "panel": "#13261B",
+                "accent": "#1DB954",
+                "accent2": "#128A3E",
+                "text": "#F1FFF6",
+                "muted": "#9DB8A8"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
