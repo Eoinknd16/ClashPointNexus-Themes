@@ -1,0 +1,185 @@
+{
+  "name": "Classic",
+  "author": "Clash Point Games",
+  "description": "Every row on screen at once, posters you scroll down through: the original Nexus layout, close to Stremio.",
+  "category": "media",
+  "platforms": [
+    "pc",
+    "phone",
+    "firetv",
+    "samsung"
+  ],
+  "colors": {
+    "bg": "#0F0D1A",
+    "surface": "#1A1729",
+    "panel": "#242038",
+    "accent": "#7B5BF5",
+    "accent2": "#22B365",
+    "text": "#FFFFFF",
+    "muted": "#A8A4C0"
+  },
+  "backdrop": "plain",
+  "font": "Outfit",
+  "media": {
+    "posterSize": "large",
+    "posterRadius": 10,
+    "focus": "ring",
+    "titles": true,
+    "ratings": true,
+    "rowTitle": "bold",
+    "layout": "rows",
+    "cards": "poster",
+    "transition": "rise",
+    "header": "pills"
+  },
+  "preview": "preview.jpg",
+  "vars": {
+    "--color-bg": "15 13 26",
+    "--color-surface": "26 23 41",
+    "--color-surface-hi": "36 32 56",
+    "--color-surface-hover": "46 41 70",
+    "--color-accent": "123 91 245",
+    "--color-accent-2": "34 179 101",
+    "--color-muted": "168 164 192",
+    "--gradient-accent": "linear-gradient(135deg, rgb(123,91,245) 0%, rgb(34,179,101) 100%)"
+  },
+  "android": {
+    "name": "Classic",
+    "palette": {
+      "accent": "#7B5BF5",
+      "accent2": "#22B365",
+      "background": "#0F0D1A",
+      "deep": "#1A1729",
+      "panel": "#242038",
+      "text": "#FFFFFF",
+      "muted": "#A8A4C0",
+      "panelOpacity": 0.82,
+      "followWallpaper": false
+    },
+    "fonts": {
+      "heading": "Outfit",
+      "body": "Inter",
+      "label": "Inter",
+      "uppercaseLabels": false
+    },
+    "shape": {
+      "corners": "Round",
+      "cornerSize": 10,
+      "borderStyle": "None",
+      "glow": 0.0,
+      "borderWidth": 1.0,
+      "brackets": false,
+      "borderColor": "accent",
+      "glowRadius": 0.0
+    },
+    "backdrop": {
+      "style": "Plain",
+      "animated": false
+    },
+    "motion": {
+      "screenTransition": "Fade",
+      "tileEntrance": "Fade",
+      "pressScale": 0.97,
+      "bounce": 0.15,
+      "pulse": false,
+      "sheen": false,
+      "speed": 1.0
+    },
+    "tv": {
+      "layout": "Cinema",
+      "cards": "Landscape",
+      "rowTitle": "Bold",
+      "posterWidthDp": 112,
+      "posterRadius": 4,
+      "showTitles": true,
+      "showRatings": false,
+      "cinemaCentered": false,
+      "cinemaRowList": false
+    }
+  },
+  "options": [
+    {
+      "id": "style",
+      "label": "Style",
+      "choices": [
+        {
+          "label": "Stremio purple",
+          "patch": {
+            "colors": {
+              "bg": "#0F0D1A",
+              "surface": "#1A1729",
+              "panel": "#242038",
+              "accent": "#7B5BF5",
+              "accent2": "#22B365",
+              "text": "#FFFFFF",
+              "muted": "#A8A4C0"
+            },
+            "android": {
+              "palette": {
+                "background": "#0F0D1A",
+                "deep": "#1A1729",
+                "panel": "#242038",
+                "accent": "#7B5BF5",
+                "accent2": "#22B365",
+                "text": "#FFFFFF",
+                "muted": "#A8A4C0"
+              }
+            }
+          }
+        },
+        {
+          "label": "Graphite",
+          "swatch": "#E5E5E5",
+          "patch": {
+            "colors": {
+              "bg": "#0B0B0C",
+              "surface": "#161618",
+              "panel": "#202023",
+              "accent": "#E5E5E5",
+              "accent2": "#8A8A8F",
+              "text": "#FFFFFF",
+              "muted": "#A0A0A6"
+            },
+            "android": {
+              "palette": {
+                "background": "#0B0B0C",
+                "deep": "#161618",
+                "panel": "#202023",
+                "accent": "#E5E5E5",
+                "accent2": "#8A8A8F",
+                "text": "#FFFFFF",
+                "muted": "#A0A0A6"
+              }
+            }
+          }
+        },
+        {
+          "label": "Ocean",
+          "swatch": "#2F9BFF",
+          "patch": {
+            "colors": {
+              "bg": "#06101A",
+              "surface": "#0E1C2B",
+              "panel": "#16283C",
+              "accent": "#2F9BFF",
+              "accent2": "#22C1A5",
+              "text": "#F2F8FF",
+              "muted": "#9AB0C6"
+            },
+            "android": {
+              "palette": {
+                "background": "#06101A",
+                "deep": "#0E1C2B",
+                "panel": "#16283C",
+                "accent": "#2F9BFF",
+                "accent2": "#22C1A5",
+                "text": "#F2F8FF",
+                "muted": "#9AB0C6"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

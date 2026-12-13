@@ -1,6 +1,6 @@
 # ClashPoint Nexus Themes
 
-Themes for **every** version of Nexus: PC, Android phone, Fire TV and Samsung TV. There are six: **Nexus** (the default), Record Crate, Late Night Guide, Holo Deck, The Weekly and Constellation. New themes are added once ClashPoint has reviewed them.
+Themes for **every** version of Nexus: PC, Android phone, Fire TV and Samsung TV. There are ten: **Nexus** (the default), **Classic** (every row on screen, like Stremio), Crimson Cinema, Crimson Spotlight, Crimson Channels, Record Crate, Late Night Guide, Holo Deck, The Weekly and Constellation. New themes are added once ClashPoint has reviewed them.
 Each folder is one theme. Every Nexus reads `index.json` (rebuilt automatically) to show them in its theme store.
 
 ## Use a theme
@@ -45,7 +45,7 @@ Everything is optional; a folder with just a `hero.jpg` works.
 | `platforms` | all | Any of `pc`, `phone`, `firetv`, `samsung` (default: all) |
 | `media` | phone, TVs | `posterSize` small/medium/large, `posterRadius` px, `focus` lift/glow/ring/underline, `titles`, `ratings`, `rowTitle` bold/light/caps |
 | `android` | phone, Fire TV | A full theme: `palette`, `fonts`, `shape`, `backdrop`, `motion` and `tv` (layout `Rows`/`Hero`, cards `Poster`/`Landscape`/`Compact`, `rowTitle`). Phones can put it on the whole app, only movies & TV, or only home. Share my look writes this for you. |
-| `media.shell` | Samsung TV (phone soon) | How you browse: `rail` (menu of rows down the side + poster wall), `coverflow` (one row at a time in 3D), `guide` (rows are TV channels on a timeline), `magazine` (each row a different page: Top 10, features, wide) or leave out for classic rows |
+| `media.shell` | every Nexus | How you browse: `rail` (menu of rows down the side + poster wall), `coverflow` (one row at a time in 3D), `guide` (rows are TV channels on a timeline), `magazine` (each row a different page: Top 10, features, wide), `crate`, `constellation`, `cinema` (one row under a full-screen backdrop) or leave out for classic rows (the Classic theme) |
 | `media.layout`, `cards`, `transition`, `header` | Samsung TV | `hero`/`rows`; `poster`/`landscape`/`compact`; `fade`/`slide`/`zoom`/`rise`; `pills`/`underline`/`minimal` |
 | `options` | phone, TVs | Your theme's own variants: `[{ "id", "label", "choices": [{ "label", "swatch"?, "patch": { …any fields above… } }] }]`. Everyone can also tune colour, layout, cards, font and more on top. |
 | `preview` | all | Small picture for the theme store card |
