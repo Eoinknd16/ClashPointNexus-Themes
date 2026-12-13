@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-13T02:27:47.546Z",
+  "updated": "2026-12-13T09:17:01.244Z",
   "themes": [
     {
       "folder": "Constellation",
@@ -458,7 +458,7 @@
           "cards": "Landscape",
           "rowTitle": "Bold",
           "posterWidthDp": 112,
-          "posterRadius": 4,
+          "posterRadius": 14,
           "showTitles": true,
           "showRatings": false,
           "cinemaCentered": false,
