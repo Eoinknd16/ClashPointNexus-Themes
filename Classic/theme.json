@@ -86,13 +86,13 @@
       "speed": 1.0
     },
     "tv": {
-      "layout": "Cinema",
-      "cards": "Landscape",
+      "layout": "Rows",
+      "cards": "Poster",
       "rowTitle": "Bold",
       "posterWidthDp": 112,
-      "posterRadius": 4,
+      "posterRadius": 10,
       "showTitles": true,
-      "showRatings": false,
+      "showRatings": true,
       "cinemaCentered": false,
       "cinemaRowList": false
     }

@@ -77,7 +77,7 @@
       "screenTransition": "Fade"
     },
     "tv": {
-      "layout": "Rows",
+      "layout": "Guide",
       "cards": "Landscape",
       "rowTitle": "Caps",
       "posterWidthDp": 112,

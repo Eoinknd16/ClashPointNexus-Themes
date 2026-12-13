@@ -89,7 +89,7 @@
       "speed": 1.0
     },
     "tv": {
-      "layout": "Cinema",
+      "layout": "Constellation",
       "cards": "Poster",
       "rowTitle": "Bold",
       "posterWidthDp": 112,

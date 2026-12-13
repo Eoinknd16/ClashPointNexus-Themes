@@ -77,7 +77,7 @@
       "screenTransition": "Rise"
     },
     "tv": {
-      "layout": "Hero",
+      "layout": "Magazine",
       "cards": "Landscape",
       "rowTitle": "Bold",
       "posterWidthDp": 112,

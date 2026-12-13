@@ -77,7 +77,7 @@
       "screenTransition": "Scale"
     },
     "tv": {
-      "layout": "Hero",
+      "layout": "Coverflow",
       "cards": "Poster",
       "rowTitle": "Caps",
       "posterWidthDp": 140,
