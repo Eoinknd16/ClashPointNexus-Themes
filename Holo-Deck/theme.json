@@ -25,12 +25,13 @@
     "layout": "rows",
     "posterSize": "large",
     "posterRadius": 18,
-    "focus": "glow",
+    "focus": "ring",
     "titles": true,
     "ratings": true,
     "rowTitle": "caps",
     "transition": "zoom",
-    "header": "pills"
+    "header": "pills",
+    "glow": 0.4
   },
   "heroImage": "hero.jpg",
   "preview": "preview.jpg",
@@ -65,7 +66,7 @@
       "corners": "Round",
       "cornerSize": 18,
       "borderStyle": "Solid",
-      "glow": 0.2,
+      "glow": 0.4,
       "brackets": false
     },
     "backdrop": {

@@ -30,8 +30,9 @@
     "layout": "rows",
     "cards": "poster",
     "transition": "fade",
-    "header": "minimal",
-    "shell": "crate"
+    "header": "pills",
+    "shell": "crate",
+    "sleeveTitles": true
   },
   "preview": "preview.jpg",
   "vars": {

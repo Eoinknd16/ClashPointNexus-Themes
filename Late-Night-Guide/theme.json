@@ -30,7 +30,8 @@
     "ratings": true,
     "rowTitle": "caps",
     "transition": "fade",
-    "header": "underline"
+    "header": "pills",
+    "liveChannels": true
   },
   "heroImage": "hero.jpg",
   "preview": "preview.jpg",

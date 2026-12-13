@@ -30,8 +30,10 @@
     "layout": "rows",
     "cards": "poster",
     "transition": "fade",
-    "header": "minimal",
-    "shell": "constellation"
+    "header": "pills",
+    "shell": "constellation",
+    "starNames": true,
+    "liteStars": 40
   },
   "preview": "preview.jpg",
   "vars": {

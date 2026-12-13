@@ -1,0 +1,197 @@
+{
+  "name": "Nexus",
+  "author": "ClashPoint",
+  "description": "The default Nexus look on every device: the title fills the screen, its story sits above the one row you are on, with a white outline and soft glow on whatever is selected.",
+  "category": "all",
+  "platforms": [
+    "pc",
+    "phone",
+    "firetv",
+    "samsung"
+  ],
+  "colors": {
+    "bg": "#050507",
+    "surface": "#121218",
+    "panel": "#1A1A22",
+    "accent": "#E50914",
+    "accent2": "#7A5CFF",
+    "text": "#FFFFFF",
+    "muted": "#A9A9B2"
+  },
+  "backdrop": "plain",
+  "font": "Outfit",
+  "media": {
+    "posterSize": "large",
+    "posterRadius": 14,
+    "focus": "ring",
+    "titles": true,
+    "ratings": false,
+    "rowTitle": "bold",
+    "layout": "rows",
+    "cards": "landscape",
+    "transition": "rise",
+    "header": "pills",
+    "shell": "cinema"
+  },
+  "preview": "preview.jpg",
+  "vars": {
+    "--color-bg": "5 5 7",
+    "--color-surface": "18 18 24",
+    "--color-surface-hi": "26 26 34",
+    "--color-surface-hover": "34 34 44",
+    "--color-accent": "229 9 20",
+    "--color-accent-2": "122 92 255",
+    "--color-muted": "169 169 178",
+    "--gradient-accent": "linear-gradient(135deg, rgb(229,9,20) 0%, rgb(178,7,16) 100%)"
+  },
+  "android": {
+    "name": "Nexus",
+    "palette": {
+      "accent": "#E50914",
+      "accent2": "#7A5CFF",
+      "background": "#050507",
+      "deep": "#121218",
+      "panel": "#1A1A22",
+      "text": "#FFFFFF",
+      "muted": "#A9A9B2",
+      "panelOpacity": 0.82,
+      "followWallpaper": false
+    },
+    "fonts": {
+      "heading": "Outfit",
+      "body": "Inter",
+      "label": "Inter",
+      "uppercaseLabels": false
+    },
+    "shape": {
+      "corners": "Round",
+      "cornerSize": 14,
+      "borderStyle": "None",
+      "glow": 0.35,
+      "borderWidth": 1.0,
+      "brackets": false,
+      "borderColor": "accent",
+      "glowRadius": 0.0
+    },
+    "backdrop": {
+      "style": "Plain",
+      "animated": false
+    },
+    "motion": {
+      "screenTransition": "Fade",
+      "tileEntrance": "Rise",
+      "pressScale": 0.97,
+      "bounce": 0.15,
+      "pulse": false,
+      "sheen": false,
+      "speed": 1.0
+    },
+    "tv": {
+      "layout": "Cinema",
+      "cards": "Landscape",
+      "rowTitle": "Bold",
+      "posterWidthDp": 112,
+      "posterRadius": 4,
+      "showTitles": true,
+      "showRatings": false,
+      "cinemaCentered": false,
+      "cinemaRowList": false
+    }
+  },
+  "options": [
+    {
+      "id": "accent",
+      "label": "Accent",
+      "choices": [
+        {
+          "label": "Red",
+          "patch": {
+            "colors": {
+              "accent": "#E50914"
+            },
+            "android": {
+              "palette": {
+                "accent": "#E50914"
+              }
+            }
+          }
+        },
+        {
+          "label": "Violet",
+          "patch": {
+            "colors": {
+              "accent": "#7A5CFF"
+            },
+            "android": {
+              "palette": {
+                "accent": "#7A5CFF"
+              }
+            }
+          }
+        },
+        {
+          "label": "Green",
+          "patch": {
+            "colors": {
+              "accent": "#22C55E"
+            },
+            "android": {
+              "palette": {
+                "accent": "#22C55E"
+              }
+            }
+          }
+        },
+        {
+          "label": "Amber",
+          "patch": {
+            "colors": {
+              "accent": "#F59E0B"
+            },
+            "android": {
+              "palette": {
+                "accent": "#F59E0B"
+              }
+            }
+          }
+        },
+        {
+          "label": "Blue",
+          "patch": {
+            "colors": {
+              "accent": "#0EA5E9"
+            },
+            "android": {
+              "palette": {
+                "accent": "#0EA5E9"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "motion",
+      "label": "Motion",
+      "choices": [
+        {
+          "label": "Full",
+          "patch": {
+            "media": {
+              "motion": "full"
+            }
+          }
+        },
+        {
+          "label": "Light (best for Fire TV)",
+          "patch": {
+            "media": {
+              "motion": "light"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "default": true
+}

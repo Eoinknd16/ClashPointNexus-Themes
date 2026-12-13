@@ -25,12 +25,13 @@
     "layout": "rows",
     "posterSize": "medium",
     "posterRadius": 0,
-    "focus": "underline",
+    "focus": "frame",
     "titles": true,
     "ratings": true,
     "rowTitle": "bold",
     "transition": "rise",
-    "header": "underline"
+    "header": "pills",
+    "focusColor": "#141414"
   },
   "heroImage": "hero.jpg",
   "preview": "preview.jpg",
