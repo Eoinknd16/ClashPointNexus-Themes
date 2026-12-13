@@ -1,0 +1,101 @@
+{
+  "name": "Screening Room",
+  "author": "Nexus",
+  "description": "Your own private cinema: the title glows on the screen above the seats, with the programme alongside.",
+  "category": "media",
+  "platforms": [
+    "pc",
+    "phone",
+    "firetv",
+    "samsung"
+  ],
+  "colors": {
+    "bg": "#050203",
+    "surface": "#120708",
+    "panel": "#1C0B0D",
+    "accent": "#E0A86A",
+    "accent2": "#7A1E26",
+    "text": "#FFFFFF",
+    "muted": "#A89A90"
+  },
+  "backdrop": "plain",
+  "font": "Inter",
+  "media": {
+    "posterSize": "large",
+    "posterRadius": 4,
+    "focus": "lift",
+    "titles": true,
+    "ratings": false,
+    "rowTitle": "bold",
+    "layout": "rows",
+    "transition": "fade",
+    "header": "minimal",
+    "shell": "screening",
+    "cards": "landscape"
+  },
+  "preview": "preview.jpg",
+  "vars": {
+    "--color-bg": "5 2 3",
+    "--color-surface": "18 7 8",
+    "--color-surface-hi": "28 11 13",
+    "--color-surface-hover": "28 11 13",
+    "--color-accent": "224 168 106",
+    "--color-accent-2": "122 30 38",
+    "--color-muted": "168 154 144",
+    "--gradient-accent": "linear-gradient(135deg, rgb(224,168,106) 0%, rgb(122,30,38) 100%)"
+  },
+  "android": {
+    "name": "Screening Room",
+    "palette": {
+      "accent": "#E0A86A",
+      "accent2": "#7A1E26",
+      "background": "#050203",
+      "deep": "#120708",
+      "panel": "#1C0B0D",
+      "text": "#FFFFFF",
+      "muted": "#A89A90",
+      "panelOpacity": 0.82,
+      "followWallpaper": false
+    },
+    "fonts": {
+      "heading": "Outfit",
+      "body": "Inter",
+      "label": "Inter",
+      "uppercaseLabels": false
+    },
+    "shape": {
+      "corners": "Round",
+      "cornerSize": 4,
+      "borderStyle": "None",
+      "glow": 0.0,
+      "borderWidth": 1.0,
+      "brackets": false,
+      "borderColor": "accent",
+      "glowRadius": 0.0
+    },
+    "backdrop": {
+      "style": "Plain",
+      "animated": false
+    },
+    "motion": {
+      "screenTransition": "Fade",
+      "tileEntrance": "Fade",
+      "pressScale": 0.97,
+      "bounce": 0.15,
+      "pulse": false,
+      "sheen": false,
+      "speed": 1.0
+    },
+    "tv": {
+      "layout": "Cinema",
+      "cards": "Landscape",
+      "rowTitle": "Bold",
+      "posterWidthDp": 112,
+      "posterRadius": 4,
+      "showTitles": true,
+      "showRatings": false,
+      "cinemaCentered": true,
+      "cinemaRowList": false
+    }
+  }
+}

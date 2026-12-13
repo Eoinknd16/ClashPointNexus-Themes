@@ -1,0 +1,101 @@
+{
+  "name": "Gallery",
+  "author": "Nexus",
+  "description": "Each title hung as framed art under a picture light, with a museum label for the one you\u2019re on.",
+  "category": "media",
+  "platforms": [
+    "pc",
+    "phone",
+    "firetv",
+    "samsung"
+  ],
+  "colors": {
+    "bg": "#0B0A0A",
+    "surface": "#161412",
+    "panel": "#201D1A",
+    "accent": "#C8B080",
+    "accent2": "#6A5A40",
+    "text": "#E9E2D4",
+    "muted": "#A09888"
+  },
+  "backdrop": "plain",
+  "font": "Inter",
+  "media": {
+    "posterSize": "large",
+    "posterRadius": 4,
+    "focus": "lift",
+    "titles": true,
+    "ratings": false,
+    "rowTitle": "bold",
+    "layout": "rows",
+    "transition": "fade",
+    "header": "minimal",
+    "shell": "gallery",
+    "cards": "poster"
+  },
+  "preview": "preview.jpg",
+  "vars": {
+    "--color-bg": "11 10 10",
+    "--color-surface": "22 20 18",
+    "--color-surface-hi": "32 29 26",
+    "--color-surface-hover": "32 29 26",
+    "--color-accent": "200 176 128",
+    "--color-accent-2": "106 90 64",
+    "--color-muted": "160 152 136",
+    "--gradient-accent": "linear-gradient(135deg, rgb(200,176,128) 0%, rgb(106,90,64) 100%)"
+  },
+  "android": {
+    "name": "Gallery",
+    "palette": {
+      "accent": "#C8B080",
+      "accent2": "#6A5A40",
+      "background": "#0B0A0A",
+      "deep": "#161412",
+      "panel": "#201D1A",
+      "text": "#E9E2D4",
+      "muted": "#A09888",
+      "panelOpacity": 0.82,
+      "followWallpaper": false
+    },
+    "fonts": {
+      "heading": "Outfit",
+      "body": "Inter",
+      "label": "Inter",
+      "uppercaseLabels": false
+    },
+    "shape": {
+      "corners": "Round",
+      "cornerSize": 4,
+      "borderStyle": "None",
+      "glow": 0.0,
+      "borderWidth": 1.0,
+      "brackets": false,
+      "borderColor": "accent",
+      "glowRadius": 0.0
+    },
+    "backdrop": {
+      "style": "Plain",
+      "animated": false
+    },
+    "motion": {
+      "screenTransition": "Fade",
+      "tileEntrance": "Fade",
+      "pressScale": 0.97,
+      "bounce": 0.15,
+      "pulse": false,
+      "sheen": false,
+      "speed": 1.0
+    },
+    "tv": {
+      "layout": "Coverflow",
+      "cards": "Poster",
+      "rowTitle": "Bold",
+      "posterWidthDp": 112,
+      "posterRadius": 4,
+      "showTitles": true,
+      "showRatings": false,
+      "cinemaCentered": true,
+      "cinemaRowList": false
+    }
+  }
+}

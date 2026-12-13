@@ -1,0 +1,102 @@
+{
+  "name": "Obsidian",
+  "author": "Nexus",
+  "description": "Full-screen art with a dark glass panel for the details and soft rounded cards. Quiet and polished.",
+  "category": "media",
+  "platforms": [
+    "pc",
+    "phone",
+    "firetv",
+    "samsung"
+  ],
+  "colors": {
+    "bg": "#050507",
+    "surface": "#111116",
+    "panel": "#1A1A20",
+    "accent": "#EDEDF2",
+    "accent2": "#8A8AFF",
+    "text": "#FFFFFF",
+    "muted": "#A6A6B0"
+  },
+  "backdrop": "plain",
+  "font": "Inter",
+  "media": {
+    "posterSize": "large",
+    "posterRadius": 22,
+    "focus": "lift",
+    "titles": true,
+    "ratings": false,
+    "rowTitle": "bold",
+    "layout": "rows",
+    "transition": "fade",
+    "header": "minimal",
+    "shell": "cinema",
+    "variant": "obsidian",
+    "cards": "landscape"
+  },
+  "preview": "preview.jpg",
+  "vars": {
+    "--color-bg": "5 5 7",
+    "--color-surface": "17 17 22",
+    "--color-surface-hi": "26 26 32",
+    "--color-surface-hover": "26 26 32",
+    "--color-accent": "237 237 242",
+    "--color-accent-2": "138 138 255",
+    "--color-muted": "166 166 176",
+    "--gradient-accent": "linear-gradient(135deg, rgb(237,237,242) 0%, rgb(138,138,255) 100%)"
+  },
+  "android": {
+    "name": "Obsidian",
+    "palette": {
+      "accent": "#EDEDF2",
+      "accent2": "#8A8AFF",
+      "background": "#050507",
+      "deep": "#111116",
+      "panel": "#1A1A20",
+      "text": "#FFFFFF",
+      "muted": "#A6A6B0",
+      "panelOpacity": 0.82,
+      "followWallpaper": false
+    },
+    "fonts": {
+      "heading": "Outfit",
+      "body": "Inter",
+      "label": "Inter",
+      "uppercaseLabels": false
+    },
+    "shape": {
+      "corners": "Round",
+      "cornerSize": 4,
+      "borderStyle": "None",
+      "glow": 0.0,
+      "borderWidth": 1.0,
+      "brackets": false,
+      "borderColor": "accent",
+      "glowRadius": 0.0
+    },
+    "backdrop": {
+      "style": "Plain",
+      "animated": false
+    },
+    "motion": {
+      "screenTransition": "Fade",
+      "tileEntrance": "Fade",
+      "pressScale": 0.97,
+      "bounce": 0.15,
+      "pulse": false,
+      "sheen": false,
+      "speed": 1.0
+    },
+    "tv": {
+      "layout": "Cinema",
+      "cards": "Landscape",
+      "rowTitle": "Bold",
+      "posterWidthDp": 112,
+      "posterRadius": 4,
+      "showTitles": true,
+      "showRatings": false,
+      "cinemaCentered": false,
+      "cinemaRowList": false
+    }
+  }
+}

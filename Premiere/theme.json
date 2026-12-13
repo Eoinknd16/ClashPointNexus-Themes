@@ -1,0 +1,102 @@
+{
+  "name": "Premiere",
+  "author": "Nexus",
+  "description": "Black and champagne gold: a letterboxed widescreen picture, a serif title and the row underneath. Netflix, made premium.",
+  "category": "media",
+  "platforms": [
+    "pc",
+    "phone",
+    "firetv",
+    "samsung"
+  ],
+  "colors": {
+    "bg": "#000000",
+    "surface": "#0D0C0A",
+    "panel": "#17150F",
+    "accent": "#C9A86A",
+    "accent2": "#8C7240",
+    "text": "#F5F1E8",
+    "muted": "#A8A090"
+  },
+  "backdrop": "plain",
+  "font": "Inter",
+  "media": {
+    "posterSize": "large",
+    "posterRadius": 4,
+    "focus": "lift",
+    "titles": true,
+    "ratings": false,
+    "rowTitle": "bold",
+    "layout": "rows",
+    "transition": "fade",
+    "header": "minimal",
+    "shell": "cinema",
+    "variant": "premiere",
+    "cards": "landscape"
+  },
+  "preview": "preview.jpg",
+  "vars": {
+    "--color-bg": "0 0 0",
+    "--color-surface": "13 12 10",
+    "--color-surface-hi": "23 21 15",
+    "--color-surface-hover": "23 21 15",
+    "--color-accent": "201 168 106",
+    "--color-accent-2": "140 114 64",
+    "--color-muted": "168 160 144",
+    "--gradient-accent": "linear-gradient(135deg, rgb(201,168,106) 0%, rgb(140,114,64) 100%)"
+  },
+  "android": {
+    "name": "Premiere",
+    "palette": {
+      "accent": "#C9A86A",
+      "accent2": "#8C7240",
+      "background": "#000000",
+      "deep": "#0D0C0A",
+      "panel": "#17150F",
+      "text": "#F5F1E8",
+      "muted": "#A8A090",
+      "panelOpacity": 0.82,
+      "followWallpaper": false
+    },
+    "fonts": {
+      "heading": "Outfit",
+      "body": "Inter",
+      "label": "Inter",
+      "uppercaseLabels": false
+    },
+    "shape": {
+      "corners": "Round",
+      "cornerSize": 4,
+      "borderStyle": "None",
+      "glow": 0.0,
+      "borderWidth": 1.0,
+      "brackets": false,
+      "borderColor": "accent",
+      "glowRadius": 0.0
+    },
+    "backdrop": {
+      "style": "Plain",
+      "animated": false
+    },
+    "motion": {
+      "screenTransition": "Fade",
+      "tileEntrance": "Fade",
+      "pressScale": 0.97,
+      "bounce": 0.15,
+      "pulse": false,
+      "sheen": false,
+      "speed": 1.0
+    },
+    "tv": {
+      "layout": "Cinema",
+      "cards": "Landscape",
+      "rowTitle": "Bold",
+      "posterWidthDp": 112,
+      "posterRadius": 4,
+      "showTitles": true,
+      "showRatings": false,
+      "cinemaCentered": false,
+      "cinemaRowList": false
+    }
+  }
+}

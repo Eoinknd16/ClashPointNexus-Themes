@@ -1,0 +1,102 @@
+{
+  "name": "Velvet",
+  "author": "Nexus",
+  "description": "Burgundy and rose gold: the picture fades in from the right, with a big serif title and tall posters. An evening out.",
+  "category": "media",
+  "platforms": [
+    "pc",
+    "phone",
+    "firetv",
+    "samsung"
+  ],
+  "colors": {
+    "bg": "#070103",
+    "surface": "#160509",
+    "panel": "#220A10",
+    "accent": "#E8B4A0",
+    "accent2": "#9A2A3C",
+    "text": "#FFF4EF",
+    "muted": "#B8A0A0"
+  },
+  "backdrop": "plain",
+  "font": "Inter",
+  "media": {
+    "posterSize": "large",
+    "posterRadius": 4,
+    "focus": "lift",
+    "titles": true,
+    "ratings": false,
+    "rowTitle": "bold",
+    "layout": "rows",
+    "transition": "fade",
+    "header": "minimal",
+    "shell": "cinema",
+    "variant": "velvet",
+    "cards": "poster"
+  },
+  "preview": "preview.jpg",
+  "vars": {
+    "--color-bg": "7 1 3",
+    "--color-surface": "22 5 9",
+    "--color-surface-hi": "34 10 16",
+    "--color-surface-hover": "34 10 16",
+    "--color-accent": "232 180 160",
+    "--color-accent-2": "154 42 60",
+    "--color-muted": "184 160 160",
+    "--gradient-accent": "linear-gradient(135deg, rgb(232,180,160) 0%, rgb(154,42,60) 100%)"
+  },
+  "android": {
+    "name": "Velvet",
+    "palette": {
+      "accent": "#E8B4A0",
+      "accent2": "#9A2A3C",
+      "background": "#070103",
+      "deep": "#160509",
+      "panel": "#220A10",
+      "text": "#FFF4EF",
+      "muted": "#B8A0A0",
+      "panelOpacity": 0.82,
+      "followWallpaper": false
+    },
+    "fonts": {
+      "heading": "Outfit",
+      "body": "Inter",
+      "label": "Inter",
+      "uppercaseLabels": false
+    },
+    "shape": {
+      "corners": "Round",
+      "cornerSize": 4,
+      "borderStyle": "None",
+      "glow": 0.0,
+      "borderWidth": 1.0,
+      "brackets": false,
+      "borderColor": "accent",
+      "glowRadius": 0.0
+    },
+    "backdrop": {
+      "style": "Plain",
+      "animated": false
+    },
+    "motion": {
+      "screenTransition": "Fade",
+      "tileEntrance": "Fade",
+      "pressScale": 0.97,
+      "bounce": 0.15,
+      "pulse": false,
+      "sheen": false,
+      "speed": 1.0
+    },
+    "tv": {
+      "layout": "Cinema",
+      "cards": "Poster",
+      "rowTitle": "Bold",
+      "posterWidthDp": 112,
+      "posterRadius": 4,
+      "showTitles": true,
+      "showRatings": false,
+      "cinemaCentered": false,
+      "cinemaRowList": false
+    }
+  }
+}

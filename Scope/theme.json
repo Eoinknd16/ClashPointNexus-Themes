@@ -1,0 +1,102 @@
+{
+  "name": "Scope",
+  "author": "Nexus",
+  "description": "IMAX-style: an ultra-wide picture in a bracketed frame, steel blue on black, with a technical readout.",
+  "category": "media",
+  "platforms": [
+    "pc",
+    "phone",
+    "firetv",
+    "samsung"
+  ],
+  "colors": {
+    "bg": "#020408",
+    "surface": "#0A1018",
+    "panel": "#101826",
+    "accent": "#8EC5FF",
+    "accent2": "#3A6EA8",
+    "text": "#F2F7FF",
+    "muted": "#8FA0B8"
+  },
+  "backdrop": "plain",
+  "font": "Inter",
+  "media": {
+    "posterSize": "large",
+    "posterRadius": 4,
+    "focus": "lift",
+    "titles": true,
+    "ratings": false,
+    "rowTitle": "bold",
+    "layout": "rows",
+    "transition": "fade",
+    "header": "minimal",
+    "shell": "cinema",
+    "variant": "scope",
+    "cards": "landscape"
+  },
+  "preview": "preview.jpg",
+  "vars": {
+    "--color-bg": "2 4 8",
+    "--color-surface": "10 16 24",
+    "--color-surface-hi": "16 24 38",
+    "--color-surface-hover": "16 24 38",
+    "--color-accent": "142 197 255",
+    "--color-accent-2": "58 110 168",
+    "--color-muted": "143 160 184",
+    "--gradient-accent": "linear-gradient(135deg, rgb(142,197,255) 0%, rgb(58,110,168) 100%)"
+  },
+  "android": {
+    "name": "Scope",
+    "palette": {
+      "accent": "#8EC5FF",
+      "accent2": "#3A6EA8",
+      "background": "#020408",
+      "deep": "#0A1018",
+      "panel": "#101826",
+      "text": "#F2F7FF",
+      "muted": "#8FA0B8",
+      "panelOpacity": 0.82,
+      "followWallpaper": false
+    },
+    "fonts": {
+      "heading": "Outfit",
+      "body": "Inter",
+      "label": "Inter",
+      "uppercaseLabels": false
+    },
+    "shape": {
+      "corners": "Round",
+      "cornerSize": 4,
+      "borderStyle": "None",
+      "glow": 0.0,
+      "borderWidth": 1.0,
+      "brackets": false,
+      "borderColor": "accent",
+      "glowRadius": 0.0
+    },
+    "backdrop": {
+      "style": "Plain",
+      "animated": false
+    },
+    "motion": {
+      "screenTransition": "Fade",
+      "tileEntrance": "Fade",
+      "pressScale": 0.97,
+      "bounce": 0.15,
+      "pulse": false,
+      "sheen": false,
+      "speed": 1.0
+    },
+    "tv": {
+      "layout": "Cinema",
+      "cards": "Landscape",
+      "rowTitle": "Bold",
+      "posterWidthDp": 112,
+      "posterRadius": 4,
+      "showTitles": true,
+      "showRatings": false,
+      "cinemaCentered": false,
+      "cinemaRowList": false
+    }
+  }
+}

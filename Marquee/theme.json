@@ -1,0 +1,101 @@
+{
+  "name": "Marquee",
+  "author": "Nexus",
+  "description": "An art-deco picture house: a lit marquee shows what\u2019s on, with framed posters underneath. Green and gold.",
+  "category": "media",
+  "platforms": [
+    "pc",
+    "phone",
+    "firetv",
+    "samsung"
+  ],
+  "colors": {
+    "bg": "#0B1A14",
+    "surface": "#10231B",
+    "panel": "#163024",
+    "accent": "#D8B25A",
+    "accent2": "#2F6B4E",
+    "text": "#F3E6C4",
+    "muted": "#A8A088"
+  },
+  "backdrop": "plain",
+  "font": "Inter",
+  "media": {
+    "posterSize": "large",
+    "posterRadius": 4,
+    "focus": "lift",
+    "titles": true,
+    "ratings": false,
+    "rowTitle": "bold",
+    "layout": "rows",
+    "transition": "fade",
+    "header": "minimal",
+    "shell": "marquee",
+    "cards": "poster"
+  },
+  "preview": "preview.jpg",
+  "vars": {
+    "--color-bg": "11 26 20",
+    "--color-surface": "16 35 27",
+    "--color-surface-hi": "22 48 36",
+    "--color-surface-hover": "22 48 36",
+    "--color-accent": "216 178 90",
+    "--color-accent-2": "47 107 78",
+    "--color-muted": "168 160 136",
+    "--gradient-accent": "linear-gradient(135deg, rgb(216,178,90) 0%, rgb(47,107,78) 100%)"
+  },
+  "android": {
+    "name": "Marquee",
+    "palette": {
+      "accent": "#D8B25A",
+      "accent2": "#2F6B4E",
+      "background": "#0B1A14",
+      "deep": "#10231B",
+      "panel": "#163024",
+      "text": "#F3E6C4",
+      "muted": "#A8A088",
+      "panelOpacity": 0.82,
+      "followWallpaper": false
+    },
+    "fonts": {
+      "heading": "Outfit",
+      "body": "Inter",
+      "label": "Inter",
+      "uppercaseLabels": false
+    },
+    "shape": {
+      "corners": "Round",
+      "cornerSize": 4,
+      "borderStyle": "None",
+      "glow": 0.0,
+      "borderWidth": 1.0,
+      "brackets": false,
+      "borderColor": "accent",
+      "glowRadius": 0.0
+    },
+    "backdrop": {
+      "style": "Plain",
+      "animated": false
+    },
+    "motion": {
+      "screenTransition": "Fade",
+      "tileEntrance": "Fade",
+      "pressScale": 0.97,
+      "bounce": 0.15,
+      "pulse": false,
+      "sheen": false,
+      "speed": 1.0
+    },
+    "tv": {
+      "layout": "Coverflow",
+      "cards": "Poster",
+      "rowTitle": "Bold",
+      "posterWidthDp": 112,
+      "posterRadius": 4,
+      "showTitles": true,
+      "showRatings": false,
+      "cinemaCentered": false,
+      "cinemaRowList": false
+    }
+  }
+}

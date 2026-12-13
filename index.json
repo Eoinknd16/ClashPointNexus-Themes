@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-13T22:20:00.931Z",
+  "updated": "2026-12-13T22:49:38.975Z",
   "themes": [
     {
       "folder": "Classic",
@@ -188,6 +188,111 @@
         "--color-accent-2": "34 179 101",
         "--color-muted": "168 164 192",
         "--gradient-accent": "linear-gradient(135deg, rgb(123,91,245) 0%, rgb(34,179,101) 100%)"
+      }
+    },
+    {
+      "folder": "Collection",
+      "name": "Collection",
+      "author": "Nexus",
+      "description": "Criterion-style: numbered spines on a shelf, and the one you’re on pulled out to show its cover.",
+      "colors": {
+        "bg": "#16130F",
+        "surface": "#201C17",
+        "panel": "#2A2520",
+        "accent": "#B3261E",
+        "accent2": "#EDE6D8",
+        "muted": "#A89F90",
+        "text": "#EDE6D8"
+      },
+      "backdrop": "plain",
+      "font": "Inter",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "posterSize": "large",
+        "posterRadius": 4,
+        "focus": "lift",
+        "titles": true,
+        "ratings": false,
+        "rowTitle": "bold",
+        "layout": "rows",
+        "transition": "fade",
+        "header": "minimal",
+        "shell": "collection",
+        "cards": "poster"
+      },
+      "android": {
+        "name": "Collection",
+        "palette": {
+          "accent": "#B3261E",
+          "accent2": "#EDE6D8",
+          "background": "#16130F",
+          "deep": "#201C17",
+          "panel": "#2A2520",
+          "text": "#EDE6D8",
+          "muted": "#A89F90",
+          "panelOpacity": 0.82,
+          "followWallpaper": false
+        },
+        "fonts": {
+          "heading": "Outfit",
+          "body": "Inter",
+          "label": "Inter",
+          "uppercaseLabels": false
+        },
+        "shape": {
+          "corners": "Round",
+          "cornerSize": 4,
+          "borderStyle": "None",
+          "glow": 0,
+          "borderWidth": 1,
+          "brackets": false,
+          "borderColor": "accent",
+          "glowRadius": 0
+        },
+        "backdrop": {
+          "style": "Plain",
+          "animated": false
+        },
+        "motion": {
+          "screenTransition": "Fade",
+          "tileEntrance": "Fade",
+          "pressScale": 0.97,
+          "bounce": 0.15,
+          "pulse": false,
+          "sheen": false,
+          "speed": 1
+        },
+        "tv": {
+          "layout": "Crate",
+          "cards": "Poster",
+          "rowTitle": "Bold",
+          "posterWidthDp": 112,
+          "posterRadius": 4,
+          "showTitles": true,
+          "showRatings": false,
+          "cinemaCentered": false,
+          "cinemaRowList": false
+        }
+      },
+      "options": [],
+      "hero": null,
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Collection/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "22 19 15",
+        "--color-surface": "32 28 23",
+        "--color-surface-hi": "42 37 32",
+        "--color-surface-hover": "42 37 32",
+        "--color-accent": "179 38 30",
+        "--color-accent-2": "237 230 216",
+        "--color-muted": "168 159 144",
+        "--gradient-accent": "linear-gradient(135deg, rgb(179,38,30) 0%, rgb(237,230,216) 100%)"
       }
     },
     {
@@ -1733,6 +1838,111 @@
       }
     },
     {
+      "folder": "Gallery",
+      "name": "Gallery",
+      "author": "Nexus",
+      "description": "Each title hung as framed art under a picture light, with a museum label for the one you’re on.",
+      "colors": {
+        "bg": "#0B0A0A",
+        "surface": "#161412",
+        "panel": "#201D1A",
+        "accent": "#C8B080",
+        "accent2": "#6A5A40",
+        "muted": "#A09888",
+        "text": "#E9E2D4"
+      },
+      "backdrop": "plain",
+      "font": "Inter",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "posterSize": "large",
+        "posterRadius": 4,
+        "focus": "lift",
+        "titles": true,
+        "ratings": false,
+        "rowTitle": "bold",
+        "layout": "rows",
+        "transition": "fade",
+        "header": "minimal",
+        "shell": "gallery",
+        "cards": "poster"
+      },
+      "android": {
+        "name": "Gallery",
+        "palette": {
+          "accent": "#C8B080",
+          "accent2": "#6A5A40",
+          "background": "#0B0A0A",
+          "deep": "#161412",
+          "panel": "#201D1A",
+          "text": "#E9E2D4",
+          "muted": "#A09888",
+          "panelOpacity": 0.82,
+          "followWallpaper": false
+        },
+        "fonts": {
+          "heading": "Outfit",
+          "body": "Inter",
+          "label": "Inter",
+          "uppercaseLabels": false
+        },
+        "shape": {
+          "corners": "Round",
+          "cornerSize": 4,
+          "borderStyle": "None",
+          "glow": 0,
+          "borderWidth": 1,
+          "brackets": false,
+          "borderColor": "accent",
+          "glowRadius": 0
+        },
+        "backdrop": {
+          "style": "Plain",
+          "animated": false
+        },
+        "motion": {
+          "screenTransition": "Fade",
+          "tileEntrance": "Fade",
+          "pressScale": 0.97,
+          "bounce": 0.15,
+          "pulse": false,
+          "sheen": false,
+          "speed": 1
+        },
+        "tv": {
+          "layout": "Coverflow",
+          "cards": "Poster",
+          "rowTitle": "Bold",
+          "posterWidthDp": 112,
+          "posterRadius": 4,
+          "showTitles": true,
+          "showRatings": false,
+          "cinemaCentered": true,
+          "cinemaRowList": false
+        }
+      },
+      "options": [],
+      "hero": null,
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Gallery/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "11 10 10",
+        "--color-surface": "22 20 18",
+        "--color-surface-hi": "32 29 26",
+        "--color-surface-hover": "32 29 26",
+        "--color-accent": "200 176 128",
+        "--color-accent-2": "106 90 64",
+        "--color-muted": "160 152 136",
+        "--gradient-accent": "linear-gradient(135deg, rgb(200,176,128) 0%, rgb(106,90,64) 100%)"
+      }
+    },
+    {
       "folder": "Holo-Deck",
       "name": "Holo Deck",
       "author": "Nexus",
@@ -1912,6 +2122,111 @@
         "--color-accent": "255 212 59",
         "--color-accent-2": "127 209 255",
         "--color-muted": "169 185 232"
+      }
+    },
+    {
+      "folder": "Marquee",
+      "name": "Marquee",
+      "author": "Nexus",
+      "description": "An art-deco picture house: a lit marquee shows what’s on, with framed posters underneath. Green and gold.",
+      "colors": {
+        "bg": "#0B1A14",
+        "surface": "#10231B",
+        "panel": "#163024",
+        "accent": "#D8B25A",
+        "accent2": "#2F6B4E",
+        "muted": "#A8A088",
+        "text": "#F3E6C4"
+      },
+      "backdrop": "plain",
+      "font": "Inter",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "posterSize": "large",
+        "posterRadius": 4,
+        "focus": "lift",
+        "titles": true,
+        "ratings": false,
+        "rowTitle": "bold",
+        "layout": "rows",
+        "transition": "fade",
+        "header": "minimal",
+        "shell": "marquee",
+        "cards": "poster"
+      },
+      "android": {
+        "name": "Marquee",
+        "palette": {
+          "accent": "#D8B25A",
+          "accent2": "#2F6B4E",
+          "background": "#0B1A14",
+          "deep": "#10231B",
+          "panel": "#163024",
+          "text": "#F3E6C4",
+          "muted": "#A8A088",
+          "panelOpacity": 0.82,
+          "followWallpaper": false
+        },
+        "fonts": {
+          "heading": "Outfit",
+          "body": "Inter",
+          "label": "Inter",
+          "uppercaseLabels": false
+        },
+        "shape": {
+          "corners": "Round",
+          "cornerSize": 4,
+          "borderStyle": "None",
+          "glow": 0,
+          "borderWidth": 1,
+          "brackets": false,
+          "borderColor": "accent",
+          "glowRadius": 0
+        },
+        "backdrop": {
+          "style": "Plain",
+          "animated": false
+        },
+        "motion": {
+          "screenTransition": "Fade",
+          "tileEntrance": "Fade",
+          "pressScale": 0.97,
+          "bounce": 0.15,
+          "pulse": false,
+          "sheen": false,
+          "speed": 1
+        },
+        "tv": {
+          "layout": "Coverflow",
+          "cards": "Poster",
+          "rowTitle": "Bold",
+          "posterWidthDp": 112,
+          "posterRadius": 4,
+          "showTitles": true,
+          "showRatings": false,
+          "cinemaCentered": false,
+          "cinemaRowList": false
+        }
+      },
+      "options": [],
+      "hero": null,
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Marquee/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "11 26 20",
+        "--color-surface": "16 35 27",
+        "--color-surface-hi": "22 48 36",
+        "--color-surface-hover": "22 48 36",
+        "--color-accent": "216 178 90",
+        "--color-accent-2": "47 107 78",
+        "--color-muted": "168 160 136",
+        "--gradient-accent": "linear-gradient(135deg, rgb(216,178,90) 0%, rgb(47,107,78) 100%)"
       }
     },
     {
@@ -2114,6 +2429,218 @@
       }
     },
     {
+      "folder": "Obsidian",
+      "name": "Obsidian",
+      "author": "Nexus",
+      "description": "Full-screen art with a dark glass panel for the details and soft rounded cards. Quiet and polished.",
+      "colors": {
+        "bg": "#050507",
+        "surface": "#111116",
+        "panel": "#1A1A20",
+        "accent": "#EDEDF2",
+        "accent2": "#8A8AFF",
+        "muted": "#A6A6B0",
+        "text": "#FFFFFF"
+      },
+      "backdrop": "plain",
+      "font": "Inter",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "posterSize": "large",
+        "posterRadius": 22,
+        "focus": "lift",
+        "titles": true,
+        "ratings": false,
+        "rowTitle": "bold",
+        "layout": "rows",
+        "transition": "fade",
+        "header": "minimal",
+        "shell": "cinema",
+        "variant": "obsidian",
+        "cards": "landscape"
+      },
+      "android": {
+        "name": "Obsidian",
+        "palette": {
+          "accent": "#EDEDF2",
+          "accent2": "#8A8AFF",
+          "background": "#050507",
+          "deep": "#111116",
+          "panel": "#1A1A20",
+          "text": "#FFFFFF",
+          "muted": "#A6A6B0",
+          "panelOpacity": 0.82,
+          "followWallpaper": false
+        },
+        "fonts": {
+          "heading": "Outfit",
+          "body": "Inter",
+          "label": "Inter",
+          "uppercaseLabels": false
+        },
+        "shape": {
+          "corners": "Round",
+          "cornerSize": 4,
+          "borderStyle": "None",
+          "glow": 0,
+          "borderWidth": 1,
+          "brackets": false,
+          "borderColor": "accent",
+          "glowRadius": 0
+        },
+        "backdrop": {
+          "style": "Plain",
+          "animated": false
+        },
+        "motion": {
+          "screenTransition": "Fade",
+          "tileEntrance": "Fade",
+          "pressScale": 0.97,
+          "bounce": 0.15,
+          "pulse": false,
+          "sheen": false,
+          "speed": 1
+        },
+        "tv": {
+          "layout": "Cinema",
+          "cards": "Landscape",
+          "rowTitle": "Bold",
+          "posterWidthDp": 112,
+          "posterRadius": 4,
+          "showTitles": true,
+          "showRatings": false,
+          "cinemaCentered": false,
+          "cinemaRowList": false
+        }
+      },
+      "options": [],
+      "hero": null,
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Obsidian/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "5 5 7",
+        "--color-surface": "17 17 22",
+        "--color-surface-hi": "26 26 32",
+        "--color-surface-hover": "26 26 32",
+        "--color-accent": "237 237 242",
+        "--color-accent-2": "138 138 255",
+        "--color-muted": "166 166 176",
+        "--gradient-accent": "linear-gradient(135deg, rgb(237,237,242) 0%, rgb(138,138,255) 100%)"
+      }
+    },
+    {
+      "folder": "Premiere",
+      "name": "Premiere",
+      "author": "Nexus",
+      "description": "Black and champagne gold: a letterboxed widescreen picture, a serif title and the row underneath. Netflix, made premium.",
+      "colors": {
+        "bg": "#000000",
+        "surface": "#0D0C0A",
+        "panel": "#17150F",
+        "accent": "#C9A86A",
+        "accent2": "#8C7240",
+        "muted": "#A8A090",
+        "text": "#F5F1E8"
+      },
+      "backdrop": "plain",
+      "font": "Inter",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "posterSize": "large",
+        "posterRadius": 4,
+        "focus": "lift",
+        "titles": true,
+        "ratings": false,
+        "rowTitle": "bold",
+        "layout": "rows",
+        "transition": "fade",
+        "header": "minimal",
+        "shell": "cinema",
+        "variant": "premiere",
+        "cards": "landscape"
+      },
+      "android": {
+        "name": "Premiere",
+        "palette": {
+          "accent": "#C9A86A",
+          "accent2": "#8C7240",
+          "background": "#000000",
+          "deep": "#0D0C0A",
+          "panel": "#17150F",
+          "text": "#F5F1E8",
+          "muted": "#A8A090",
+          "panelOpacity": 0.82,
+          "followWallpaper": false
+        },
+        "fonts": {
+          "heading": "Outfit",
+          "body": "Inter",
+          "label": "Inter",
+          "uppercaseLabels": false
+        },
+        "shape": {
+          "corners": "Round",
+          "cornerSize": 4,
+          "borderStyle": "None",
+          "glow": 0,
+          "borderWidth": 1,
+          "brackets": false,
+          "borderColor": "accent",
+          "glowRadius": 0
+        },
+        "backdrop": {
+          "style": "Plain",
+          "animated": false
+        },
+        "motion": {
+          "screenTransition": "Fade",
+          "tileEntrance": "Fade",
+          "pressScale": 0.97,
+          "bounce": 0.15,
+          "pulse": false,
+          "sheen": false,
+          "speed": 1
+        },
+        "tv": {
+          "layout": "Cinema",
+          "cards": "Landscape",
+          "rowTitle": "Bold",
+          "posterWidthDp": 112,
+          "posterRadius": 4,
+          "showTitles": true,
+          "showRatings": false,
+          "cinemaCentered": false,
+          "cinemaRowList": false
+        }
+      },
+      "options": [],
+      "hero": null,
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Premiere/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "0 0 0",
+        "--color-surface": "13 12 10",
+        "--color-surface-hi": "23 21 15",
+        "--color-surface-hover": "23 21 15",
+        "--color-accent": "201 168 106",
+        "--color-accent-2": "140 114 64",
+        "--color-muted": "168 160 144",
+        "--gradient-accent": "linear-gradient(135deg, rgb(201,168,106) 0%, rgb(140,114,64) 100%)"
+      }
+    },
+    {
       "folder": "Record-Crate",
       "name": "Record Crate",
       "author": "Nexus",
@@ -2304,6 +2831,217 @@
       }
     },
     {
+      "folder": "Scope",
+      "name": "Scope",
+      "author": "Nexus",
+      "description": "IMAX-style: an ultra-wide picture in a bracketed frame, steel blue on black, with a technical readout.",
+      "colors": {
+        "bg": "#020408",
+        "surface": "#0A1018",
+        "panel": "#101826",
+        "accent": "#8EC5FF",
+        "accent2": "#3A6EA8",
+        "muted": "#8FA0B8",
+        "text": "#F2F7FF"
+      },
+      "backdrop": "plain",
+      "font": "Inter",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "posterSize": "large",
+        "posterRadius": 4,
+        "focus": "lift",
+        "titles": true,
+        "ratings": false,
+        "rowTitle": "bold",
+        "layout": "rows",
+        "transition": "fade",
+        "header": "minimal",
+        "shell": "cinema",
+        "variant": "scope",
+        "cards": "landscape"
+      },
+      "android": {
+        "name": "Scope",
+        "palette": {
+          "accent": "#8EC5FF",
+          "accent2": "#3A6EA8",
+          "background": "#020408",
+          "deep": "#0A1018",
+          "panel": "#101826",
+          "text": "#F2F7FF",
+          "muted": "#8FA0B8",
+          "panelOpacity": 0.82,
+          "followWallpaper": false
+        },
+        "fonts": {
+          "heading": "Outfit",
+          "body": "Inter",
+          "label": "Inter",
+          "uppercaseLabels": false
+        },
+        "shape": {
+          "corners": "Round",
+          "cornerSize": 4,
+          "borderStyle": "None",
+          "glow": 0,
+          "borderWidth": 1,
+          "brackets": false,
+          "borderColor": "accent",
+          "glowRadius": 0
+        },
+        "backdrop": {
+          "style": "Plain",
+          "animated": false
+        },
+        "motion": {
+          "screenTransition": "Fade",
+          "tileEntrance": "Fade",
+          "pressScale": 0.97,
+          "bounce": 0.15,
+          "pulse": false,
+          "sheen": false,
+          "speed": 1
+        },
+        "tv": {
+          "layout": "Cinema",
+          "cards": "Landscape",
+          "rowTitle": "Bold",
+          "posterWidthDp": 112,
+          "posterRadius": 4,
+          "showTitles": true,
+          "showRatings": false,
+          "cinemaCentered": false,
+          "cinemaRowList": false
+        }
+      },
+      "options": [],
+      "hero": null,
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Scope/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "2 4 8",
+        "--color-surface": "10 16 24",
+        "--color-surface-hi": "16 24 38",
+        "--color-surface-hover": "16 24 38",
+        "--color-accent": "142 197 255",
+        "--color-accent-2": "58 110 168",
+        "--color-muted": "143 160 184",
+        "--gradient-accent": "linear-gradient(135deg, rgb(142,197,255) 0%, rgb(58,110,168) 100%)"
+      }
+    },
+    {
+      "folder": "Screening-Room",
+      "name": "Screening Room",
+      "author": "Nexus",
+      "description": "Your own private cinema: the title glows on the screen above the seats, with the programme alongside.",
+      "colors": {
+        "bg": "#050203",
+        "surface": "#120708",
+        "panel": "#1C0B0D",
+        "accent": "#E0A86A",
+        "accent2": "#7A1E26",
+        "muted": "#A89A90",
+        "text": "#FFFFFF"
+      },
+      "backdrop": "plain",
+      "font": "Inter",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "posterSize": "large",
+        "posterRadius": 4,
+        "focus": "lift",
+        "titles": true,
+        "ratings": false,
+        "rowTitle": "bold",
+        "layout": "rows",
+        "transition": "fade",
+        "header": "minimal",
+        "shell": "screening",
+        "cards": "landscape"
+      },
+      "android": {
+        "name": "Screening Room",
+        "palette": {
+          "accent": "#E0A86A",
+          "accent2": "#7A1E26",
+          "background": "#050203",
+          "deep": "#120708",
+          "panel": "#1C0B0D",
+          "text": "#FFFFFF",
+          "muted": "#A89A90",
+          "panelOpacity": 0.82,
+          "followWallpaper": false
+        },
+        "fonts": {
+          "heading": "Outfit",
+          "body": "Inter",
+          "label": "Inter",
+          "uppercaseLabels": false
+        },
+        "shape": {
+          "corners": "Round",
+          "cornerSize": 4,
+          "borderStyle": "None",
+          "glow": 0,
+          "borderWidth": 1,
+          "brackets": false,
+          "borderColor": "accent",
+          "glowRadius": 0
+        },
+        "backdrop": {
+          "style": "Plain",
+          "animated": false
+        },
+        "motion": {
+          "screenTransition": "Fade",
+          "tileEntrance": "Fade",
+          "pressScale": 0.97,
+          "bounce": 0.15,
+          "pulse": false,
+          "sheen": false,
+          "speed": 1
+        },
+        "tv": {
+          "layout": "Cinema",
+          "cards": "Landscape",
+          "rowTitle": "Bold",
+          "posterWidthDp": 112,
+          "posterRadius": 4,
+          "showTitles": true,
+          "showRatings": false,
+          "cinemaCentered": true,
+          "cinemaRowList": false
+        }
+      },
+      "options": [],
+      "hero": null,
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Screening-Room/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "5 2 3",
+        "--color-surface": "18 7 8",
+        "--color-surface-hi": "28 11 13",
+        "--color-surface-hover": "28 11 13",
+        "--color-accent": "224 168 106",
+        "--color-accent-2": "122 30 38",
+        "--color-muted": "168 154 144",
+        "--gradient-accent": "linear-gradient(135deg, rgb(224,168,106) 0%, rgb(122,30,38) 100%)"
+      }
+    },
+    {
       "folder": "The-Weekly",
       "name": "The Weekly",
       "author": "Nexus",
@@ -2392,6 +3130,112 @@
         "--color-accent": "200 16 46",
         "--color-accent-2": "26 26 26",
         "--color-muted": "94 86 72"
+      }
+    },
+    {
+      "folder": "Velvet",
+      "name": "Velvet",
+      "author": "Nexus",
+      "description": "Burgundy and rose gold: the picture fades in from the right, with a big serif title and tall posters. An evening out.",
+      "colors": {
+        "bg": "#070103",
+        "surface": "#160509",
+        "panel": "#220A10",
+        "accent": "#E8B4A0",
+        "accent2": "#9A2A3C",
+        "muted": "#B8A0A0",
+        "text": "#FFF4EF"
+      },
+      "backdrop": "plain",
+      "font": "Inter",
+      "category": "media",
+      "platforms": [
+        "pc",
+        "phone",
+        "firetv",
+        "samsung"
+      ],
+      "media": {
+        "posterSize": "large",
+        "posterRadius": 4,
+        "focus": "lift",
+        "titles": true,
+        "ratings": false,
+        "rowTitle": "bold",
+        "layout": "rows",
+        "transition": "fade",
+        "header": "minimal",
+        "shell": "cinema",
+        "variant": "velvet",
+        "cards": "poster"
+      },
+      "android": {
+        "name": "Velvet",
+        "palette": {
+          "accent": "#E8B4A0",
+          "accent2": "#9A2A3C",
+          "background": "#070103",
+          "deep": "#160509",
+          "panel": "#220A10",
+          "text": "#FFF4EF",
+          "muted": "#B8A0A0",
+          "panelOpacity": 0.82,
+          "followWallpaper": false
+        },
+        "fonts": {
+          "heading": "Outfit",
+          "body": "Inter",
+          "label": "Inter",
+          "uppercaseLabels": false
+        },
+        "shape": {
+          "corners": "Round",
+          "cornerSize": 4,
+          "borderStyle": "None",
+          "glow": 0,
+          "borderWidth": 1,
+          "brackets": false,
+          "borderColor": "accent",
+          "glowRadius": 0
+        },
+        "backdrop": {
+          "style": "Plain",
+          "animated": false
+        },
+        "motion": {
+          "screenTransition": "Fade",
+          "tileEntrance": "Fade",
+          "pressScale": 0.97,
+          "bounce": 0.15,
+          "pulse": false,
+          "sheen": false,
+          "speed": 1
+        },
+        "tv": {
+          "layout": "Cinema",
+          "cards": "Poster",
+          "rowTitle": "Bold",
+          "posterWidthDp": 112,
+          "posterRadius": 4,
+          "showTitles": true,
+          "showRatings": false,
+          "cinemaCentered": false,
+          "cinemaRowList": false
+        }
+      },
+      "options": [],
+      "hero": null,
+      "preview": "https://raw.githubusercontent.com/Eoinknd16/ClashPointNexus-Themes/main/Velvet/preview.jpg",
+      "tiles": {},
+      "vars": {
+        "--color-bg": "7 1 3",
+        "--color-surface": "22 5 9",
+        "--color-surface-hi": "34 10 16",
+        "--color-surface-hover": "34 10 16",
+        "--color-accent": "232 180 160",
+        "--color-accent-2": "154 42 60",
+        "--color-muted": "184 160 160",
+        "--gradient-accent": "linear-gradient(135deg, rgb(232,180,160) 0%, rgb(154,42,60) 100%)"
       }
     }
   ]

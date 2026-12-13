@@ -1,0 +1,101 @@
+{
+  "name": "Collection",
+  "author": "Nexus",
+  "description": "Criterion-style: numbered spines on a shelf, and the one you\u2019re on pulled out to show its cover.",
+  "category": "media",
+  "platforms": [
+    "pc",
+    "phone",
+    "firetv",
+    "samsung"
+  ],
+  "colors": {
+    "bg": "#16130F",
+    "surface": "#201C17",
+    "panel": "#2A2520",
+    "accent": "#B3261E",
+    "accent2": "#EDE6D8",
+    "text": "#EDE6D8",
+    "muted": "#A89F90"
+  },
+  "backdrop": "plain",
+  "font": "Inter",
+  "media": {
+    "posterSize": "large",
+    "posterRadius": 4,
+    "focus": "lift",
+    "titles": true,
+    "ratings": false,
+    "rowTitle": "bold",
+    "layout": "rows",
+    "transition": "fade",
+    "header": "minimal",
+    "shell": "collection",
+    "cards": "poster"
+  },
+  "preview": "preview.jpg",
+  "vars": {
+    "--color-bg": "22 19 15",
+    "--color-surface": "32 28 23",
+    "--color-surface-hi": "42 37 32",
+    "--color-surface-hover": "42 37 32",
+    "--color-accent": "179 38 30",
+    "--color-accent-2": "237 230 216",
+    "--color-muted": "168 159 144",
+    "--gradient-accent": "linear-gradient(135deg, rgb(179,38,30) 0%, rgb(237,230,216) 100%)"
+  },
+  "android": {
+    "name": "Collection",
+    "palette": {
+      "accent": "#B3261E",
+      "accent2": "#EDE6D8",
+      "background": "#16130F",
+      "deep": "#201C17",
+      "panel": "#2A2520",
+      "text": "#EDE6D8",
+      "muted": "#A89F90",
+      "panelOpacity": 0.82,
+      "followWallpaper": false
+    },
+    "fonts": {
+      "heading": "Outfit",
+      "body": "Inter",
+      "label": "Inter",
+      "uppercaseLabels": false
+    },
+    "shape": {
+      "corners": "Round",
+      "cornerSize": 4,
+      "borderStyle": "None",
+      "glow": 0.0,
+      "borderWidth": 1.0,
+      "brackets": false,
+      "borderColor": "accent",
+      "glowRadius": 0.0
+    },
+    "backdrop": {
+      "style": "Plain",
+      "animated": false
+    },
+    "motion": {
+      "screenTransition": "Fade",
+      "tileEntrance": "Fade",
+      "pressScale": 0.97,
+      "bounce": 0.15,
+      "pulse": false,
+      "sheen": false,
+      "speed": 1.0
+    },
+    "tv": {
+      "layout": "Crate",
+      "cards": "Poster",
+      "rowTitle": "Bold",
+      "posterWidthDp": 112,
+      "posterRadius": 4,
+      "showTitles": true,
+      "showRatings": false,
+      "cinemaCentered": false,
+      "cinemaRowList": false
+    }
+  }
+}
