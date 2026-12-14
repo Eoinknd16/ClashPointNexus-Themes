@@ -1,6 +1,6 @@
 # ClashPoint Nexus Themes
 
-Themes for **every** version of Nexus: PC, Android phone, Fire TV and Samsung TV. There are twenty-one: **Nexus** (the default), **Classic** (every row on screen, like Stremio), Crimson Cinema, Crimson Spotlight, Crimson Channels, their faster **Lite** versions (no background artwork, black or a colour you pick), Record Crate, Late Night Guide, Holo Deck, The Weekly, Constellation, and eight premium cinema themes: Premiere, Obsidian, Velvet, Scope, Marquee, Screening Room, Collection and Gallery. New themes are added once ClashPoint has reviewed them.
+Themes for **every** version of Nexus: PC, Android phone, Fire TV and Samsung TV. There are twenty-one: **Nexus** (the default), **Classic** (every row on screen), Crimson Cinema, Crimson Spotlight, Crimson Channels, their faster **Lite** versions (no background artwork, black or a colour you pick), Record Crate, Late Night Guide, Holo Deck, The Weekly, Constellation, and eight premium cinema themes: Premiere, Obsidian, Velvet, Scope, Marquee, Screening Room, Collection and Gallery. New themes are added once ClashPoint has reviewed them.
 Each folder is one theme. Every Nexus reads `index.json` (rebuilt automatically) to show them in its theme store.
 
 ## Use a theme

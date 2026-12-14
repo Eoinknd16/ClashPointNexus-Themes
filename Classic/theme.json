@@ -1,7 +1,7 @@
 {
   "name": "Classic",
   "author": "Clash Point Games",
-  "description": "Every row on screen at once, posters you scroll down through: the original Nexus layout, close to Stremio.",
+  "description": "Every row on screen at once, posters you scroll down through: the original Nexus layout.",
   "category": "media",
   "platforms": [
     "pc",
@@ -103,7 +103,7 @@
       "label": "Style",
       "choices": [
         {
-          "label": "Stremio purple",
+          "label": "Classic purple",
           "patch": {
             "colors": {
               "bg": "#0F0D1A",
