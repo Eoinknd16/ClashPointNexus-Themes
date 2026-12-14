@@ -20,7 +20,7 @@ jobs:
       - if: github.event_name != 'pull_request'
         run: |
           node scripts/build-index.js
-          git config user.name "nexus-themes-bot"
-          git config user.email "actions@github.com"
+          git config user.name "Eoinknd16"
+          git config user.email "42419154+Eoinknd16@users.noreply.github.com"
           git add index.json
           git diff --cached --quiet || (git commit -m "Update theme index [skip ci]" && git push)
